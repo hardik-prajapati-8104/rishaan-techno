@@ -324,7 +324,7 @@ label {
   margin-bottom: 12px;
 }
 .section-title h2 {
-  font-size: 52px;
+  font-size: 40px;
   font-weight: 500;
   margin-bottom: 20px;
 }
@@ -3034,9 +3034,9 @@ label {
           flex: 0 0 auto;
   margin-right: 20px;
 }
-.axis-iconic-left-box.style-one .content {
+/* .axis-iconic-left-box.style-one .content {
   max-width: 160px;
-}
+} */
 .axis-iconic-left-box.style-one .content h5 {
   line-height: 28px;
 }
