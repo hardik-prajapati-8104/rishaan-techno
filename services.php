@@ -10,7 +10,7 @@
                                 <div class="page-content text-center">
                                     <h1>Services</h1>
                                     <ul>
-                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="index.php">Home</a></li>
                                         <li>Services</li>
                                     </ul>
                                 </div>
@@ -41,9 +41,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Website Design & Development</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Website Design & Development</a></h4>
                                         <p>Build modern, responsive, and high-performing websites that strengthen your online presence and turn visitors into customers.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -54,9 +54,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Custom Software Development</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Custom Software Development</a></h4>
                                         <p>Streamline your business with tailor-made software solutions designed around your workflows, requirements, and long-term goals.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -67,9 +67,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Mobile Application Development</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Mobile Application Development</a></h4>
                                         <p>Create intuitive Android and iOS applications that connect your business with customers anytime, anywhere.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -80,9 +80,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">E-Commerce Solutions</a></h4>
+                                        <h4 class="title"><a href="service-details.php">E-Commerce Solutions</a></h4>
                                         <p>Launch and grow your online business with secure, scalable e-commerce platforms, seamless shopping experiences, and efficient store management.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -93,9 +93,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">UI/UX & Creative Design</a></h4>
+                                        <h4 class="title"><a href="service-details.php">UI/UX & Creative Design</a></h4>
                                         <p>Deliver memorable digital experiences through thoughtful interface design, intuitive navigation, and visually engaging creative solutions.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -106,9 +106,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Digital Marketing & SEO</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Digital Marketing & SEO</a></h4>
                                         <p>Improve online visibility, attract qualified audiences, and generate business opportunities through strategic digital marketing and search optimization.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -119,9 +119,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Cloud Computing Solutions</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Cloud Computing Solutions</a></h4>
                                         <p>Modernize your IT infrastructure with flexible cloud solutions that improve accessibility, scalability, collaboration, and operational efficiency.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -132,9 +132,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Cybersecurity Solutions</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Cybersecurity Solutions</a></h4>
                                         <p>Protect your business systems, sensitive information, and digital assets with proactive security strategies and reliable protection solutions.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -145,9 +145,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">AI & Business Automation</a></h4>
+                                        <h4 class="title"><a href="service-details.php">AI & Business Automation</a></h4>
                                         <p>Simplify repetitive tasks and improve productivity with intelligent automation, AI-powered tools, and smarter business processes.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -158,9 +158,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">ERP & CRM Solutions</a></h4>
+                                        <h4 class="title"><a href="service-details.php">ERP & CRM Solutions</a></h4>
                                         <p>Manage business operations, customer relationships, sales, inventory, and reporting through integrated management systems.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -171,9 +171,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">IT Consulting & Technical Support</a></h4>
+                                        <h4 class="title"><a href="service-details.php">IT Consulting & Technical Support</a></h4>
                                         <p>Get expert technology guidance, troubleshooting, and ongoing IT assistance to keep your business running smoothly.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -184,9 +184,9 @@
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Network & IT Infrastructure</a></h4>
+                                        <h4 class="title"><a href="service-details.php">Network & IT Infrastructure</a></h4>
                                         <p>Build dependable IT environments with professional network setup, infrastructure planning, system integration, and maintenance.</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
