@@ -1,7 +1,44 @@
 <?php
-include_once('elements/header.php')
-?>
+include_once('include/blog-data.php');
 
+$all_posts = blog_sorted_posts($blog_posts);
+$slug = isset($_GET['slug']) ? trim((string) $_GET['slug']) : '';
+$post = $slug !== '' ? blog_find_by_slug($all_posts, $slug) : $all_posts[0];
+
+if ($post === null) {
+    http_response_code(404);
+    header('Location: blog-grid.php');
+    exit;
+}
+
+/* Previous / next / recent */
+$idx = 0;
+foreach ($all_posts as $i => $p) {
+    if ($p['id'] === $post['id']) { $idx = $i; break; }
+}
+$newer = $idx > 0 ? $all_posts[$idx - 1] : null;
+$older = $idx < count($all_posts) - 1 ? $all_posts[$idx + 1] : null;
+$recent = array_slice(array_values(array_filter($all_posts, function ($p) use ($post) {
+    return $p['id'] !== $post['id'];
+})), 0, 3);
+$categories = blog_categories($all_posts);
+$tags = blog_all_tags($all_posts);
+
+/* Sample comments (the first N are shown, N = comment count of the post) */
+$sample_comments = [
+    ['Mariya Dsuza', 'comment1.jpg', '16 Jun, 2025 06:30 pm', 'A very clear and practical article. The step-by-step approach makes it easy to share with our management team.'],
+    ['Michel Phelps', 'comment2.jpg', '16 Jun, 2025 08:30 pm', 'Great insights. We started a similar initiative last quarter and the results have been encouraging so far.'],
+    ['Rahul Mehta', 'comment1.jpg', '17 Jun, 2025 10:15 am', 'Thanks for putting this together. Would love to see a follow-up covering implementation costs and timelines.'],
+    ['Sophia Turner', 'comment2.jpg', '17 Jun, 2025 02:40 pm', 'Well written and easy to follow. The points on planning and measurement are particularly useful.'],
+    ['Daniel Brooks', 'comment1.jpg', '18 Jun, 2025 09:05 am', 'We reached out to the team for a consultation after reading this. Professional and responsive from day one.'],
+    ['Aisha Khan', 'comment2.jpg', '18 Jun, 2025 11:50 am', 'Excellent summary. Sharing this with my colleagues who are evaluating similar solutions.'],
+    ['Thomas Weber', 'comment1.jpg', '19 Jun, 2025 04:20 pm', 'Balanced, realistic and actionable advice. This is the kind of content more IT providers should publish.'],
+];
+$comments = array_slice($sample_comments, 0, $post['comments']);
+
+$page_title = $post['title'] . ' | Rishaan Techno Blog';
+include_once('elements/header.php');
+?>
 
 <!--======  Start Page Hero Section  ======-->
 <section class="page-hero bg_cover p-r z-1" data-src="assets/images/innerpage/bg/page-bg.jpg">
@@ -12,7 +49,8 @@ include_once('elements/header.php')
                 <div class="page-content text-center">
                     <h1>Blog Details</h1>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.php">Home</a></li>
+                        <li><a href="blog-grid.php">Our Blog</a></li>
                         <li>Blog Details</li>
                     </ul>
                 </div>
@@ -22,7 +60,7 @@ include_once('elements/header.php')
 </section>
 <!--======  End Page Hero Section  ======-->
 
-<!--======  Start Blog Standard Section  ======-->
+<!--======  Start Blog Details Section  ======-->
     <section class="axis-blog-details-sec pt-120 pb-70">
         <div class="container">
             <div class="row">
@@ -33,109 +71,95 @@ include_once('elements/header.php')
                         <div class="blog-post-main mb-70" data-aos="fade-up" data-aos-duration="1000">
                             <div class="blog-post-item">
                                 <div class="post-thumbnail">
-                                    <img src="assets/images/innerpage/blog/blog-single1.jpg" alt="Post Thumbnail">
+                                    <img src="<?php echo blog_e(blog_hero($post)); ?>" alt="<?php echo blog_e($post['title']); ?>">
                                 </div>
                                 <div class="post-content">
                                     <div class="post-meta">
-                                        <span><i class="far fa-user"></i> By <a href="#">Admin</a></span>
-                                        <span><i class="far fa-tags"></i><a href="#">Corporate</a></span>
-                                        <span><i class="far fa-comment"></i><a href="#">Comments (03)</a></span>
+                                        <span><i class="far fa-user"></i> By <a href="#"><?php echo blog_e($post['author']); ?></a></span>
+                                        <span><i class="far fa-calendar-alt"></i><?php echo blog_e(blog_date($post['date'])); ?></span>
+                                        <span><i class="far fa-tags"></i><a href="<?php echo blog_e(blog_list_url(['category' => $post['category']])); ?>"><?php echo blog_e($post['category']); ?></a></span>
+                                        <span><i class="far fa-comment"></i><a href="#comments">Comments (<?php echo sprintf('%02d', $post['comments']); ?>)</a></span>
                                     </div>
-                                    <h4 class="title">The Potential Benefits of AI Solutions for Small Businesses</h4>
-                                    <p>Artificial Intelligence (AI) development focuses on creating intelligent systems that can mimic human cognitive functions such as learning, reasoning, problem-solving, and decision-making. AI development involves building algorithms, models, and applications that allow machines to perform tasks that typically require human intelligence. From simple automation to advanced machine learning and neural networks, AI is revolutionizing industries across the globe. AI development refers to the process of designing, building, and deploying AI-powered solutions to automate tasks, analyze large amounts of data, and improve business processes.
-                                        The core goal of AI development is to create smart systems capable of making decisions, learning from experience, and performing tasks with minimal human intervention.
-                                    </p>
-                                    <p>AI Machine Learning (ML) is a core branch of Artificial Intelligence (AI) that enables computers and systems to automatically learn from data, identify patterns, and make decisions without being explicitly programmed. It allows machines to improve their performance over time by learning from experience, much like how humans learn through practice and feedback.Machine Learning has become a transformative technology across industries, empowering businesses to automate processes, predict outcomes, and solve complex problems with data-driven insights.</p>
-                                    <blockquote>
-                                        <div class="content">
-                                            <p>AI solutions require ongoing monitoring to maintain accuracy and efficiency. We provide continuous support, updates, and performance enhancements to ensure your AI system remains effective as your business evolves.</p>
-                                            <h5>Martin & Michiel</h5>
-                                        </div>
-                                    </blockquote>
-                                    <p>Our team designs a tailor-made AI solution based on your specific requirements. We develop machine learning models, build algorithms, and create prototypes to ensure the solution aligns with your business objectives. We begin by understanding your business goals, challenges, and opportunities for AI integration. Our experts assess your current systems and identify areas where AI can bring the most impact.</p>
-                                    <div class="row">
-                                        <div class="col-md-6">
-                                            <div class="axis-image">
-                                                <img src="assets/images/innerpage/blog/blog-single2.jpg" alt="Single blog">
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6">
-                                            <div class="axis-image">
-                                                <img src="assets/images/innerpage/blog/blog-single3.jpg" alt="Single blog">
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <p>Our team designs a tailor-made AI solution based on your specific requirements. We develop machine learning models, build algorithms, and create prototypes to ensure the solution aligns with your business objectives. We begin by understanding your business goals, challenges, and opportunities for AI integration. Our experts assess your current systems and identify areas where AI can bring the most impact.</p>
+                                    <h4 class="title"><?php echo blog_e($post['title']); ?></h4>
+
+                                    <?php foreach ($post['content'] as $block): ?>
+                                        <?php if ($block[0] === 'p'): ?>
+                                            <p><?php echo blog_e($block[1]); ?></p>
+                                        <?php elseif ($block[0] === 'h'): ?>
+                                            <h5><?php echo blog_e($block[1]); ?></h5>
+                                        <?php elseif ($block[0] === 'list'): ?>
+                                            <ul class="blog-list">
+                                                <?php foreach ($block[1] as $li): ?>
+                                                <li><?php echo blog_e($li); ?></li>
+                                                <?php endforeach; ?>
+                                            </ul>
+                                        <?php elseif ($block[0] === 'quote'): ?>
+                                            <blockquote>
+                                                <div class="content">
+                                                    <p><?php echo blog_e($block[1]); ?></p>
+                                                    <h5><?php echo blog_e($block[2]); ?></h5>
+                                                </div>
+                                            </blockquote>
+                                        <?php endif; ?>
+                                    <?php endforeach; ?>
                                 </div>
                             </div>
                             <div class="entry-footer mt-30">
                                 <div class="tag-links">
                                     <span>Tag:</span>
-                                    <a href="#">Apartment</a>
-                                    <a href="#">Buyer</a>
-                                    <a href="#">Luxury</a>
+                                    <?php foreach ($post['tags'] as $t): ?>
+                                    <a href="<?php echo blog_e(blog_list_url(['tag' => $t])); ?>"><?php echo blog_e($t); ?></a>
+                                    <?php endforeach; ?>
                                 </div>
                                 <div class="social-share">
                                     <span>Share:</span>
-                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                    <a href="#"><i class="fab fa-instagram"></i></a>
-                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
                                 </div>
                             </div>
                         </div>
-                        <!--=== Post Navigation ===-->
-                        <div class="comments-area mb-80" data-aos="fade-up" data-aos-duration="1200">
-                            <h3 class="comments-title">Popular Comments</h3>
+
+                        <!--=== Previous / Next ===-->
+                        <div class="blog-post-nav mb-80" data-aos="fade-up" data-aos-duration="1000">
+                            <?php if ($newer): ?>
+                            <a href="<?php echo blog_e(blog_url($newer)); ?>" class="prev"><small><i class="far fa-arrow-left"></i> Newer Post</small><?php echo blog_e($newer['title']); ?></a>
+                            <?php endif; ?>
+                            <?php if ($older): ?>
+                            <a href="<?php echo blog_e(blog_url($older)); ?>" class="next"><small>Older Post <i class="far fa-arrow-right"></i></small><?php echo blog_e($older['title']); ?></a>
+                            <?php endif; ?>
+                        </div>
+
+                        <!--=== Comments ===-->
+                        <?php if (!empty($comments)): ?>
+                        <div class="comments-area mb-80" id="comments" data-aos="fade-up" data-aos-duration="1200">
+                            <h3 class="comments-title">Popular Comments (<?php echo sprintf('%02d', count($comments)); ?>)</h3>
                             <ul class="comments-list">
+                                <?php foreach ($comments as $c): ?>
                                 <li>
                                     <div class="comment">
                                         <div class="comment-avatar">
-                                            <img src="assets/images/innerpage/blog/comment1.jpg" alt="comment author">
+                                            <img src="assets/images/innerpage/blog/<?php echo blog_e($c[1]); ?>" alt="<?php echo blog_e($c[0]); ?>">
                                         </div>
                                         <div class="comment-wrap">
                                             <div class="comment-author-content">
-                                                <span class="author-name">Mariya Dsuza<span class="date">16 Aug, 2025 06:30pm</span></span>
-                                                <p>Provide regular updates to donors and supporters through newsletters, social media, & the charity website, detailing how funds are being used and the impact achieved.</p>
-                                                <a href="#" class="reply"><i class="fas fa-reply"></i>Reply</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <ul class="comment-reply">
-                                        <li class="comment">
-                                            <div class="comment-avatar">
-                                                <img src="assets/images/innerpage/blog/comment2.jpg" alt="comment author">
-                                            </div>
-                                            <div class="comment-wrap">
-                                                <div class="comment-author-content">
-                                                    <span class="author-name">Michel Phelops<span class="date">16 Aug, 2025 08:30pm</span></span>
-                                                    <p>Use metrics and feedback to assess the success of projects and programs, and share these results with the community to demonstrate accountability and build trust.</p>
-                                                    <a href="#" class="reply"><i class="fas fa-reply"></i>Reply</a>
-                                                </div>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <div class="comment">
-                                        <div class="comment-avatar">
-                                            <img src="assets/images/innerpage/blog/comment2.jpg" alt="comment author">
-                                        </div>
-                                        <div class="comment-wrap">
-                                            <div class="comment-author-content">
-                                                <span class="author-name">Michel Phelops<span class="date">16 Aug, 2025 10:30pm</span></span>
-                                                <p>Use metrics and feedback to assess the success of projects and programs, and share these results with the community to demonstrate accountability and build trust.</p>
-                                                <a href="#" class="reply"><i class="fas fa-reply"></i>Reply</a>
+                                                <span class="author-name"><?php echo blog_e($c[0]); ?><span class="date"><?php echo blog_e($c[2]); ?></span></span>
+                                                <p><?php echo blog_e($c[3]); ?></p>
+                                                <a href="#reply-form" class="reply"><i class="fas fa-reply"></i>Reply</a>
                                             </div>
                                         </div>
                                     </div>
                                 </li>
+                                <?php endforeach; ?>
                             </ul>
                         </div>
+                        <?php endif; ?>
+
                         <!--=== Contact Wrapper ===-->
-                        <div class="comment-wrapper mb-50" data-aos="fade-up" data-aos-duration="1400">
+                        <div class="comment-wrapper mb-50" id="reply-form" data-aos="fade-up" data-aos-duration="1400">
                             <h3 class="mb-30">Leave a Reply</h3>
-                            <form autocomplete="off" class="comment-form">
+                            <form autocomplete="off" class="comment-form" action="#" method="post" onsubmit="return false;">
                                 <div class="row">
                                     <div class="col-lg-6">
                                         <div class="form-group">
@@ -154,7 +178,7 @@ include_once('elements/header.php')
                                     </div>
                                     <div class="col-lg-12">
                                         <div class="form-group">
-                                            <button class="theme-btn style-one">Submit Comment</button>
+                                            <button class="theme-btn style-one" type="submit">Submit Comment</button>
                                         </div>
                                     </div>
                                 </div>
@@ -165,69 +189,52 @@ include_once('elements/header.php')
                 <div class="col-xl-4">
                     <!--===  Sidebar Widget Area  ===-->
                     <div class="sidebar-widget-area">
-                        <!--===  Sidebar Widget  ===-->
+                        <!--===  Search  ===-->
                         <div class="sidebar-widget sidebar-search-widget mb-30" data-aos="fade-up" data-aos-duration="600">
                             <div class="widget-content">
-                                <form>
+                                <form action="blog-grid.php" method="get">
                                     <div class="form-group">
-                                        <input type="search" class="form_control" placeholder="Enter Keyword" name="search" required>
-                                        <button class="search-btn"><i class="far fa-search"></i></button>
+                                        <input type="search" class="form_control" placeholder="Enter Keyword" name="q" required>
+                                        <button class="search-btn" type="submit" aria-label="Search"><i class="far fa-search"></i></button>
                                     </div>
                                 </form>
                             </div>
                         </div>
-                        <!--===  Sidebar Widget  ===-->
+                        <!--===  Category  ===-->
                         <div class="sidebar-widget sidebar-nav-widget mb-30" data-aos="fade-up" data-aos-duration="800">
                             <h4 class="widget-title">Category</h4>
                             <div class="widget-content">
                                 <ul>
-                                    <li><a href="#">AI Technology<span><i class="far fa-arrow-right"></i></span></a></li>
-                                    <li><a href="#">IT Solution<span><i class="far fa-arrow-right"></i></span></a></li>
-                                    <li><a href="#">Web Development<span><i class="far fa-arrow-right"></i></span></a></li>
-                                    <li><a href="#">IT Technology<span><i class="far fa-arrow-right"></i></span></a></li>
-                                    <li><a href="#">UI/UX Design<span><i class="far fa-arrow-right"></i></span></a></li>
+                                    <?php foreach ($categories as $name => $count): ?>
+                                    <li><a href="<?php echo blog_e(blog_list_url(['category' => $name])); ?>"><?php echo blog_e($name); ?> (<?php echo (int) $count; ?>)<span><i class="far fa-arrow-right"></i></span></a></li>
+                                    <?php endforeach; ?>
                                 </ul>
                             </div>
                         </div>
-                        <!--=== Sidebar Widget ===-->
+                        <!--=== Recent Posts ===-->
                         <div class="sidebar-widget sidebar-post-widget mb-40" data-aos="fade-up" data-aos-duration="1000">
                             <h4 class="widget-title">Recent Posts</h4>
                             <div class="widget-content">
                                 <ul class="recent-post-list">
+                                    <?php foreach ($recent as $r): ?>
                                     <li class="post-thumbnail-content mb-4">
-                                        <img src="assets/images/innerpage/blog/post-thumb1.jpg" alt="post thumb">
+                                        <img src="<?php echo blog_e(blog_thumb($r)); ?>" alt="<?php echo blog_e($r['title']); ?>" style="width:100px;height:100px;object-fit:cover;">
                                         <div class="post-title-date">
-                                            <span class="posted-on"><a href="#">August 1, 2025</a></span>
-                                            <h5><a href="blog-details.html">AI and Creativity: Can Machines Be Truly</a></h5>
+                                            <span class="posted-on"><a href="<?php echo blog_e(blog_url($r)); ?>"><?php echo blog_e(blog_date($r['date'])); ?></a></span>
+                                            <h5><a href="<?php echo blog_e(blog_url($r)); ?>"><?php echo blog_e($r['title']); ?></a></h5>
                                         </div>
                                     </li>
-                                    <li class="post-thumbnail-content mb-4">
-                                        <img src="assets/images/innerpage/blog/post-thumb2.jpg" alt="post thumb">
-                                        <div class="post-title-date">
-                                            <span class="posted-on"><a href="#">August 4, 2025</a></span>
-                                            <h5><a href="blog-details.html">Building AI Fair Responsible & Systems</a></h5>
-                                        </div>
-                                    </li>
-                                    <li class="post-thumbnail-content mb-4">
-                                        <img src="assets/images/innerpage/blog/post-thumb3.jpg" alt="post thumb">
-                                        <div class="post-title-date">
-                                            <span class="posted-on"><a href="#">August 7, 2025</a></span>
-                                            <h5><a href="blog-details.html">AI-Powered: What’s Next for Future?</a></h5>
-                                        </div>
-                                    </li>
+                                    <?php endforeach; ?>
                                 </ul>
                             </div>
                         </div>
-                        <!--=== Sidebar Widget ===-->
+                        <!--=== Tags ===-->
                         <div class="sidebar-widget sidebar-tag-widget mb-30" data-aos="fade-up" data-aos-duration="1200">
                             <h4 class="widget-title">Popular Tags</h4>
                             <div class="widget-content">
-                                <a href="#">Automation</a>
-                                <a href="#">Branding</a>
-                                <a href="#">Digital</a>
-                                <a href="#">Networks</a>
-                                <a href="#">Supply</a>
-                                <a href="#">Technology</a>
+                                <?php foreach (array_slice($tags, 0, 12) as $t): ?>
+                                <a href="<?php echo blog_e(blog_list_url(['tag' => $t])); ?>"><?php echo blog_e($t); ?></a>
+                                <?php endforeach; ?>
                             </div>
                         </div>
                     </div>
@@ -235,7 +242,7 @@ include_once('elements/header.php')
             </div>
         </div>
     </section>
-<!--======  End Blog Standard Section  ======-->
+<!--======  End Blog Details Section  ======-->
 
 <?php
 	include_once ('elements/footer.php')

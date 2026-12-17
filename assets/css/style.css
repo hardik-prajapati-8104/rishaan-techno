@@ -6626,3 +6626,54 @@ label {
     border-radius: 0;
   }
 }
+/* ===== Blog: pagination states, filters, empty state ===== */
+.theme-pagination ul { margin: 0; padding: 0; list-style: none; }
+.theme-pagination ul li.active a {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  border-color: transparent;
+}
+.theme-pagination ul li.disabled span {
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--border-color);
+  cursor: not-allowed;
+}
+.blog-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  font-weight: 500;
+}
+.blog-filter-bar a { color: var(--primary-color); font-weight: 600; }
+.blog-empty { padding: 60px 20px; }
+.blog-empty h4 { margin-bottom: 10px; }
+.blog-empty p { margin-bottom: 25px; }
+.axis-blog-post-item.style-one .post-thumbnail { overflow: hidden; border-radius: 30px; }
+.axis-blog-post-item.style-one .post-thumbnail a { display: block; }
+.blog-details-wrapper .blog-post-item .post-content h5 { margin: 25px 0 12px; }
+.blog-details-wrapper .blog-post-item .post-content ul.blog-list { margin: 0 0 25px; padding-left: 0; list-style: none; }
+.blog-details-wrapper .blog-post-item .post-content ul.blog-list li { position: relative; padding-left: 28px; margin-bottom: 10px; }
+.blog-details-wrapper .blog-post-item .post-content ul.blog-list li::before {
+  content: "\f00c"; font-family: "Font Awesome 5 Pro"; font-weight: 900;
+  position: absolute; left: 0; top: 0; color: var(--primary-color); font-size: 14px;
+}
+.blog-post-nav { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.blog-post-nav a {
+  flex: 1 1 280px; padding: 20px 25px; border: 1px solid var(--border-color); border-radius: 30px; display: block;
+}
+.blog-post-nav a small { display: block; color: var(--primary-color); font-weight: 600; margin-bottom: 5px; }
+.blog-post-nav a:hover { background-color: var(--primary-color); color: var(--white-color); }
+.blog-post-nav a:hover small { color: var(--white-color); }
+.blog-post-nav .next { text-align: right; }
+.blog-details-wrapper .blog-post-item .post-thumbnail img { width: 100%; border-radius: 30px; }

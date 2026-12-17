@@ -866,7 +866,7 @@
                 <div class="col-lg-6">
                     <!-- Rishaan Techno Button -->
                     <div class="axis-button text-lg-end mb-60" data-aos="fade-up" data-aos-duration="1000">
-                        <a href="contact.php" class="theme-btn style-one">Explore All Articles<i class="far fa-arrow-right"></i></a>
+                        <a href="blog-grid.php" class="theme-btn style-one">Explore All Articles<i class="far fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
@@ -884,10 +884,10 @@
                                 <span><i class="far fa-user"></i>By Admin</span>
                                 <span><i class="far fa-tags"></i>Cyber Security</span>
                             </div>
-                            <h4 class="title"><a href="blog-details.php">Why Cybersecurity Is Essential for Every Modern Business</a></h4>
+                            <h4 class="title"><a href="blog-details.php?slug=importance-of-cyber-security-services-from-it-experts">Why Cybersecurity Is Essential for Every Modern Business</a></h4>
                             <p>Discover common digital threats, essential security practices, and how businesses can protect their valuable data and IT Solutions & infrastructure.</p>
                             <div class="post-bottom mt-3 d-none">
-                                <a href="blog-details.php" class="read-more style-two">
+                                <a href="blog-details.php?slug=importance-of-cyber-security-services-from-it-experts" class="read-more style-two">
                                     <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
                                 </a>
                             </div>
@@ -907,10 +907,10 @@
                                 <span><i class="far fa-user"></i>By Admin</span>
                                 <span><i class="far fa-tags"></i>Cyber Security</span>
                             </div>
-                            <h4 class="title"><a href="blog-details.php">How Emerging Technologies Are Transforming Modern Businesses</a></h4>
+                            <h4 class="title"><a href="blog-details.php?slug=how-emerging-technologies-are-reshaping-business">How Emerging Technologies Are Transforming Modern Businesses</a></h4>
                             <p>Explore how artificial intelligence, cloud computing, and automation are changing business operations and creating new growth opportunities.</p>
                             <div class="post-bottom d-none">
-                                <a href="blog-details.php" class="read-more style-two">
+                                <a href="blog-details.php?slug=how-emerging-technologies-are-reshaping-business" class="read-more style-two">
                                     <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
                                 </a>
                             </div>
@@ -930,10 +930,10 @@
                                 <span><i class="far fa-user"></i>By Admin</span>
                                 <span><i class="far fa-tags"></i>Cyber Security</span>
                             </div>
-                            <h4 class="title"><a href="blog-details.php">Custom Software Development: Why Your Business Needs It</a></h4>
+                            <h4 class="title"><a href="blog-details.php?slug=how-custom-software-development-changes-the-game">Custom Software Development: Why Your Business Needs It</a></h4>
                             <p>Learn how customized software can simplify workflows, improve productivity, and provide solutions tailored to your unique business requirements.</p>
                             <div class="post-bottom d-none">
-                                <a href="blog-details.php" class="read-more style-two">
+                                <a href="blog-details.php?slug=how-custom-software-development-changes-the-game" class="read-more style-two">
                                     <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
                                 </a>
                             </div>

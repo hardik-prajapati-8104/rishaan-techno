@@ -8,7 +8,7 @@
         <meta name="description" content="AI, Agency, Technology">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <!--====== Title ======-->
-        <title>Rishaan Techno | Enterprise IT Solutions & Digital Innovation</title>
+        <title><?php echo isset($page_title) ? htmlspecialchars($page_title, ENT_QUOTES, "UTF-8") : "Rishaan Techno | Enterprise IT Solutions & Digital Innovation"; ?></title>
         <!--====== Favicon Icon ======-->
         <link rel="shortcut icon" href="assets/images/favicon.png" type="image/png">
         <!--====== Google Fonts ======-->
