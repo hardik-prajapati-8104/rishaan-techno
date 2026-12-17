@@ -29,6 +29,8 @@
         <link rel="stylesheet" href="assets/css/spacings.css">
         <!--====== Default css ======-->
         <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/header-hero-old.css">
+
         <!--====== Header & Hero css ======-->
         <link rel="stylesheet" href="assets/css/header-hero.css">
     </head>
