@@ -105,7 +105,8 @@
                                             <li>Completed:<span><?php echo prj_e($project['completed']); ?></span></li>
                                             <li>Duration:<span><?php echo prj_e($project['duration']); ?></span></li>
                                         </ul>
-                                        <a href="contact.php" class="theme-btn style-one project-info-btn">Start a Similar Project<i class="far fa-arrow-right"></i></a>
+                                        <a href="contact.php" class="theme-btn style-one project-info-btn" style="    margin-top: 40px;
+    display: flex;">Start a Similar Project<i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
