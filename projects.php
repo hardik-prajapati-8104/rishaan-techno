@@ -1,5 +1,15 @@
 <?php
-	include_once ('elements/header.php')
+	include_once ('include/projects-data.php');
+
+	/* All projects are rendered once; filtering + pagination (8 per page) run in the browser
+	   (assets/js/theme.js -> initProjectsFilter) so tabs and pages change without a page reload. */
+	$per_page   = 8;
+	$all        = projects_all();
+	$categories = project_categories();
+	foreach ($all as $i => $p) { $all[$i]['_n'] = $i; }
+
+	$page_title = 'Our Projects | Rishaan Techno';
+	include_once ('elements/header.php');
 ?>
 
     <!--======  Start Page Hero Section  ======-->
@@ -20,130 +30,51 @@
             </div>
         </section>
     <!--======  End Page Hero Section  ======-->
-        <section class="axis-project_five pt-120 pb-120">
+        <section class="axis-project_five pt-120 pb-120" id="project-list">
             <div class="container-fluid">
+                <!--=== Intro + category filter ===-->
                 <div class="row justify-content-center">
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="800">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img1.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">AI-Powered Chatbot</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
+                    <div class="col-xl-8 col-lg-10">
+                        <div class="section-title text-center mb-40" data-aos="fade-up" data-aos-duration="800">
+                            <span class="sub-title">Our Work</span>
+                            <h2 class="title">Real projects. Measurable results.</h2>
+                            <p>Explore how we have helped businesses across industries modernise their technology, strengthen security and grow faster.</p>
                         </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="1000">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img2.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">Cloud Migration</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="1200">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img3.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">Cybersecurity Upgrade</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="1400">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img4.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">Data Analytics</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="1600">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img5.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">AI-Powered Chatbot</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="1800">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img6.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">Data Analytics</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="2000">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img7.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">Data Analytics</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                        <!-- Fexo Project item -->
-                        <div class="axis-project-item style-one mb-30" data-aos="fade-up" data-aos-duration="2200">
-                            <div class="project-thumbnail">
-                                <img src="assets/images/innerpage/project/project-img8.jpg" alt="project image">
-                            </div>
-                            <div class="project-content">
-                                <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.php">Cybersecurity Upgrade</a></h4>
-                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                            </div>
-                        </div>
+                        <ul class="project-filter" id="projectFilter" aria-label="Filter projects by category">
+                            <li><a href="projects.php" data-filter="" class="active">All <span>(<?php echo count($all); ?>)</span></a></li>
+                            <?php foreach ($categories as $cat_name => $cat_total): ?>
+                            <li><a href="<?php echo prj_e(projects_list_url(1, $cat_name)); ?>" data-filter="<?php echo prj_e($cat_name); ?>"><?php echo prj_e($cat_name); ?> <span>(<?php echo (int) $cat_total; ?>)</span></a></li>
+                            <?php endforeach; ?>
+                        </ul>
                     </div>
                 </div>
+
+                <div class="row justify-content-center project-grid" id="projectGrid" data-per-page="<?php echo (int) $per_page; ?>">
+                    <?php foreach ($all as $k => $p): ?>
+                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12 project-item" data-category="<?php echo prj_e($p['category']); ?>">
+                        <!-- Fexo Project item -->
+                        <div class="axis-project-item style-one mb-30">
+                            <div class="project-thumbnail">
+                                <a href="<?php echo prj_e(project_url($p)); ?>"><?php echo project_img($p['image'], $p['title'], 'card', $p['_n']); ?></a>
+                            </div>
+                            <div class="project-content">
+                                <a href="<?php echo prj_e(projects_list_url(1, $p['category'])); ?>" class="tag" data-filter-link="<?php echo prj_e($p['category']); ?>"><?php echo prj_e($p['category']); ?></a>
+                                <h4 class="title"><a href="<?php echo prj_e(project_url($p)); ?>"><?php echo prj_e($p['title']); ?></a></h4>
+                                <a href="<?php echo prj_e(project_url($p)); ?>" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <?php endforeach; ?>
+                </div>
+
                 <div class="row">
                     <div class="col-lg-12">
-                        <div class="theme-pagination text-center mt-30" data-aos="fade-up" data-aos-duration="2400">
-                            <ul>
-                                <li><a href="#"><i class="far fa-arrow-left"></i></a></li>
-                                <li><a href="#">01</a></li>
-                                <li><a href="#">02</a></li>
-                                <li><a href="#">03</a></li>
-                                <li><a href="#"><i class="far fa-arrow-right"></i></a></li>
-                            </ul>
-                        </div>
+                        <nav class="theme-pagination project-pagination text-center mt-30" id="projectsPagination" aria-label="Projects pagination"></nav>
                     </div>
                 </div>
             </div>
         </section>
-                
+
 <?php
 	include_once ('elements/footer.php')
 ?>

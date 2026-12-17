@@ -1,0 +1,844 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "slug": "ai-powered-customer-support-chatbot",
+      "title": "AI-Powered Customer Support Chatbot",
+      "category": "AI & Data",
+      "featured": true,
+      "client": "NovaCare Health Services",
+      "location": "Austin, USA",
+      "completed": "March 2026",
+      "duration": "4 months",
+      "short": "A multilingual AI assistant that resolves common customer queries instantly and hands complex cases to human agents.",
+      "tagline": "Faster answers for customers, lighter workload for the support team.",
+      "overview": [
+        "NovaCare's support team was handling thousands of repetitive questions every week about appointments, billing and account access. Response times were growing and customer satisfaction was slipping.",
+        "We designed and built an AI chatbot trained on the company's knowledge base and past tickets. It answers routine questions in seconds, in several languages, and passes anything sensitive or complex to a human agent with the full conversation attached."
+      ],
+      "challenge": "High ticket volumes, long waiting times and inconsistent answers across agents were driving up support costs and frustrating patients.",
+      "solution": "A secure conversational assistant integrated with the booking system and helpdesk, with guardrails, analytics and a simple dashboard for the team to improve answers over time.",
+      "features": [
+        "Natural-language understanding in 5 languages",
+        "Live integration with booking and billing systems",
+        "Seamless handover to human agents",
+        "Conversation analytics and gap reports",
+        "Role-based access and data encryption",
+        "Easy knowledge-base updates for staff"
+      ],
+      "results": [
+        {
+          "title": "62% fewer tickets",
+          "text": "Routine questions are now resolved automatically without agent involvement."
+        },
+        {
+          "title": "Replies in under 5 seconds",
+          "text": "Customers get instant answers at any hour, including weekends."
+        },
+        {
+          "title": "CSAT up by 28%",
+          "text": "Customer satisfaction scores improved within the first quarter."
+        }
+      ],
+      "technologies": [
+        "Python",
+        "OpenAI API",
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "stats": [
+        {
+          "value": "62%",
+          "label": "Fewer support tickets"
+        },
+        {
+          "value": "<5s",
+          "label": "Average response time"
+        },
+        {
+          "value": "24/7",
+          "label": "Availability"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "cloud-migration-for-global-retailer",
+      "title": "Cloud Migration for a Global Retailer",
+      "category": "Cloud & Infrastructure",
+      "featured": true,
+      "client": "Veridian Retail Group",
+      "location": "London, UK",
+      "completed": "January 2026",
+      "duration": "7 months",
+      "short": "A zero-downtime migration of 40+ applications to a secure, scalable cloud platform with lower running costs.",
+      "tagline": "Moving a busy retailer to the cloud without interrupting a single sale.",
+      "overview": [
+        "Veridian ran its stores, warehouses and online shop on ageing data-centre hardware that was costly to maintain and struggled during seasonal peaks.",
+        "We assessed every workload, built a phased migration plan and moved more than 40 applications to the cloud with parallel running and rollback options, so trading continued normally throughout."
+      ],
+      "challenge": "Unpredictable peak-season traffic, high hardware costs and a hard deadline before the data-centre contract expired.",
+      "solution": "A landing-zone architecture with auto-scaling, infrastructure as code, centralised monitoring and a staged cut-over plan for each application.",
+      "features": [
+        "Full application and dependency assessment",
+        "Auto-scaling for seasonal demand",
+        "Infrastructure as code for repeatable builds",
+        "Encrypted backups and disaster recovery",
+        "Cost monitoring and budget alerts",
+        "Staff training and documentation"
+      ],
+      "results": [
+        {
+          "title": "35% lower IT costs",
+          "text": "Retired hardware and right-sized cloud resources cut annual infrastructure spend."
+        },
+        {
+          "title": "Zero downtime",
+          "text": "Every cut-over was completed outside trading hours with no customer impact."
+        },
+        {
+          "title": "3x peak capacity",
+          "text": "The platform handled the biggest sales event on record without slowdowns."
+        }
+      ],
+      "technologies": [
+        "AWS",
+        "Terraform",
+        "Kubernetes",
+        "Docker",
+        "Prometheus",
+        "Grafana"
+      ],
+      "stats": [
+        {
+          "value": "40+",
+          "label": "Applications migrated"
+        },
+        {
+          "value": "35%",
+          "label": "Cost reduction"
+        },
+        {
+          "value": "99.99%",
+          "label": "Uptime achieved"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "enterprise-cybersecurity-upgrade",
+      "title": "Enterprise Cybersecurity Upgrade",
+      "category": "Cyber Security",
+      "featured": true,
+      "client": "Sterling Financial Partners",
+      "location": "New York, USA",
+      "completed": "November 2025",
+      "duration": "5 months",
+      "short": "A full security overhaul with threat monitoring, access controls and compliance readiness for a financial services firm.",
+      "tagline": "Hardened defences and round-the-clock visibility for critical financial data.",
+      "overview": [
+        "Sterling handles sensitive client financial data and faced growing regulatory expectations and a rise in phishing attempts against its staff.",
+        "We audited the environment, closed critical gaps and introduced layered protection: multi-factor authentication, endpoint detection, network segmentation and a 24/7 monitoring service backed by a tested incident response plan."
+      ],
+      "challenge": "Legacy systems, inconsistent access rights and no central view of threats left the firm exposed and difficult to audit.",
+      "solution": "A risk-based security programme combining technology, policy and training, delivered in phases so daily operations were never disrupted.",
+      "features": [
+        "Security audit and penetration testing",
+        "Multi-factor authentication everywhere",
+        "Endpoint detection and response",
+        "Network segmentation and firewalls",
+        "24/7 security monitoring",
+        "Staff phishing awareness training"
+      ],
+      "results": [
+        {
+          "title": "94% fewer alerts to triage",
+          "text": "Better tuning and automation removed noise so analysts focus on real threats."
+        },
+        {
+          "title": "Audit passed first time",
+          "text": "The firm met its compliance requirements with no major findings."
+        },
+        {
+          "title": "Phishing clicks down 80%",
+          "text": "Regular training and simulations changed staff behaviour measurably."
+        }
+      ],
+      "technologies": [
+        "Microsoft Defender",
+        "Splunk",
+        "Palo Alto",
+        "Okta",
+        "Nessus",
+        "Azure AD"
+      ],
+      "stats": [
+        {
+          "value": "80%",
+          "label": "Fewer phishing clicks"
+        },
+        {
+          "value": "24/7",
+          "label": "Threat monitoring"
+        },
+        {
+          "value": "0",
+          "label": "Major audit findings"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "real-time-sales-analytics-dashboard",
+      "title": "Real-Time Sales Analytics Dashboard",
+      "category": "AI & Data",
+      "featured": false,
+      "client": "Brightline Distribution",
+      "location": "Toronto, Canada",
+      "completed": "August 2025",
+      "duration": "3 months",
+      "short": "Live dashboards that combine sales, stock and delivery data so managers can act on facts instead of month-old reports.",
+      "tagline": "One trusted view of the business, updated in real time.",
+      "overview": [
+        "Brightline's managers relied on spreadsheets that were assembled by hand at month end, so problems were discovered weeks too late.",
+        "We connected the sales, inventory and logistics systems into a single data warehouse and built interactive dashboards with the few measures each team needs, refreshed automatically throughout the day."
+      ],
+      "challenge": "Data was scattered across five systems with different definitions, which made reports slow, inconsistent and hard to trust.",
+      "solution": "An automated data pipeline, agreed metric definitions and role-based dashboards for sales, operations and finance.",
+      "features": [
+        "Automated data pipelines from 5 systems",
+        "Role-based executive and team dashboards",
+        "Drill-down by product, region and customer",
+        "Scheduled email summaries",
+        "Alerts for stock-outs and margin drops",
+        "Secure single sign-on access"
+      ],
+      "results": [
+        {
+          "title": "Reports in minutes, not days",
+          "text": "Month-end reporting that took three days is now instant."
+        },
+        {
+          "title": "18% less dead stock",
+          "text": "Earlier visibility of slow movers improved purchasing decisions."
+        },
+        {
+          "title": "One version of the truth",
+          "text": "Every team now works from the same agreed numbers."
+        }
+      ],
+      "technologies": [
+        "Power BI",
+        "SQL Server",
+        "Azure Data Factory",
+        "Python",
+        "dbt",
+        "Snowflake"
+      ],
+      "stats": [
+        {
+          "value": "5",
+          "label": "Systems unified"
+        },
+        {
+          "value": "18%",
+          "label": "Less dead stock"
+        },
+        {
+          "value": "3 days",
+          "label": "Saved every month"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "custom-erp-crm-platform",
+      "title": "Custom ERP & CRM Platform",
+      "category": "Software & Apps",
+      "featured": false,
+      "client": "Atlas Manufacturing Co.",
+      "location": "Chicago, USA",
+      "completed": "October 2025",
+      "duration": "9 months",
+      "short": "A tailor-made platform that unifies orders, inventory, production and customer management in one system.",
+      "tagline": "Replacing disconnected tools with one platform built around the way the business works.",
+      "overview": [
+        "Atlas managed orders, stock, production and customers in separate spreadsheets and legacy tools, which led to duplicated work and costly errors.",
+        "We built a custom ERP and CRM platform around their real workflow, with integrations to accounting and shipping, detailed permissions and reports that give leadership a clear daily picture."
+      ],
+      "challenge": "Disconnected systems caused order errors, stock mismatches and no reliable way to track customer history.",
+      "solution": "A modular web platform delivered in stages, starting with orders and inventory, then production planning, CRM and reporting.",
+      "features": [
+        "Order, inventory and production modules",
+        "Customer and lead management",
+        "Integrations with accounting and shipping",
+        "Role-based permissions and audit trail",
+        "Custom reports and exports",
+        "Mobile-friendly interface for the shop floor"
+      ],
+      "results": [
+        {
+          "title": "45% less manual entry",
+          "text": "Staff no longer re-key the same data into multiple tools."
+        },
+        {
+          "title": "Order errors down 70%",
+          "text": "Validation and a single source of data removed most mistakes."
+        },
+        {
+          "title": "Faster quoting",
+          "text": "Sales can now prepare accurate quotes in minutes."
+        }
+      ],
+      "technologies": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Vue.js",
+        "REST APIs",
+        "Docker"
+      ],
+      "stats": [
+        {
+          "value": "45%",
+          "label": "Less manual entry"
+        },
+        {
+          "value": "70%",
+          "label": "Fewer order errors"
+        },
+        {
+          "value": "6",
+          "label": "Modules delivered"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "ecommerce-platform-redesign",
+      "title": "E-Commerce Platform Redesign",
+      "category": "Web & E-Commerce",
+      "featured": false,
+      "client": "Urban Thread Fashion",
+      "location": "Sydney, Australia",
+      "completed": "December 2025",
+      "duration": "4 months",
+      "short": "A faster, mobile-first online store with a streamlined checkout that lifted conversions and average order value.",
+      "tagline": "A store that loads quickly, feels effortless and converts more visitors into buyers.",
+      "overview": [
+        "Urban Thread's online store was slow on mobile, and shoppers were abandoning their carts at an unusually high rate.",
+        "We redesigned the storefront with clearer product pages, smarter search and filtering, a shorter checkout and local payment options, while improving page speed across the whole site."
+      ],
+      "challenge": "Slow pages, a complicated checkout and limited payment methods were costing sales, especially on mobile devices.",
+      "solution": "A performance-focused redesign with a simplified checkout, saved carts, personalised recommendations and a connected inventory system.",
+      "features": [
+        "Mobile-first responsive design",
+        "One-page express checkout",
+        "Multiple payment gateways and wallets",
+        "Smart search, filters and recommendations",
+        "Inventory and order system integration",
+        "SEO and analytics setup"
+      ],
+      "results": [
+        {
+          "title": "Conversion up 41%",
+          "text": "More visitors completed their purchase after the checkout redesign."
+        },
+        {
+          "title": "Page load 2.8s faster",
+          "text": "Optimised images and code made the store much quicker on phones."
+        },
+        {
+          "title": "Cart abandonment down 30%",
+          "text": "A simpler checkout and saved carts brought shoppers back."
+        }
+      ],
+      "technologies": [
+        "Shopify Plus",
+        "Liquid",
+        "JavaScript",
+        "Stripe",
+        "Klaviyo",
+        "Google Analytics"
+      ],
+      "stats": [
+        {
+          "value": "41%",
+          "label": "Higher conversion"
+        },
+        {
+          "value": "2.8s",
+          "label": "Faster page load"
+        },
+        {
+          "value": "30%",
+          "label": "Fewer abandoned carts"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "food-delivery-mobile-app",
+      "title": "Food Delivery Mobile App",
+      "category": "Software & Apps",
+      "featured": false,
+      "client": "QuickBite Local",
+      "location": "Dubai, UAE",
+      "completed": "May 2026",
+      "duration": "6 months",
+      "short": "iOS and Android apps for ordering, live delivery tracking and loyalty rewards, with a restaurant management panel.",
+      "tagline": "From craving to doorstep with live tracking at every step.",
+      "overview": [
+        "QuickBite wanted to compete with larger delivery platforms by offering a faster, friendlier experience to customers and better tools to partner restaurants.",
+        "We built native-quality iOS and Android apps for customers and drivers, plus a web panel for restaurants, with real-time order tracking, secure payments and a points-based loyalty programme."
+      ],
+      "challenge": "Reliable real-time tracking, multi-role apps and secure payments all had to work smoothly under heavy evening demand.",
+      "solution": "A cross-platform app architecture with a scalable real-time backend, push notifications and a restaurant dashboard to manage menus and orders.",
+      "features": [
+        "Customer, driver and restaurant apps",
+        "Live map tracking and ETAs",
+        "Secure in-app payments",
+        "Loyalty points and promotions",
+        "Push notifications for every order stage",
+        "Admin analytics dashboard"
+      ],
+      "results": [
+        {
+          "title": "50,000+ downloads",
+          "text": "The apps reached their first-year download target within three months."
+        },
+        {
+          "title": "4.7 store rating",
+          "text": "Customers praised the speed and simplicity of ordering."
+        },
+        {
+          "title": "25% repeat orders",
+          "text": "Loyalty rewards increased the share of returning customers."
+        }
+      ],
+      "technologies": [
+        "React Native",
+        "Node.js",
+        "Firebase",
+        "Google Maps API",
+        "Stripe",
+        "MongoDB"
+      ],
+      "stats": [
+        {
+          "value": "50K+",
+          "label": "App downloads"
+        },
+        {
+          "value": "4.7",
+          "label": "Average store rating"
+        },
+        {
+          "value": "25%",
+          "label": "More repeat orders"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "corporate-website-redesign",
+      "title": "Corporate Website Redesign",
+      "category": "Web & E-Commerce",
+      "featured": false,
+      "client": "Meridian Engineering",
+      "location": "Singapore",
+      "completed": "September 2025",
+      "duration": "3 months",
+      "short": "A modern, fast and search-friendly corporate website that presents the firm's expertise and generates qualified enquiries.",
+      "tagline": "A website that matches the quality of the work behind it.",
+      "overview": [
+        "Meridian's old website looked dated, was difficult to update and did not reflect the scale of its projects.",
+        "We redesigned the site with a clear structure, strong project case studies and an easy content management system, and built it for speed, accessibility and search visibility."
+      ],
+      "challenge": "An outdated design, slow loading and poor search rankings meant few enquiries came through the website.",
+      "solution": "A responsive redesign with refreshed branding, structured case studies, optimised content and conversion-focused contact paths.",
+      "features": [
+        "Responsive design for all devices",
+        "Case-study and portfolio sections",
+        "Easy-to-use content management",
+        "On-page SEO and structured data",
+        "Fast loading and accessibility checks",
+        "Enquiry forms with email notifications"
+      ],
+      "results": [
+        {
+          "title": "Enquiries up 120%",
+          "text": "Clearer calls to action and better rankings brought in more leads."
+        },
+        {
+          "title": "Load time under 2s",
+          "text": "Optimised assets made every page feel instant."
+        },
+        {
+          "title": "Top-3 for key terms",
+          "text": "Improved content and structure lifted search positions."
+        }
+      ],
+      "technologies": [
+        "PHP",
+        "Bootstrap",
+        "MySQL",
+        "JavaScript",
+        "Schema.org",
+        "Cloudflare"
+      ],
+      "stats": [
+        {
+          "value": "120%",
+          "label": "More enquiries"
+        },
+        {
+          "value": "<2s",
+          "label": "Page load time"
+        },
+        {
+          "value": "95+",
+          "label": "Lighthouse score"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "saas-ui-ux-design-system",
+      "title": "SaaS Product UI/UX Design System",
+      "category": "Design & Marketing",
+      "featured": false,
+      "client": "Pulse Analytics",
+      "location": "Berlin, Germany",
+      "completed": "February 2026",
+      "duration": "3 months",
+      "short": "A complete design system and redesigned user experience that made a complex analytics product simple to use.",
+      "tagline": "Clarity for complex software, through research-led design.",
+      "overview": [
+        "Pulse's product was powerful but difficult to learn, which led to low activation and high churn among new customers.",
+        "Through user interviews and usability testing we redesigned the key journeys and created a reusable design system of components, patterns and guidelines that keeps every future feature consistent."
+      ],
+      "challenge": "A cluttered interface and inconsistent patterns made onboarding hard and slowed the development team.",
+      "solution": "Research, simplified user flows, a documented component library and a clickable prototype validated with real users.",
+      "features": [
+        "User research and usability testing",
+        "Redesigned onboarding and dashboards",
+        "Reusable component library",
+        "Documented design guidelines",
+        "Accessible colour and typography system",
+        "Developer hand-off specifications"
+      ],
+      "results": [
+        {
+          "title": "Activation up 36%",
+          "text": "More new users reached their first success inside the product."
+        },
+        {
+          "title": "Build time down 40%",
+          "text": "Reusable components let developers ship screens much faster."
+        },
+        {
+          "title": "Support requests down 25%",
+          "text": "A clearer interface reduced \"how do I\" questions."
+        }
+      ],
+      "technologies": [
+        "Figma",
+        "Storybook",
+        "React",
+        "Tailwind CSS",
+        "Maze",
+        "Notion"
+      ],
+      "stats": [
+        {
+          "value": "36%",
+          "label": "Higher activation"
+        },
+        {
+          "value": "40%",
+          "label": "Faster build time"
+        },
+        {
+          "value": "120+",
+          "label": "Components documented"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1609921212029-bb5a28e60960?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "network-infrastructure-modernisation",
+      "title": "Network & IT Infrastructure Modernisation",
+      "category": "Cloud & Infrastructure",
+      "featured": false,
+      "client": "Crestview Group of Schools",
+      "location": "Manchester, UK",
+      "completed": "July 2025",
+      "duration": "4 months",
+      "short": "A secure, high-speed network and updated server environment connecting 12 campuses with reliable Wi-Fi and central management.",
+      "tagline": "Reliable connectivity for every classroom, managed from one place.",
+      "overview": [
+        "Crestview's campuses suffered from unreliable Wi-Fi, ageing switches and servers that were difficult to support, which disrupted lessons and administration.",
+        "We redesigned the network, replaced core equipment, deployed managed Wi-Fi across all campuses and introduced central monitoring so issues are found and fixed before staff notice them."
+      ],
+      "challenge": "Ageing equipment, inconsistent configuration across sites and limited monitoring caused frequent outages.",
+      "solution": "A standardised network design, managed wireless, secure segmentation for students and staff, and proactive monitoring with a support SLA.",
+      "features": [
+        "Network redesign for 12 campuses",
+        "Managed enterprise Wi-Fi",
+        "Student and staff network segmentation",
+        "Server consolidation and virtualisation",
+        "Central monitoring and alerting",
+        "Documentation and staff handover"
+      ],
+      "results": [
+        {
+          "title": "Outages down 90%",
+          "text": "Stable equipment and monitoring almost eliminated unplanned downtime."
+        },
+        {
+          "title": "10x faster Wi-Fi",
+          "text": "Classrooms now support full-class online learning at once."
+        },
+        {
+          "title": "One central console",
+          "text": "The IT team manages every campus from a single dashboard."
+        }
+      ],
+      "technologies": [
+        "Cisco",
+        "Ubiquiti",
+        "VMware",
+        "Fortinet",
+        "Zabbix",
+        "Windows Server"
+      ],
+      "stats": [
+        {
+          "value": "12",
+          "label": "Campuses connected"
+        },
+        {
+          "value": "90%",
+          "label": "Fewer outages"
+        },
+        {
+          "value": "10x",
+          "label": "Faster Wi-Fi"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "logistics-fleet-management-software",
+      "title": "Logistics & Fleet Management Software",
+      "category": "Software & Apps",
+      "featured": false,
+      "client": "TransGlobe Logistics",
+      "location": "Rotterdam, Netherlands",
+      "completed": "April 2026",
+      "duration": "8 months",
+      "short": "Custom fleet and route management software that cut fuel costs and gave dispatchers a live view of every vehicle.",
+      "tagline": "Smarter routes, lower costs and full visibility across the fleet.",
+      "overview": [
+        "TransGlobe coordinated more than 300 vehicles using phone calls and spreadsheets, which made planning slow and delivery times unpredictable.",
+        "We developed a custom platform with live GPS tracking, automatic route optimisation, driver mobile apps and customer delivery notifications, all connected to their existing order system."
+      ],
+      "challenge": "Manual planning, no live visibility and rising fuel costs made it hard to meet delivery promises.",
+      "solution": "A real-time fleet platform with route optimisation, driver apps, proof of delivery and management reporting.",
+      "features": [
+        "Live GPS tracking of 300+ vehicles",
+        "Automatic route optimisation",
+        "Driver app with proof of delivery",
+        "Customer delivery notifications",
+        "Maintenance and fuel reporting",
+        "Integration with order management"
+      ],
+      "results": [
+        {
+          "title": "22% lower fuel costs",
+          "text": "Optimised routes reduced mileage and idle time across the fleet."
+        },
+        {
+          "title": "On-time delivery 96%",
+          "text": "Dispatchers react to delays as they happen, not afterwards."
+        },
+        {
+          "title": "Planning time halved",
+          "text": "Daily route planning that took hours now takes minutes."
+        }
+      ],
+      "technologies": [
+        "Laravel",
+        "React",
+        "PostgreSQL",
+        "Google Maps API",
+        "Redis",
+        "AWS"
+      ],
+      "stats": [
+        {
+          "value": "300+",
+          "label": "Vehicles tracked"
+        },
+        {
+          "value": "22%",
+          "label": "Lower fuel costs"
+        },
+        {
+          "value": "96%",
+          "label": "On-time delivery"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "digital-marketing-seo-growth-campaign",
+      "title": "Digital Marketing & SEO Growth Campaign",
+      "category": "Design & Marketing",
+      "featured": false,
+      "client": "Greenleaf Organics",
+      "location": "Los Angeles, USA",
+      "completed": "June 2026",
+      "duration": "6 months",
+      "short": "A search and content-led campaign that tripled organic traffic and increased online sales for a growing brand.",
+      "tagline": "Sustainable growth through search, content and data-driven optimisation.",
+      "overview": [
+        "Greenleaf had a strong product but relied almost entirely on paid ads, which made growth expensive and unpredictable.",
+        "We rebuilt the site structure for search, created a content programme around the questions customers actually ask, and set up analytics and conversion tracking to guide every decision."
+      ],
+      "challenge": "High advertising costs, low organic visibility and no clear tracking of which activity produced sales.",
+      "solution": "Technical SEO, a keyword-led content calendar, email automation and a monthly performance review based on revenue, not vanity metrics.",
+      "features": [
+        "Technical SEO audit and fixes",
+        "Keyword research and content plan",
+        "Blog and landing page creation",
+        "Email marketing automation",
+        "Conversion and revenue tracking",
+        "Monthly reporting and strategy review"
+      ],
+      "results": [
+        {
+          "title": "Organic traffic x3",
+          "text": "Search visits tripled within six months of launching the campaign."
+        },
+        {
+          "title": "Ad spend down 28%",
+          "text": "Stronger organic results reduced dependence on paid advertising."
+        },
+        {
+          "title": "Online sales up 54%",
+          "text": "Better-targeted traffic converted into more orders."
+        }
+      ],
+      "technologies": [
+        "Google Analytics 4",
+        "Search Console",
+        "Semrush",
+        "Mailchimp",
+        "WordPress",
+        "Looker Studio"
+      ],
+      "stats": [
+        {
+          "value": "3x",
+          "label": "Organic traffic"
+        },
+        {
+          "value": "54%",
+          "label": "More online sales"
+        },
+        {
+          "value": "28%",
+          "label": "Lower ad spend"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&h=890&q=80",
+      "hero": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1400&h=620&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=800&h=560&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&h=560&q=80"
+      ]
+    }
+  ]
+}

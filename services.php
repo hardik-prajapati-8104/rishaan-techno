@@ -1,6 +1,8 @@
 <?php
 	include_once ('include/services-data.php');
 	$services = services_all();
+	include_once ('include/projects-data.php');
+	$featured_projects = projects_featured(3);
 	$page_title = 'Our IT Services | Rishaan Techno';
 	include_once ('elements/header.php')
 ?>
@@ -165,44 +167,22 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- Project Cards (hover to expand) -->
+                        <!-- Project Cards (hover to expand) - content comes from data/projects.json -->
                         <div class="project-accordion" data-aos="fade-up" data-aos-duration="1000">
+                            <?php foreach ($featured_projects as $fi => $fp): ?>
                             <!-- Project Card -->
-                            <article class="pa-item is-default" tabindex="0">
-                                <img src="assets/images/innerpage/project/project-sl1.jpg" alt="Custom Software Development">
+                            <article class="pa-item<?php echo $fi === 0 ? ' is-default' : ''; ?>" tabindex="0">
+                                <?php echo project_img($fp['image'], $fp['title'], 'card', $fp['_n']); ?>
                                 <div class="pa-overlay"></div>
-                                <span class="pa-badge">Web Development</span>
+                                <span class="pa-badge"><?php echo prj_e($fp['category']); ?></span>
                                 <div class="pa-content">
-                                    <span class="pa-tags">Design, Code, Launch</span>
-                                    <h4 class="title"><a href="project-details.php">Custom Software Development</a></h4>
-                                    <p>Fast, scalable web applications built around your workflow, from first design to launch and ongoing support.</p>
-                                    <a href="project-details.php" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
+                                    <span class="pa-tags"><?php echo prj_e(implode(', ', array_slice($fp['technologies'], 0, 3))); ?></span>
+                                    <h4 class="title"><a href="<?php echo prj_e(project_url($fp)); ?>"><?php echo prj_e($fp['title']); ?></a></h4>
+                                    <p><?php echo prj_e($fp['short']); ?></p>
+                                    <a href="<?php echo prj_e(project_url($fp)); ?>" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
                                 </div>
                             </article>
-                            <!-- Project Card -->
-                            <article class="pa-item" tabindex="0">
-                                <img src="assets/images/innerpage/project/project-sl2.jpg" alt="Cybersecurity Upgrade">
-                                <div class="pa-overlay"></div>
-                                <span class="pa-badge">Cyber Security</span>
-                                <div class="pa-content">
-                                    <span class="pa-tags">Business, Design, Development</span>
-                                    <h4 class="title"><a href="project-details.php">Cybersecurity Upgrade</a></h4>
-                                    <p>Hardened infrastructure, threat monitoring and compliance upgrades that keep critical business data protected around the clock.</p>
-                                    <a href="project-details.php" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
-                                </div>
-                            </article>
-                            <!-- Project Card -->
-                            <article class="pa-item" tabindex="0">
-                                <img src="assets/images/innerpage/project/project-sl3.jpg" alt="Cloud Migration Platform">
-                                <div class="pa-overlay"></div>
-                                <span class="pa-badge">Cloud &amp; IT Consulting</span>
-                                <div class="pa-content">
-                                    <span class="pa-tags">Strategy, Cloud, Support</span>
-                                    <h4 class="title"><a href="project-details.php">Cloud Migration Platform</a></h4>
-                                    <p>A secure move to the cloud with zero downtime, better performance and lower running costs for a growing team.</p>
-                                    <a href="project-details.php" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
-                                </div>
-                            </article>
+                            <?php endforeach; ?>
                         </div>
                     </div>
                 </section>
