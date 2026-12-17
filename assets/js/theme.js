@@ -176,6 +176,55 @@
         });
     }
 
+    //===== Hero particle visual (left side, canvas)
+    (function () {
+        var canvas = document.querySelector('.rt-hero-canvas');
+        if (!canvas || !canvas.getContext) return;
+        var ctx = canvas.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var N = 420, pts = [], i;
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        for (i = 0; i < N; i++) {
+            var y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), th = i * 2.399963;
+            var k = 0.72 + Math.random() * 0.28;
+            pts.push({ x: Math.cos(th) * r * k, y: y * k, z: Math.sin(th) * r * k, s: 1.2 + Math.random() * 3.6 });
+        }
+        function resize() {
+            var b = canvas.getBoundingClientRect();
+            W = b.width; H = b.height;
+            canvas.width = W * dpr; canvas.height = H * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        var ang = 0, mx = 0, my = 0;
+        window.addEventListener('mousemove', function (e) {
+            mx = (e.clientX / window.innerWidth - 0.5); my = (e.clientY / window.innerHeight - 0.5);
+        });
+        function frame() {
+            ctx.clearRect(0, 0, W, H);
+            var R = Math.min(W, H) * 0.42, cx = W / 2, cy = H / 2;
+            var ca = Math.cos(ang), sa = Math.sin(ang), tx = my * 0.5, ct = Math.cos(tx), st = Math.sin(tx);
+            var out = [];
+            for (var n = 0; n < pts.length; n++) {
+                var p = pts[n];
+                var x = p.x * ca - p.z * sa, z = p.x * sa + p.z * ca;
+                var y2 = p.y * ct - z * st, z2 = p.y * st + z * ct;
+                out.push({ x: cx + x * R, y: cy + y2 * R, z: z2, s: p.s });
+            }
+            out.sort(function (a, b) { return a.z - b.z; });
+            for (n = 0; n < out.length; n++) {
+                var q = out[n], d = (q.z + 1) / 2, rad = q.s * (0.55 + d * 0.9);
+                var g = ctx.createRadialGradient(q.x - rad * 0.3, q.y - rad * 0.3, 0, q.x, q.y, rad);
+                g.addColorStop(0, 'rgba(215,225,255,' + (0.55 + d * 0.45) + ')');
+                g.addColorStop(0.5, 'rgba(224,49,49,' + (0.45 + d * 0.5) + ')');
+                g.addColorStop(1, 'rgba(25,35,95,' + (0.35 + d * 0.4) + ')');
+                ctx.fillStyle = g;
+                ctx.beginPath(); ctx.arc(q.x, q.y, rad, 0, 6.2832); ctx.fill();
+            }
+            if (!reduce) { ang += 0.0035 + mx * 0.002; requestAnimationFrame(frame); }
+        }
+        resize(); frame();
+        window.addEventListener('resize', function () { resize(); if (reduce) frame(); });
+    })();
+
     //===== Slick Slider
     //===== Home Hero Slider (fade + numbered progress tabs, like the reference)
     if ($('.rt-hero-slider').length) {
@@ -675,129 +724,6 @@
         show(1, false);
     }
 
-    //===== Projects page: category tabs + pagination without page reload
-
-    function initProjectsFilter() {
-        var grid = document.getElementById('projectGrid');
-        var nav = document.getElementById('projectsPagination');
-        var filterBar = document.getElementById('projectFilter');
-        if (!grid || !nav || !filterBar) return;
-
-        var items = Array.prototype.slice.call(grid.querySelectorAll('.project-item'));
-        var tabs = Array.prototype.slice.call(filterBar.querySelectorAll('a[data-filter]'));
-        var perPage = parseInt(grid.getAttribute('data-per-page'), 10) || 8;
-        var validCats = tabs.map(function (t) { return t.getAttribute('data-filter'); });
-        var state = { cat: '', page: 1 };
-        var pagesCount = 1;
-
-        function pad(n) { return n < 10 ? '0' + n : '' + n; }
-
-        function readUrl() {
-            var q = new URLSearchParams(window.location.search);
-            var cat = q.get('category') || '';
-            var page = parseInt(q.get('page'), 10) || 1;
-            state.cat = validCats.indexOf(cat) > -1 ? cat : '';
-            state.page = page < 1 ? 1 : page;
-        }
-
-        function buildUrl() {
-            var q = new URLSearchParams();
-            if (state.cat) q.set('category', state.cat);
-            if (state.page > 1) q.set('page', state.page);
-            var s = q.toString();
-            return window.location.pathname + (s ? '?' + s : '');
-        }
-
-        function renderPagination() {
-            if (pagesCount <= 1) { nav.innerHTML = ''; nav.style.display = 'none'; return; }
-            nav.style.display = '';
-            var html = '<ul>';
-            html += '<li><a href="#" data-page="' + (state.page - 1) + '" aria-label="Previous page" class="' + (state.page === 1 ? 'disabled' : '') + '"><i class="far fa-arrow-left"></i></a></li>';
-            for (var i = 1; i <= pagesCount; i++) {
-                html += '<li><a href="#" data-page="' + i + '" class="' + (i === state.page ? 'active' : '') + '"' + (i === state.page ? ' aria-current="page"' : '') + '>' + pad(i) + '</a></li>';
-            }
-            html += '<li><a href="#" data-page="' + (state.page + 1) + '" aria-label="Next page" class="' + (state.page === pagesCount ? 'disabled' : '') + '"><i class="far fa-arrow-right"></i></a></li>';
-            html += '</ul>';
-            nav.innerHTML = html;
-        }
-
-        function render(scrollToGrid) {
-            var matching = items.filter(function (el) {
-                return !state.cat || el.getAttribute('data-category') === state.cat;
-            });
-            pagesCount = Math.max(1, Math.ceil(matching.length / perPage));
-            if (state.page > pagesCount) state.page = pagesCount;
-            var start = (state.page - 1) * perPage, end = start + perPage;
-
-            items.forEach(function (el) {
-                el.classList.remove('project-fade');
-                el.style.display = 'none';
-            });
-            matching.forEach(function (el, i) {
-                if (i >= start && i < end) {
-                    el.style.display = '';
-                    void el.offsetWidth; // restart the fade animation
-                    el.classList.add('project-fade');
-                }
-            });
-
-            tabs.forEach(function (t) {
-                var on = t.getAttribute('data-filter') === state.cat;
-                t.classList.toggle('active', on);
-                if (on) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current');
-            });
-            renderPagination();
-
-            if (scrollToGrid) {
-                var top = grid.getBoundingClientRect().top;
-                if (top < 120 || top > window.innerHeight * 0.7) {
-                    window.scrollTo({ top: Math.max(0, top + window.pageYOffset - 140), behavior: 'smooth' });
-                }
-            }
-        }
-
-        function go(cat, page, scrollToGrid) {
-            state.cat = cat;
-            state.page = page;
-            render(scrollToGrid);
-            if (window.history && history.pushState) {
-                history.pushState({ cat: state.cat, page: state.page }, '', buildUrl());
-            }
-        }
-
-        filterBar.addEventListener('click', function (e) {
-            var a = e.target.closest('a[data-filter]');
-            if (!a) return;
-            e.preventDefault();
-            go(a.getAttribute('data-filter'), 1, false);
-        });
-
-        // category links on the cards also filter in place
-        grid.addEventListener('click', function (e) {
-            var a = e.target.closest('a[data-filter-link]');
-            if (!a) return;
-            e.preventDefault();
-            go(a.getAttribute('data-filter-link'), 1, false);
-            filterBar.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        });
-
-        nav.addEventListener('click', function (e) {
-            var a = e.target.closest('a[data-page]');
-            if (!a) return;
-            e.preventDefault();
-            if (a.classList.contains('disabled') || a.classList.contains('active')) return;
-            go(state.cat, parseInt(a.getAttribute('data-page'), 10), true);
-        });
-
-        window.addEventListener('popstate', function () {
-            readUrl();
-            render(false);
-        });
-
-        readUrl();
-        render(false);
-    }
-
     //===== Services Swiper (home page)
 
     function initServiceSwiper() {
@@ -839,7 +765,6 @@
         dynamicBackground();
         initServiceSwiper();
         initServicesPagination();
-        initProjectsFilter();
     });
 
 })(window.jQuery);

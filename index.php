@@ -4,30 +4,23 @@
 
 <!--======  Start Hero Section  ======-->
     <section class="rt-hero">
-        <div class="rt-shape rt-shape-one"><img src="assets/images/home-three/hero/shape1.png" class="rotate360" alt=""></div>
-        <div class="rt-shape rt-shape-two"><img src="assets/images/home-three/hero/shape.png" class="animate-float-bob-x" alt=""></div>
-        <div class="rt-hero-slider">
-            <!-- Slide 1 -->
+        <div class="rt-hero-main">
+            <!-- animated particle visual (left side) -->
+            <canvas class="rt-hero-canvas" aria-hidden="true"></canvas>
+            <div class="rt-hero-slider">
             <div class="rt-slide">
-                <div class="rt-slide-bg" data-src="assets/images/home-three/hero/hero-bg.jpg"></div>
                 <div class="rt-slide-inner">
                     <div class="container">
-                        <div class="row align-items-center">
-                            <div class="col-xl-8">
+                        <div class="row justify-content-end">
+                            <div class="col-xl-7 col-lg-9">
                                 <div class="rt-hero-content">
                                     <span class="rt-tag rt-anim">Innovate transform succeed</span>
                                     <h1 class="rt-anim rt-d1">IT Solutions &amp; <span>Software Development</span></h1>
                                     <p class="rt-anim rt-d2">Experience peace of mind with our trusted technology services designed to keep your company running smoothly. We provide reliable, scalable and secure solutions.</p>
                                     <div class="rt-hero-btns rt-anim rt-d3">
-                                        <a href="services.php" class="theme-btn style-one">View All Services<i class="far fa-arrow-right"></i></a>
-                                        <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+                                        <a href="services.php" class="theme-btn style-one">View All Services</a>
+                                        <a href="contact.php" class="rt-btn-outline">Talk to an expert</a>
                                     </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 d-none d-xl-block">
-                                <div class="rt-hero-card rt-anim rt-d4">
-                                    <h3>Provide best service for your business</h3>
-                                    <a href="services.php">View All Services<i class="far fa-arrow-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -35,27 +28,19 @@
                 </div>
             </div>
 
-            <!-- Slide 2 -->
             <div class="rt-slide">
-                <div class="rt-slide-bg" data-src="assets/images/home-three/hero/hero-bg2.jpg"></div>
                 <div class="rt-slide-inner">
                     <div class="container">
-                        <div class="row align-items-center">
-                            <div class="col-xl-8">
+                        <div class="row justify-content-end">
+                            <div class="col-xl-7 col-lg-9">
                                 <div class="rt-hero-content">
                                     <span class="rt-tag rt-anim">Build smarter, scale faster</span>
                                     <h1 class="rt-anim rt-d1">Custom Software &amp; <span>Cloud Solutions</span></h1>
                                     <p class="rt-anim rt-d2">From idea to launch, our engineers design, build and maintain modern web, mobile and cloud platforms that grow together with your business.</p>
                                     <div class="rt-hero-btns rt-anim rt-d3">
-                                        <a href="services.php" class="theme-btn style-one">Explore Services<i class="far fa-arrow-right"></i></a>
-                                        <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+                                        <a href="projects.php" class="theme-btn style-one">Explore Our Work</a>
+                                        <a href="contact.php" class="rt-btn-outline">Talk to an expert</a>
                                     </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 d-none d-xl-block">
-                                <div class="rt-hero-card rt-anim rt-d4">
-                                    <h3>Reliable engineering for every stage of growth</h3>
-                                    <a href="projects.php">See Our Projects<i class="far fa-arrow-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -63,27 +48,19 @@
                 </div>
             </div>
 
-            <!-- Slide 3 -->
             <div class="rt-slide">
-                <div class="rt-slide-bg" data-src="assets/images/home-three/bg/choose-bg.jpg"></div>
                 <div class="rt-slide-inner">
                     <div class="container">
-                        <div class="row align-items-center">
-                            <div class="col-xl-8">
+                        <div class="row justify-content-end">
+                            <div class="col-xl-7 col-lg-9">
                                 <div class="rt-hero-content">
                                     <span class="rt-tag rt-anim">Secure, reliable, future-ready</span>
                                     <h1 class="rt-anim rt-d1">IT Consulting &amp; <span>Digital Innovation</span></h1>
                                     <p class="rt-anim rt-d2">Our expert team helps you plan, protect and modernise your technology so you can focus on what matters most &mdash; growing your business.</p>
                                     <div class="rt-hero-btns rt-anim rt-d3">
-                                        <a href="contact.php" class="theme-btn style-one">Get Free Consultation<i class="far fa-arrow-right"></i></a>
-                                        <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+                                        <a href="contact.php" class="theme-btn style-one">Get Free Consultation</a>
+                                        <a href="contact.php" class="rt-btn-outline">Talk to an expert</a>
                                     </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-4 d-none d-xl-block">
-                                <div class="rt-hero-card rt-anim rt-d4">
-                                    <h3>Technology partners you can trust</h3>
-                                    <a href="about.php">About Our Company<i class="far fa-arrow-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -91,14 +68,57 @@
                 </div>
             </div>
         </div>
-        <!-- Numbered progress tabs -->
-        <div class="rt-hero-tabs">
-            <div class="container">
-                <div class="rt-tabs-row">
-                    <button type="button" class="rt-tab active"><span class="rt-tab-line"><i></i></span><em>01.</em>Development</button>
-                    <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>02.</em>Cloud</button>
-                    <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>03.</em>Consulting</button>
+            <!-- Numbered progress tabs -->
+            <div class="rt-hero-tabs">
+                <div class="container">
+                    <div class="rt-tabs-row">
+                        <button type="button" class="rt-tab active"><span class="rt-tab-line"><i></i></span><em>01.</em>Development</button>
+                        <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>02.</em>Cloud</button>
+                        <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>03.</em>Consulting</button>
+                    </div>
                 </div>
+            </div>
+        </div>
+
+        <!-- Technologies marquee -->
+        <div class="rt-tech-strip" aria-label="Technologies we work with">
+            <div class="rt-tech-track">
+                <ul class="rt-tech-list">
+                <li class="rt-tech-item"><img src="assets/images/tech/html5.svg" alt="HTML5" loading="lazy" width="48" height="48"><span>HTML5</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/css3.svg" alt="CSS3" loading="lazy" width="48" height="48"><span>CSS3</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/javascript.svg" alt="JavaScript" loading="lazy" width="48" height="48"><span>JavaScript</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/typescript.svg" alt="TypeScript" loading="lazy" width="48" height="48"><span>TypeScript</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/react.svg" alt="React" loading="lazy" width="48" height="48"><span>React</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/angularjs.svg" alt="Angular" loading="lazy" width="48" height="48"><span>Angular</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/nodejs.svg" alt="Node.js" loading="lazy" width="48" height="48"><span>Node.js</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/php.svg" alt="PHP" loading="lazy" width="48" height="48"><span>PHP</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/laravel.svg" alt="Laravel" loading="lazy" width="48" height="48"><span>Laravel</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/python.svg" alt="Python" loading="lazy" width="48" height="48"><span>Python</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/flutter.svg" alt="Flutter" loading="lazy" width="48" height="48"><span>Flutter</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/wordpress.svg" alt="WordPress" loading="lazy" width="48" height="48"><span>WordPress</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/mysql.svg" alt="MySQL" loading="lazy" width="48" height="48"><span>MySQL</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/mongodb.svg" alt="MongoDB" loading="lazy" width="48" height="48"><span>MongoDB</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/docker.svg" alt="Docker" loading="lazy" width="48" height="48"><span>Docker</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/git.svg" alt="Git" loading="lazy" width="48" height="48"><span>Git</span></li>
+                </ul>
+                <ul class="rt-tech-list" aria-hidden="true">
+                <li class="rt-tech-item"><img src="assets/images/tech/html5.svg" alt="" data-x="HTML5" loading="lazy" width="48" height="48"><span>HTML5</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/css3.svg" alt="" data-x="CSS3" loading="lazy" width="48" height="48"><span>CSS3</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/javascript.svg" alt="" data-x="JavaScript" loading="lazy" width="48" height="48"><span>JavaScript</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/typescript.svg" alt="" data-x="TypeScript" loading="lazy" width="48" height="48"><span>TypeScript</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/react.svg" alt="" data-x="React" loading="lazy" width="48" height="48"><span>React</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/angularjs.svg" alt="" data-x="Angular" loading="lazy" width="48" height="48"><span>Angular</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/nodejs.svg" alt="" data-x="Node.js" loading="lazy" width="48" height="48"><span>Node.js</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/php.svg" alt="" data-x="PHP" loading="lazy" width="48" height="48"><span>PHP</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/laravel.svg" alt="" data-x="Laravel" loading="lazy" width="48" height="48"><span>Laravel</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/python.svg" alt="" data-x="Python" loading="lazy" width="48" height="48"><span>Python</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/flutter.svg" alt="" data-x="Flutter" loading="lazy" width="48" height="48"><span>Flutter</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/wordpress.svg" alt="" data-x="WordPress" loading="lazy" width="48" height="48"><span>WordPress</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/mysql.svg" alt="" data-x="MySQL" loading="lazy" width="48" height="48"><span>MySQL</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/mongodb.svg" alt="" data-x="MongoDB" loading="lazy" width="48" height="48"><span>MongoDB</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/docker.svg" alt="" data-x="Docker" loading="lazy" width="48" height="48"><span>Docker</span></li>
+                <li class="rt-tech-item"><img src="assets/images/tech/git.svg" alt="" data-x="Git" loading="lazy" width="48" height="48"><span>Git</span></li>
+                </ul>
             </div>
         </div>
     </section>
