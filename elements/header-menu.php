@@ -5,7 +5,9 @@
                 <div class="loading"></div>
                 <div id="loading-icon"><img src="assets/images/innerpage/logo/rishaan-techno-logo.png" alt="loader"></div>
             </div>
-        </div><!--====== End Preloader ======-->
+        </div>
+        <!--====== End Preloader ======-->
+        
         <!--====== Start Overlay ======-->
         <div class="offcanvas__overlay"></div>
         <!--=== Start  Header Area  ===-->

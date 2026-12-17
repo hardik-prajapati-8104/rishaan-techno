@@ -1,107 +1,107 @@
 <?php
-include_once('elements/header.php')
+    include_once('elements/header.php')
 ?>
 
 <!--======  Start Hero Section  ======-->
-<section class="rt-hero">
-    <div class="rt-shape rt-shape-one"><img src="assets/images/home-three/hero/shape1.png" class="rotate360" alt=""></div>
-    <div class="rt-shape rt-shape-two"><img src="assets/images/home-three/hero/shape.png" class="animate-float-bob-x" alt=""></div>
-    <div class="rt-hero-slider">
-        <!-- Slide 1 -->
-        <div class="rt-slide">
-            <div class="rt-slide-bg" data-src="assets/images/home-three/hero/hero-bg.jpg"></div>
-            <div class="rt-slide-inner">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-xl-8">
-                            <div class="rt-hero-content">
-                                <span class="rt-tag rt-anim">Innovate transform succeed</span>
-                                <h1 class="rt-anim rt-d1">IT Solutions &amp; <span>Software Development</span></h1>
-                                <p class="rt-anim rt-d2">Experience peace of mind with our trusted technology services designed to keep your company running smoothly. We provide reliable, scalable and secure solutions.</p>
-                                <div class="rt-hero-btns rt-anim rt-d3">
-                                    <a href="services.php" class="theme-btn style-one">View All Services<i class="far fa-arrow-right"></i></a>
-                                    <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+    <section class="rt-hero">
+        <div class="rt-shape rt-shape-one"><img src="assets/images/home-three/hero/shape1.png" class="rotate360" alt=""></div>
+        <div class="rt-shape rt-shape-two"><img src="assets/images/home-three/hero/shape.png" class="animate-float-bob-x" alt=""></div>
+        <div class="rt-hero-slider">
+            <!-- Slide 1 -->
+            <div class="rt-slide">
+                <div class="rt-slide-bg" data-src="assets/images/home-three/hero/hero-bg.jpg"></div>
+                <div class="rt-slide-inner">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-xl-8">
+                                <div class="rt-hero-content">
+                                    <span class="rt-tag rt-anim">Innovate transform succeed</span>
+                                    <h1 class="rt-anim rt-d1">IT Solutions &amp; <span>Software Development</span></h1>
+                                    <p class="rt-anim rt-d2">Experience peace of mind with our trusted technology services designed to keep your company running smoothly. We provide reliable, scalable and secure solutions.</p>
+                                    <div class="rt-hero-btns rt-anim rt-d3">
+                                        <a href="services.php" class="theme-btn style-one">View All Services<i class="far fa-arrow-right"></i></a>
+                                        <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-xl-4 d-none d-xl-block">
-                            <div class="rt-hero-card rt-anim rt-d4">
-                                <h3>Provide best service for your business</h3>
-                                <a href="services.php">View All Services<i class="far fa-arrow-right"></i></a>
+                            <div class="col-xl-4 d-none d-xl-block">
+                                <div class="rt-hero-card rt-anim rt-d4">
+                                    <h3>Provide best service for your business</h3>
+                                    <a href="services.php">View All Services<i class="far fa-arrow-right"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Slide 2 -->
-        <div class="rt-slide">
-            <div class="rt-slide-bg" data-src="assets/images/home-three/hero/hero-bg2.jpg"></div>
-            <div class="rt-slide-inner">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-xl-8">
-                            <div class="rt-hero-content">
-                                <span class="rt-tag rt-anim">Build smarter, scale faster</span>
-                                <h1 class="rt-anim rt-d1">Custom Software &amp; <span>Cloud Solutions</span></h1>
-                                <p class="rt-anim rt-d2">From idea to launch, our engineers design, build and maintain modern web, mobile and cloud platforms that grow together with your business.</p>
-                                <div class="rt-hero-btns rt-anim rt-d3">
-                                    <a href="services.php" class="theme-btn style-one">Explore Services<i class="far fa-arrow-right"></i></a>
-                                    <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+            <!-- Slide 2 -->
+            <div class="rt-slide">
+                <div class="rt-slide-bg" data-src="assets/images/home-three/hero/hero-bg2.jpg"></div>
+                <div class="rt-slide-inner">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-xl-8">
+                                <div class="rt-hero-content">
+                                    <span class="rt-tag rt-anim">Build smarter, scale faster</span>
+                                    <h1 class="rt-anim rt-d1">Custom Software &amp; <span>Cloud Solutions</span></h1>
+                                    <p class="rt-anim rt-d2">From idea to launch, our engineers design, build and maintain modern web, mobile and cloud platforms that grow together with your business.</p>
+                                    <div class="rt-hero-btns rt-anim rt-d3">
+                                        <a href="services.php" class="theme-btn style-one">Explore Services<i class="far fa-arrow-right"></i></a>
+                                        <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-xl-4 d-none d-xl-block">
-                            <div class="rt-hero-card rt-anim rt-d4">
-                                <h3>Reliable engineering for every stage of growth</h3>
-                                <a href="projects.php">See Our Projects<i class="far fa-arrow-right"></i></a>
+                            <div class="col-xl-4 d-none d-xl-block">
+                                <div class="rt-hero-card rt-anim rt-d4">
+                                    <h3>Reliable engineering for every stage of growth</h3>
+                                    <a href="projects.php">See Our Projects<i class="far fa-arrow-right"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Slide 3 -->
-        <div class="rt-slide">
-            <div class="rt-slide-bg" data-src="assets/images/home-three/bg/choose-bg.jpg"></div>
-            <div class="rt-slide-inner">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-xl-8">
-                            <div class="rt-hero-content">
-                                <span class="rt-tag rt-anim">Secure, reliable, future-ready</span>
-                                <h1 class="rt-anim rt-d1">IT Consulting &amp; <span>Digital Innovation</span></h1>
-                                <p class="rt-anim rt-d2">Our expert team helps you plan, protect and modernise your technology so you can focus on what matters most &mdash; growing your business.</p>
-                                <div class="rt-hero-btns rt-anim rt-d3">
-                                    <a href="contact.php" class="theme-btn style-one">Get Free Consultation<i class="far fa-arrow-right"></i></a>
-                                    <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+            <!-- Slide 3 -->
+            <div class="rt-slide">
+                <div class="rt-slide-bg" data-src="assets/images/home-three/bg/choose-bg.jpg"></div>
+                <div class="rt-slide-inner">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-xl-8">
+                                <div class="rt-hero-content">
+                                    <span class="rt-tag rt-anim">Secure, reliable, future-ready</span>
+                                    <h1 class="rt-anim rt-d1">IT Consulting &amp; <span>Digital Innovation</span></h1>
+                                    <p class="rt-anim rt-d2">Our expert team helps you plan, protect and modernise your technology so you can focus on what matters most &mdash; growing your business.</p>
+                                    <div class="rt-hero-btns rt-anim rt-d3">
+                                        <a href="contact.php" class="theme-btn style-one">Get Free Consultation<i class="far fa-arrow-right"></i></a>
+                                        <a href="https://www.youtube.com/watch?v=SfMT4Agg8Xw" class="rt-play video-popup"><span class="icon"><i class="fas fa-play"></i></span>How We Works</a>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-xl-4 d-none d-xl-block">
-                            <div class="rt-hero-card rt-anim rt-d4">
-                                <h3>Technology partners you can trust</h3>
-                                <a href="about.php">About Our Company<i class="far fa-arrow-right"></i></a>
+                            <div class="col-xl-4 d-none d-xl-block">
+                                <div class="rt-hero-card rt-anim rt-d4">
+                                    <h3>Technology partners you can trust</h3>
+                                    <a href="about.php">About Our Company<i class="far fa-arrow-right"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!-- Numbered progress tabs -->
-    <div class="rt-hero-tabs">
-        <div class="container">
-            <div class="rt-tabs-row">
-                <button type="button" class="rt-tab active"><span class="rt-tab-line"><i></i></span><em>01.</em>Development</button>
-                <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>02.</em>Cloud</button>
-                <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>03.</em>Consulting</button>
+        <!-- Numbered progress tabs -->
+        <div class="rt-hero-tabs">
+            <div class="container">
+                <div class="rt-tabs-row">
+                    <button type="button" class="rt-tab active"><span class="rt-tab-line"><i></i></span><em>01.</em>Development</button>
+                    <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>02.</em>Cloud</button>
+                    <button type="button" class="rt-tab"><span class="rt-tab-line"><i></i></span><em>03.</em>Consulting</button>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 <!--======  End Hero Section  ======-->
 
 <!--======  Rishaan Techno Service Section  ======-->
@@ -287,457 +287,459 @@ include_once('elements/header.php')
 <!--======  End Service Section  ======-->
 
 <!--======  Start About Section  ======-->
-<section class="axis-about_three bg_cover pt-120 pb-120" data-src="assets/images/home-three/bg/about-bg.jpg">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-xl-5 col-lg-9">
-                <div class="axis-image-box mb-5 mb-xl-0" data-aos="fade-up" data-aos-duration="1000">
-                    <div class="shape"><img src="assets/images/home-three/about/shape.png" alt="shape"></div>
-                    <div class="axis-image image_one">
-                        <img src="assets/images/home-three/about/about-img1.png" alt="about">
-                    </div>
-                    <div class="axis-image image_two">
-                        <img src="assets/images/home-three/about/about-img2.jpg" alt="about">
-                    </div>
-                    <div class="experience-box">
-                        <div class="content">
-                            <h2>25+</h2>
-                            <p>Year Of Working Experience</p>
+    <section class="axis-about_three bg_cover pt-120 pb-120" data-src="assets/images/home-three/bg/about-bg.jpg">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-5 col-lg-9">
+                    <div class="axis-image-box mb-5 mb-xl-0" data-aos="fade-up" data-aos-duration="1000">
+                        <div class="shape"><img src="assets/images/home-three/about/shape.png" alt="shape"></div>
+                        <div class="axis-image image_one">
+                            <img src="assets/images/home-three/about/about-img1.png" alt="about">
+                        </div>
+                        <div class="axis-image image_two">
+                            <img src="assets/images/home-three/about/about-img2.jpg" alt="about">
+                        </div>
+                        <div class="experience-box">
+                            <div class="content">
+                                <h2>25+</h2>
+                                <p>Year Of Working Experience</p>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-xl-7 col-lg-9">
-                <div class="axis-content-box">
-                    <div class="section-title">
-                        <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">Empowering Businesses Through Smart Technology<span class="lineTwo"></span></span>
-                        <h2 class="text-anm">Technology Solutions Designed to Transform Your Business</h2>
-                    </div>
-                    <p data-aos="fade-up" data-aos-duration="1000">At Rishaan Techno, we turn ideas into powerful digital solutions. We combine technology, creativity, and industry expertise to help businesses simplify operations, strengthen their digital presence, and achieve sustainable growth.</p>
-                    <div class="axis-features-list" data-aos="fade-up" data-aos-duration="1200">
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <ul class="check-list style-one mb-30">
-                                    <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">Customized Solutions for Every Business</li>
-                                    <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">- Reliable & Scalable Technology</li>
-                                </ul>
-                            </div>
-                            <div class="col-lg-6">
-                                <ul class="check-list style-one mb-30">
-                                    <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">- Dedicated Technical Support</li>
-                                    <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">Innovation-Driven Digital Transformation</li>
-                                </ul>
+                <div class="col-xl-7 col-lg-9">
+                    <div class="axis-content-box">
+                        <div class="section-title">
+                            <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">Empowering Businesses Through Smart Technology<span class="lineTwo"></span></span>
+                            <h2 class="text-anm">Technology Solutions Designed to Transform Your Business</h2>
+                        </div>
+                        <p data-aos="fade-up" data-aos-duration="1000">At Rishaan Techno, we turn ideas into powerful digital solutions. We combine technology, creativity, and industry expertise to help businesses simplify operations, strengthen their digital presence, and achieve sustainable growth.</p>
+                        <div class="axis-features-list" data-aos="fade-up" data-aos-duration="1200">
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <ul class="check-list style-one mb-30">
+                                        <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">Customized Solutions for Every Business</li>
+                                        <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">- Reliable & Scalable Technology</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <ul class="check-list style-one mb-30">
+                                        <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">- Dedicated Technical Support</li>
+                                        <li><img src="assets/images/home-three/gallery/icon.png" alt="icon">Innovation-Driven Digital Transformation</li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
-                    </div>
 
-                    <p data-aos="fade-up" data-aos-duration="1300">From website and software development to mobile applications, cloud computing, and digital automation, we deliver technology solutions that help your business stay competitive in an evolving digital world.</p>
-                    <div class="axis-button-wrap" data-aos="fade-up" data-aos-duration="1400">
-                        <div class="axis-button">
-                            <a href="about.php" class="theme-btn style-one">Explore More<i class="far fa-arrow-right"></i></a>
-                        </div>
-                        <div class="axis-support-box style-one">
-                            <div class="icon">
-                                <img src="assets/images/home-one/icon/icon2.png" alt="phone">
+                        <p data-aos="fade-up" data-aos-duration="1300">From website and software development to mobile applications, cloud computing, and digital automation, we deliver technology solutions that help your business stay competitive in an evolving digital world.</p>
+                        <div class="axis-button-wrap" data-aos="fade-up" data-aos-duration="1400">
+                            <div class="axis-button">
+                                <a href="about.php" class="theme-btn style-one">Explore More<i class="far fa-arrow-right"></i></a>
                             </div>
-                            <div class="content">
-                                <span>Need Assistance?</span>
-                                <h6><a href="tel:(+480)123678900">(+480) 123 678 900</a></h6>
+                            <div class="axis-support-box style-one">
+                                <div class="icon">
+                                    <img src="assets/images/home-one/icon/icon2.png" alt="phone">
+                                </div>
+                                <div class="content">
+                                    <span>Need Assistance?</span>
+                                    <h6><a href="tel:(+480)123678900">(+480) 123 678 900</a></h6>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 <!--======  End About Section  ======-->
 
 <!--======  Start Project Section  ======-->
-<section class="axis-project_two pt-115 pb-120">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-8">
-                <div class="section-title text-center mb-55">
-                    <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">WORK WE'VE DELIVERED<span class="lineTwo"></span></span>
-                    <h2 class="text-anm">Projects That Turn Ideas Into Impact</h2>
+    <section class="axis-project_two pt-115 pb-120">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-title text-center mb-55">
+                        <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">WORK WE'VE DELIVERED<span class="lineTwo"></span></span>
+                        <h2 class="text-anm">Projects That Turn Ideas Into Impact</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Project Wrapper -->
+                    <div class="project-wrapper" id="projectAccordion">
+
+                        <!-- Rishaan Techno Project Item -->
+                        <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1000">
+                            <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true">
+                                <div class="project-title">
+                                    <h3>Cloud Infrastructure & Migration Solution</h3>
+                                </div>
+                                <div class="project-info">
+                                    <p>Helping businesses modernize their IT infrastructure through secure cloud migration, optimized performance, and scalable digital environments.</p>
+                                </div>
+                                <div class="project-button">
+                                    <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
+                                </div>
+                            </div>
+                            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#projectAccordion">
+                                <div class="project-image">
+                                    <img src="assets/images/home-three/project/project-img1.jpg" alt="project image">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Project Item -->
+                        <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1200">
+                            <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false">
+                                <div class="project-title">
+                                    <h3>AI-Powered Customer Support Platform</h3>
+                                </div>
+                                <div class="project-info">
+                                    <p>Intelligent customer support solutions designed to automate enquiries, streamline communication, and improve customer engagement.</p>
+                                </div>
+                                <div class="project-button">
+                                    <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
+                                </div>
+                            </div>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
+                                <div class="project-image">
+                                    <img src="assets/images/home-three/project/project-img2.jpg" alt="project image">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Project Item -->
+                        <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1400">
+                            <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false">
+                                <div class="project-title">
+                                    <h3>Enterprise Cybersecurity & Data Protection</h3>
+                                </div>
+                                <div class="project-info">
+                                    <p>Strengthening business security with advanced protection strategies, secure access management, and reliable data protection solutions.</p>
+                                </div>
+                                <div class="project-button">
+                                    <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
+                                </div>
+                            </div>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
+                                <div class="project-image">
+                                    <img src="assets/images/home-three/project/project-img3.jpg" alt="project image">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Project Item -->
+                        <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1600">
+                            <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false">
+                                <div class="project-title">
+                                    <h3>ERP & Business Management System</h3>
+                                </div>
+                                <div class="project-info">
+                                    <p>An integrated business management solution that simplifies daily operations, centralizes information, and improves organizational efficiency.</p>
+                                </div>
+                                <div class="project-button">
+                                    <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
+                                </div>
+                            </div>
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
+                                <div class="project-image">
+                                    <img src="assets/images/home-three/project/project-img4.jpg" alt="project image">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="row">
-            <div class="col-lg-12">
-                <!-- Project Wrapper -->
-                <div class="project-wrapper" id="projectAccordion">
-
-                    <!-- Rishaan Techno Project Item -->
-                    <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1000">
-                        <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true">
-                            <div class="project-title">
-                                <h3>Cloud Infrastructure & Migration Solution</h3>
-                            </div>
-                            <div class="project-info">
-                                <p>Helping businesses modernize their IT infrastructure through secure cloud migration, optimized performance, and scalable digital environments.</p>
-                            </div>
-                            <div class="project-button">
-                                <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#projectAccordion">
-                            <div class="project-image">
-                                <img src="assets/images/home-three/project/project-img1.jpg" alt="project image">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Project Item -->
-                    <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1200">
-                        <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false">
-                            <div class="project-title">
-                                <h3>AI-Powered Customer Support Platform</h3>
-                            </div>
-                            <div class="project-info">
-                                <p>Intelligent customer support solutions designed to automate enquiries, streamline communication, and improve customer engagement.</p>
-                            </div>
-                            <div class="project-button">
-                                <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
-                            <div class="project-image">
-                                <img src="assets/images/home-three/project/project-img2.jpg" alt="project image">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Project Item -->
-                    <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1400">
-                        <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false">
-                            <div class="project-title">
-                                <h3>Enterprise Cybersecurity & Data Protection</h3>
-                            </div>
-                            <div class="project-info">
-                                <p>Strengthening business security with advanced protection strategies, secure access management, and reliable data protection solutions.</p>
-                            </div>
-                            <div class="project-button">
-                                <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
-                            <div class="project-image">
-                                <img src="assets/images/home-three/project/project-img3.jpg" alt="project image">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Project Item -->
-                    <div class="axis-project-item style-three" data-aos="fade-up" data-aos-duration="1600">
-                        <div class="project-header" role="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false">
-                            <div class="project-title">
-                                <h3>ERP & Business Management System</h3>
-                            </div>
-                            <div class="project-info">
-                                <p>An integrated business management solution that simplifies daily operations, centralizes information, and improves organizational efficiency.</p>
-                            </div>
-                            <div class="project-button">
-                                <span class="icon-btn"><i class="far fa-arrow-right"></i></span>
-                            </div>
-                        </div>
-                        <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
-                            <div class="project-image">
-                                <img src="assets/images/home-three/project/project-img4.jpg" alt="project image">
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+    </section>
 <!--======  End Project Section  ======-->
 
 <!--======  Start Choose Section  ======-->
-<section class="axis-choose_three bg_cover pb-120" data-src="assets/images/home-three/bg/choose-bg.jpg">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-8">
-                <!-- Rishaan Techno Content Box -->
-                <div class="axis-content-box text-white mb-5 mb-lg-0">
-                    <div class="section-title">
-                        <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">WHY CHOOSE RISHAAN TECHNO<span class="lineTwo"></span></span>
-                        <h2 class="text-anm">Empowering Businesses Through Smarter Technology</h2>
-                    </div>
-                    <h4 data-aos="fade-up" data-aos-duration="1200">Innovative Solutions. Reliable Technology. Sustainable Growth.</h4>
-                    <p>At Rishaan Techno, we believe technology should make business simpler, smarter, and more efficient. We combine technical expertise with a customer-focused approach to deliver practical digital solutions that help businesses overcome challenges, improve productivity, and grow with confidence.</p>
-                    <div class="axis-button mt-5" data-aos="fade-up" data-aos-duration="1400">
-                        <a href="contact.php" class="theme-btn style-one">Contact Us<i class="far fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <!-- Rishaan Techno Choose List -->
-                <div class="axis-choose-list">
-                    <div class="axis-iconic-box style-three mb-35" data-aos="fade-up" data-aos-duration="1000">
-                        <div class="icon">
-                            <img src="assets/images/home-three/icon/icon5.png" alt="icon">
-                        </div>
-                        <div class="content">
-                            <h4 class="title">Business-Focused Expertise</h4>
-                            <p>We understand your business goals and deliver tailored technology solutions that align with your operational needs and growth objectives.</p>
-                        </div>
-                    </div>
-                    <div class="axis-iconic-box style-three" data-aos="fade-up" data-aos-duration="1200">
-                        <div class="icon">
-                            <img src="assets/images/home-three/icon/icon6.png" alt="icon">
-                        </div>
-                        <div class="content">
-                            <h4 class="title">Dedicated Support & Partnership</h4>
-                            <p>From initial consultation to ongoing technical assistance, we focus on building lasting relationships through dependable service and support.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!--======  Start Testimonial Section  ======-->
-<section class="axis-testimonial_one bg_cover pt-115 pb-120" data-src="assets/images/home-one/bg/testimonial-bg.jpg">
-    <div class="container">
-        <div class="row align-items-end">
-            <div class="col-lg-6">
-                <!-- Section Title -->
-                <div class="section-title mb-55">
-                    <span class="sub-title" data-aos="fade-down" data-aos-duration="1000"><span class="line"></span>WHAT OUR CLIENTS SAY</span>
-                    <h2 class="text-anm">Trusted by Businesses. Valued by Our Clients.</h2>
-                    <p>We believe great technology starts with great partnerships. Discover how our commitment to quality, innovation, and dependable support helps businesses move forward with confidence.</p>
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <!-- Rishaan Techno Avatar Box -->
-                <div class="axis-avatar-box float-lg-end mb-60" data-aos="fade-up" data-aos-duration="1000">
-                    <img src="assets/images/home-one/testimonial/trust.png" class="mb-15" alt="Trustipilot">
-                    <div class="avatar-list">
-                        <ul>
-                            <li><img src="assets/images/home-one/gallery/avatar1.jpg" alt="avatar"></li>
-                            <li><img src="assets/images/home-one/gallery/avatar2.jpg" alt="avatar"></li>
-                            <li><img src="assets/images/home-one/gallery/avatar3.jpg" alt="avatar"></li>
-                            <li><img src="assets/images/home-one/gallery/avatar4.jpg" alt="avatar"></li>
-                        </ul>
-                        <div class="text-box">
-                            <div class="ratings">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>450+ reviews</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Testimonial Wrapper -->
-        <div class="testimonial-wrapper" data-aos="fade-up" data-aos-duration="1000">
-            <div class="testimonial-slider-wrap">
-                <!-- Rishaan Techno Image -->
-                <div class="axis-image">
-                    <img src="assets/images/home-one/testimonial/testimonial-img1.jpg" alt="testimonial image">
-                </div>
-                <!-- Testimonial Slider -->
-                <div class="testimonial-slider">
-
-                    <!-- Rishaan Techno Testimonial Item -->
-                    <div class="axis-testimonial-item style-one">
-                        <div class="testimonial-content">
-                            <div class="ratings">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"Rishaan Techno understood our business requirements and delivered an excellent e-commerce solution. Their approach to development, functionality, and user experience made the entire process smooth and efficient." </p>
-                            <div class="author-thumb-item">
-                                <div class="author-info">
-                                    <h4>Rahul Mehta</h4>
-                                    <span class="position"><span class="position">UI/UX Designer<span></span>
-                                </div>
-                                <div class="author-thumb">
-                                    <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Testimonial Item -->
-                    <div class="axis-testimonial-item style-one">
-                        <div class="testimonial-content">
-                            <div class="ratings">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"We were looking for a technology partner who could understand our vision. The team delivered a modern website with a clean design and practical features that strengthened our digital presence."</p>
-                            <div class="author-thumb-item">
-                                <div class="author-info">
-                                    <h4>Priya Sharma</h4>
-                                    <span class="position">Founder & CEO | Business Consulting</span>
-                                </div>
-                                <div class="author-thumb">
-                                    <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Testimonial Item -->
-                    <div class="axis-testimonial-item style-one">
-                        <div class="testimonial-content">
-                            <div class="ratings">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"Their custom software development helped us simplify complex business processes. We appreciate the team's technical understanding, attention to detail, and focus on delivering solutions that meet our operational needs."</p>
-                            <div class="author-thumb-item">
-                                <div class="author-info">
-                                    <h4>Amit Patel</h4>
-                                    <span class="position">IT Director | Manufacturing</span>
-                                </div>
-                                <div class="author-thumb">
-                                    <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Testimonial Item -->
-                    <div class="axis-testimonial-item style-one">
-                        <div class="testimonial-content">
-                            <div class="ratings">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"The design team understood exactly what we wanted for our digital platform. The final experience was visually appealing, user-friendly, and aligned perfectly with our brand identity."</p>
-                            <div class="author-thumb-item">
-                                <div class="author-info">
-                                    <h4>Neha Desai</h4>
-                                    <span class="position">Marketing Manager | Professional Services</span>
-                                </div>
-                                <div class="author-thumb">
-                                    <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Rishaan Techno Testimonial Item -->
-                    <div class="axis-testimonial-item style-one">
-                        <div class="testimonial-content">
-                            <div class="ratings">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p>"From planning to implementation, the team maintained a clear understanding of our requirements. Their mobile application development approach helped us bring our business idea closer to reality."</p>
-                            <div class="author-thumb-item">
-                                <div class="author-info">
-                                    <h4>Karan Shah</h4>
-                                    <span class="position">Co-Founder | Technology Startup</span>
-                                </div>
-                                <div class="author-thumb">
-                                    <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-            <!-- Counter Wrap -->
-            <div class="counter-wrap">
-                <div class="axis-counter-item style-one mb-110">
-                    <div class="content">
-                        <h2 class="mb-15"><span class="counter">100</span>%</h2>
-                        <h5>Commitment to Quality</h5>
-                        <p>Focused on delivering solutions that meet business requirements and quality expectations.</p>
-                    </div>
-                </div>
-                <div class="axis-counter-item style-one mb-40">
-                    <div class="content">
-                        <h2 class="mb-15">24/7</h2>
-                        <h5>Customer Support</h5>
-                        <p>Dedicated assistance to help businesses stay connected and move forward.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section><!--=====  End Testimonial Section  ======-->
-<!--======  Start CTA Section  ======-->
-<section class="axis-cta_one pt-120">
-    <div class="container">
-        <div class="cta-wrapper" data-aos="fade-up" data-aos-duration="1000">
-            <div class="row justify-content-center">
-                <div class="col-lg-5 col-md-8 item-border">
+    <section class="axis-choose_three bg_cover pb-120" data-src="assets/images/home-three/bg/choose-bg.jpg">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
                     <!-- Rishaan Techno Content Box -->
-                    <div class="axis-content-box">
-                        <h3>Your Business Deserves Smarter Technology & Reliable Solutions</h3>
-                        <p>We go beyond delivering technology solutions. Our commitment extends to helping your business operate efficiently through reliable implementation, ongoing technical assistance, and continuous improvement.</p>
+                    <div class="axis-content-box text-white mb-5 mb-lg-0">
+                        <div class="section-title">
+                            <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">WHY CHOOSE RISHAAN TECHNO<span class="lineTwo"></span></span>
+                            <h2 class="text-anm">Empowering Businesses Through Smarter Technology</h2>
+                        </div>
+                        <h4 data-aos="fade-up" data-aos-duration="1200">Innovative Solutions. Reliable Technology. Sustainable Growth.</h4>
+                        <p>At Rishaan Techno, we believe technology should make business simpler, smarter, and more efficient. We combine technical expertise with a customer-focused approach to deliver practical digital solutions that help businesses overcome challenges, improve productivity, and grow with confidence.</p>
+                        <div class="axis-button mt-5" data-aos="fade-up" data-aos-duration="1400">
+                            <a href="contact.php" class="theme-btn style-one">Contact Us<i class="far fa-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6 item-border">
-                    <!-- Rishaan Techno Avatar Box -->
-                    <div class="axis-avatar-support-box">
-                        <div class="axis-support-box style-two mb-35">
+                <div class="col-lg-4">
+                    <!-- Rishaan Techno Choose List -->
+                    <div class="axis-choose-list">
+                        <div class="axis-iconic-box style-three mb-35" data-aos="fade-up" data-aos-duration="1000">
                             <div class="icon">
-                                <i class="far fa-phone"></i>
+                                <img src="assets/images/home-three/icon/icon5.png" alt="icon">
                             </div>
                             <div class="content">
-                                <span>Need Help?</span>
-                                <p>Let's Talk About Your Project</p>
-                                <h6><a href="tel:+971000000000">+971 000000000</a></h6>
+                                <h4 class="title">Business-Focused Expertise</h4>
+                                <p>We understand your business goals and deliver tailored technology solutions that align with your operational needs and growth objectives.</p>
                             </div>
                         </div>
-                        <div class="axis-avatar-box">
-                            <h5>Connect With Our Experts</h5>
-                            <div class="avatar-list">
-                                <ul>
-                                    <li><img src="assets/images/home-one/gallery/avatar1.jpg" alt="avatar image"></li>
-                                    <li><img src="assets/images/home-one/gallery/avatar2.jpg" alt="avatar image"></li>
-                                    <li><img src="assets/images/home-one/gallery/avatar3.jpg" alt="avatar image"></li>
-                                    <li><img src="assets/images/home-one/gallery/avatar4.jpg" alt="avatar image"></li>
-                                    <li><span>12+</span></li>
-                                </ul>
+                        <div class="axis-iconic-box style-three" data-aos="fade-up" data-aos-duration="1200">
+                            <div class="icon">
+                                <img src="assets/images/home-three/icon/icon6.png" alt="icon">
                             </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 item-border">
-                    <!-- Rishaan Techno Counter Box -->
-                    <div class="axis-counter-box">
-                        <div class="content">
-                            <h2><span class="counter">360</span>°</h2>
-                            <h5>Complete IT Solutions</h5>
-                            <p>From initial planning and development to implementation and ongoing support.</p>
+                            <div class="content">
+                                <h4 class="title">Dedicated Support & Partnership</h4>
+                                <p>From initial consultation to ongoing technical assistance, we focus on building lasting relationships through dependable service and support.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
+
+<!--======  Start Testimonial Section  ======-->
+    <section class="axis-testimonial_one bg_cover pt-115 pb-120" data-src="assets/images/home-one/bg/testimonial-bg.jpg">
+        <div class="container">
+            <div class="row align-items-end">
+                <div class="col-lg-6">
+                    <!-- Section Title -->
+                    <div class="section-title mb-55">
+                        <span class="sub-title" data-aos="fade-down" data-aos-duration="1000"><span class="line"></span>WHAT OUR CLIENTS SAY</span>
+                        <h2 class="text-anm">Trusted by Businesses. Valued by Our Clients.</h2>
+                        <p>We believe great technology starts with great partnerships. Discover how our commitment to quality, innovation, and dependable support helps businesses move forward with confidence.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <!-- Rishaan Techno Avatar Box -->
+                    <div class="axis-avatar-box float-lg-end mb-60" data-aos="fade-up" data-aos-duration="1000">
+                        <img src="assets/images/home-one/testimonial/trust.png" class="mb-15" alt="Trustipilot">
+                        <div class="avatar-list">
+                            <ul>
+                                <li><img src="assets/images/home-one/gallery/avatar1.jpg" alt="avatar"></li>
+                                <li><img src="assets/images/home-one/gallery/avatar2.jpg" alt="avatar"></li>
+                                <li><img src="assets/images/home-one/gallery/avatar3.jpg" alt="avatar"></li>
+                                <li><img src="assets/images/home-one/gallery/avatar4.jpg" alt="avatar"></li>
+                            </ul>
+                            <div class="text-box">
+                                <div class="ratings">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>450+ reviews</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial Wrapper -->
+            <div class="testimonial-wrapper" data-aos="fade-up" data-aos-duration="1000">
+                <div class="testimonial-slider-wrap">
+                    <!-- Rishaan Techno Image -->
+                    <div class="axis-image">
+                        <img src="assets/images/home-one/testimonial/testimonial-img1.jpg" alt="testimonial image">
+                    </div>
+                    <!-- Testimonial Slider -->
+                    <div class="testimonial-slider">
+
+                        <!-- Rishaan Techno Testimonial Item -->
+                        <div class="axis-testimonial-item style-one">
+                            <div class="testimonial-content">
+                                <div class="ratings">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Rishaan Techno understood our business requirements and delivered an excellent e-commerce solution. Their approach to development, functionality, and user experience made the entire process smooth and efficient." </p>
+                                <div class="author-thumb-item">
+                                    <div class="author-info">
+                                        <h4>Rahul Mehta</h4>
+                                        <span class="position"><span class="position">UI/UX Designer<span></span>
+                                    </div>
+                                    <div class="author-thumb">
+                                        <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Testimonial Item -->
+                        <div class="axis-testimonial-item style-one">
+                            <div class="testimonial-content">
+                                <div class="ratings">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"We were looking for a technology partner who could understand our vision. The team delivered a modern website with a clean design and practical features that strengthened our digital presence."</p>
+                                <div class="author-thumb-item">
+                                    <div class="author-info">
+                                        <h4>Priya Sharma</h4>
+                                        <span class="position">Founder & CEO | Business Consulting</span>
+                                    </div>
+                                    <div class="author-thumb">
+                                        <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Testimonial Item -->
+                        <div class="axis-testimonial-item style-one">
+                            <div class="testimonial-content">
+                                <div class="ratings">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"Their custom software development helped us simplify complex business processes. We appreciate the team's technical understanding, attention to detail, and focus on delivering solutions that meet our operational needs."</p>
+                                <div class="author-thumb-item">
+                                    <div class="author-info">
+                                        <h4>Amit Patel</h4>
+                                        <span class="position">IT Director | Manufacturing</span>
+                                    </div>
+                                    <div class="author-thumb">
+                                        <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Testimonial Item -->
+                        <div class="axis-testimonial-item style-one">
+                            <div class="testimonial-content">
+                                <div class="ratings">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"The design team understood exactly what we wanted for our digital platform. The final experience was visually appealing, user-friendly, and aligned perfectly with our brand identity."</p>
+                                <div class="author-thumb-item">
+                                    <div class="author-info">
+                                        <h4>Neha Desai</h4>
+                                        <span class="position">Marketing Manager | Professional Services</span>
+                                    </div>
+                                    <div class="author-thumb">
+                                        <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rishaan Techno Testimonial Item -->
+                        <div class="axis-testimonial-item style-one">
+                            <div class="testimonial-content">
+                                <div class="ratings">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p>"From planning to implementation, the team maintained a clear understanding of our requirements. Their mobile application development approach helped us bring our business idea closer to reality."</p>
+                                <div class="author-thumb-item">
+                                    <div class="author-info">
+                                        <h4>Karan Shah</h4>
+                                        <span class="position">Co-Founder | Technology Startup</span>
+                                    </div>
+                                    <div class="author-thumb">
+                                        <img src="assets/images/home-one/testimonial/author-img1.jpg" alt="author image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Counter Wrap -->
+                <div class="counter-wrap">
+                    <div class="axis-counter-item style-one mb-110">
+                        <div class="content">
+                            <h2 class="mb-15"><span class="counter">100</span>%</h2>
+                            <h5>Commitment to Quality</h5>
+                            <p>Focused on delivering solutions that meet business requirements and quality expectations.</p>
+                        </div>
+                    </div>
+                    <div class="axis-counter-item style-one mb-40">
+                        <div class="content">
+                            <h2 class="mb-15">24/7</h2>
+                            <h5>Customer Support</h5>
+                            <p>Dedicated assistance to help businesses stay connected and move forward.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--=====  End Testimonial Section  ======-->
+
+<!--======  Start CTA Section  ======-->
+    <section class="axis-cta_one pt-120">
+        <div class="container">
+            <div class="cta-wrapper" data-aos="fade-up" data-aos-duration="1000">
+                <div class="row justify-content-center">
+                    <div class="col-lg-5 col-md-8 item-border">
+                        <!-- Rishaan Techno Content Box -->
+                        <div class="axis-content-box">
+                            <h3>Your Business Deserves Smarter Technology & Reliable Solutions</h3>
+                            <p>We go beyond delivering technology solutions. Our commitment extends to helping your business operate efficiently through reliable implementation, ongoing technical assistance, and continuous improvement.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 item-border">
+                        <!-- Rishaan Techno Avatar Box -->
+                        <div class="axis-avatar-support-box">
+                            <div class="axis-support-box style-two mb-35">
+                                <div class="icon">
+                                    <i class="far fa-phone"></i>
+                                </div>
+                                <div class="content">
+                                    <span>Need Help?</span>
+                                    <p>Let's Talk About Your Project</p>
+                                    <h6><a href="tel:+971000000000">+971 000000000</a></h6>
+                                </div>
+                            </div>
+                            <div class="axis-avatar-box">
+                                <h5>Connect With Our Experts</h5>
+                                <div class="avatar-list">
+                                    <ul>
+                                        <li><img src="assets/images/home-one/gallery/avatar1.jpg" alt="avatar image"></li>
+                                        <li><img src="assets/images/home-one/gallery/avatar2.jpg" alt="avatar image"></li>
+                                        <li><img src="assets/images/home-one/gallery/avatar3.jpg" alt="avatar image"></li>
+                                        <li><img src="assets/images/home-one/gallery/avatar4.jpg" alt="avatar image"></li>
+                                        <li><span>12+</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 item-border">
+                        <!-- Rishaan Techno Counter Box -->
+                        <div class="axis-counter-box">
+                            <div class="content">
+                                <h2><span class="counter">360</span>°</h2>
+                                <h5>Complete IT Solutions</h5>
+                                <p>From initial planning and development to implementation and ongoing support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 <!--======  End Project Section  ======-->
 
 <!--======  Start Clients Section  ======-->
@@ -851,98 +853,99 @@ include_once('elements/header.php')
 <!--======  End CTA Section  ======-->
 
 <!--======  Start Blog Section  ======-->
-<section class="axis-blog-sec pt-115 pb-80">
-    <div class="container">
-        <div class="row align-items-end">
-            <div class="col-lg-6">
-                <!-- Section Title -->
-                <div class="section-title mb-55">
-                    <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">NEWS, INSIGHTS & UPDATES<span class="lineTwo"></span></span>
-                    <h2 class="text-anm">Explore the Latest in Technology & Innovation</h2>
+    <section class="axis-blog-sec pt-115 pb-80">
+        <div class="container">
+            <div class="row align-items-end">
+                <div class="col-lg-6">
+                    <!-- Section Title -->
+                    <div class="section-title mb-55">
+                        <span class="sub-title" data-aos="fade-down" data-aos-duration="1000">NEWS, INSIGHTS & UPDATES<span class="lineTwo"></span></span>
+                        <h2 class="text-anm">Explore the Latest in Technology & Innovation</h2>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <!-- Rishaan Techno Button -->
+                    <div class="axis-button text-lg-end mb-60" data-aos="fade-up" data-aos-duration="1000">
+                        <a href="contact.php" class="theme-btn style-one">Explore All Articles<i class="far fa-arrow-right"></i></a>
+                    </div>
                 </div>
             </div>
-            <div class="col-lg-6">
-                <!-- Rishaan Techno Button -->
-                <div class="axis-button text-lg-end mb-60" data-aos="fade-up" data-aos-duration="1000">
-                    <a href="contact.php" class="theme-btn style-one">Explore All Articles<i class="far fa-arrow-right"></i></a>
+            <div class="row justify-content-center">
+
+                <div class="col-xl-4 col-md-6 col-sm-12">
+                    <!-- Rishaan Techno Blog Post -->
+                    <div class="axis-blog-post-item style-three mb-40" data-aos="fade-up" data-aos-duration="1000">
+                        <div class="post-thumbnail">
+                            <img src="assets/images/home-three/blog/blog-img1.jpg" alt="post thumbnail">
+                            <div class="date">15 <span>Sep</span></div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-user"></i>By Admin</span>
+                                <span><i class="far fa-tags"></i>Cyber Security</span>
+                            </div>
+                            <h4 class="title"><a href="blog-details.php">Why Cybersecurity Is Essential for Every Modern Business</a></h4>
+                            <p>Discover common digital threats, essential security practices, and how businesses can protect their valuable data and IT Solutions & infrastructure.</p>
+                            <div class="post-bottom mt-3 d-none">
+                                <a href="blog-details.php" class="read-more style-two">
+                                    <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
+                <div class="col-xl-4 col-md-6 col-sm-12">
+                    <!-- Rishaan Techno Blog Post -->
+                    <div class="axis-blog-post-item style-three mb-40" data-aos="fade-up" data-aos-duration="1200">
+                        <div class="post-thumbnail">
+                            <img src="assets/images/home-three/blog/blog-img2.jpg" alt="post thumbnail">
+                            <div class="date">15 <span>Sep</span></div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-user"></i>By Admin</span>
+                                <span><i class="far fa-tags"></i>Cyber Security</span>
+                            </div>
+                            <h4 class="title"><a href="blog-details.php">How Emerging Technologies Are Transforming Modern Businesses</a></h4>
+                            <p>Explore how artificial intelligence, cloud computing, and automation are changing business operations and creating new growth opportunities.</p>
+                            <div class="post-bottom d-none">
+                                <a href="blog-details.php" class="read-more style-two">
+                                    <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-4 col-md-6 col-sm-12">
+                    <!-- Rishaan Techno Blog Post -->
+                    <div class="axis-blog-post-item style-three mb-40" data-aos="fade-up" data-aos-duration="1400">
+                        <div class="post-thumbnail">
+                            <img src="assets/images/home-three/blog/blog-img3.jpg" alt="post thumbnail">
+                            <div class="date">15 <span>Sep</span></div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-user"></i>By Admin</span>
+                                <span><i class="far fa-tags"></i>Cyber Security</span>
+                            </div>
+                            <h4 class="title"><a href="blog-details.php">Custom Software Development: Why Your Business Needs It</a></h4>
+                            <p>Learn how customized software can simplify workflows, improve productivity, and provide solutions tailored to your unique business requirements.</p>
+                            <div class="post-bottom d-none">
+                                <a href="blog-details.php" class="read-more style-two">
+                                    <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
-        <div class="row justify-content-center">
-
-            <div class="col-xl-4 col-md-6 col-sm-12">
-                <!-- Rishaan Techno Blog Post -->
-                <div class="axis-blog-post-item style-three mb-40" data-aos="fade-up" data-aos-duration="1000">
-                    <div class="post-thumbnail">
-                        <img src="assets/images/home-three/blog/blog-img1.jpg" alt="post thumbnail">
-                        <div class="date">15 <span>Sep</span></div>
-                    </div>
-                    <div class="post-content">
-                        <div class="post-meta">
-                            <span><i class="far fa-user"></i>By Admin</span>
-                            <span><i class="far fa-tags"></i>Cyber Security</span>
-                        </div>
-                        <h4 class="title"><a href="blog-details.php">Why Cybersecurity Is Essential for Every Modern Business</a></h4>
-                        <p>Discover common digital threats, essential security practices, and how businesses can protect their valuable data and IT Solutions & infrastructure.</p>
-                        <div class="post-bottom mt-3 d-none">
-                            <a href="blog-details.php" class="read-more style-two">
-                                <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-xl-4 col-md-6 col-sm-12">
-                <!-- Rishaan Techno Blog Post -->
-                <div class="axis-blog-post-item style-three mb-40" data-aos="fade-up" data-aos-duration="1200">
-                    <div class="post-thumbnail">
-                        <img src="assets/images/home-three/blog/blog-img2.jpg" alt="post thumbnail">
-                        <div class="date">15 <span>Sep</span></div>
-                    </div>
-                    <div class="post-content">
-                        <div class="post-meta">
-                            <span><i class="far fa-user"></i>By Admin</span>
-                            <span><i class="far fa-tags"></i>Cyber Security</span>
-                        </div>
-                        <h4 class="title"><a href="blog-details.php">How Emerging Technologies Are Transforming Modern Businesses</a></h4>
-                        <p>Explore how artificial intelligence, cloud computing, and automation are changing business operations and creating new growth opportunities.</p>
-                        <div class="post-bottom d-none">
-                            <a href="blog-details.php" class="read-more style-two">
-                                <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-xl-4 col-md-6 col-sm-12">
-                <!-- Rishaan Techno Blog Post -->
-                <div class="axis-blog-post-item style-three mb-40" data-aos="fade-up" data-aos-duration="1400">
-                    <div class="post-thumbnail">
-                        <img src="assets/images/home-three/blog/blog-img3.jpg" alt="post thumbnail">
-                        <div class="date">15 <span>Sep</span></div>
-                    </div>
-                    <div class="post-content">
-                        <div class="post-meta">
-                            <span><i class="far fa-user"></i>By Admin</span>
-                            <span><i class="far fa-tags"></i>Cyber Security</span>
-                        </div>
-                        <h4 class="title"><a href="blog-details.php">Custom Software Development: Why Your Business Needs It</a></h4>
-                        <p>Learn how customized software can simplify workflows, improve productivity, and provide solutions tailored to your unique business requirements.</p>
-                        <div class="post-bottom d-none">
-                            <a href="blog-details.php" class="read-more style-two">
-                                <div class="icon"><i class="far fa-arrow-right"></i></div>View Details
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section><!--======  End Blog Section  ======-->
+    </section>
+<!--======  End Blog Section  ======-->
 
 <?php
-include_once('elements/footer.php')
+    include_once('elements/footer.php')
 ?>
