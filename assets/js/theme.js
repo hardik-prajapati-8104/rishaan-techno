@@ -95,24 +95,46 @@
     })
 
     
-    //====== Sticky Header (white bar slides down after scrolling) + active menu + top-bar feed
+    //====== Sticky Header (white bar pins to the top as soon as the top bar scrolls away) + active menu + top-bar feed
 
     $(document).ready(function () {
         var $header = $('.header-finaxio');
         if ($header.length) {
-            var onScroll = function () {
-                if ($(window).scrollTop() > 130) {
+            var $topbar = $header.find('.rt-topbar');
+            var ticking = false;
+
+            // The main bar becomes fixed exactly when it reaches the top of the screen
+            // (i.e. once the top info bar has scrolled out of view), so there is no jump.
+            var getThreshold = function () {
+                return Math.round($topbar.is(':visible') ? $topbar.outerHeight() : 0);
+            };
+
+            var applySticky = function () {
+                ticking = false;
+                var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+                if (y > getThreshold()) {
                     $header.addClass('rt-sticky');
                 } else {
                     $header.removeClass('rt-sticky');
                 }
             };
-            $(window).on('scroll', onScroll);
-            onScroll();
+
+            var onScroll = function () {
+                if (!ticking) {
+                    ticking = true;
+                    window.requestAnimationFrame(applySticky);
+                }
+            };
+
+            $(window).on('scroll resize', onScroll);
+            applySticky();
 
             // Highlight the current page in the menu
-            var page = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
+            var page = (window.location.pathname.split('/').pop() || 'index.php').toLowerCase();
             var parentOf = {
+                'project-details.php': 'projects.php',
+                'service-details.php': 'services.php',
+                'blog-details.php': 'blog-grid.php',
                 'project-details.html': 'projects.html',
                 'service-details.html': 'services.html',
                 'blog-details.html': 'blog-grid.html'
@@ -594,6 +616,65 @@
         AOS.refresh();
     });
 
+    //===== Services page pagination (6 cards per page, 3 per row)
+
+    function initServicesPagination() {
+        var grid = document.getElementById('servicesGrid');
+        var nav = document.getElementById('servicesPagination');
+        if (!grid || !nav) return;
+
+        var items = Array.prototype.slice.call(grid.querySelectorAll('.service-item'));
+        var perPage = parseInt(grid.getAttribute('data-per-page'), 10) || 6;
+        var pages = Math.ceil(items.length / perPage);
+        var current = 1;
+
+        if (pages <= 1) { nav.style.display = 'none'; return; }
+
+        function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+        function render() {
+            var html = '<ul>';
+            html += '<li><a href="#" data-page="' + (current - 1) + '" aria-label="Previous page" class="' + (current === 1 ? 'disabled' : '') + '"><i class="far fa-arrow-left"></i></a></li>';
+            for (var i = 1; i <= pages; i++) {
+                html += '<li><a href="#" data-page="' + i + '" class="' + (i === current ? 'active' : '') + '"' + (i === current ? ' aria-current="page"' : '') + '>' + pad(i) + '</a></li>';
+            }
+            html += '<li><a href="#" data-page="' + (current + 1) + '" aria-label="Next page" class="' + (current === pages ? 'disabled' : '') + '"><i class="far fa-arrow-right"></i></a></li>';
+            html += '</ul>';
+            nav.innerHTML = html;
+        }
+
+        function show(page, scroll) {
+            if (page < 1 || page > pages) return;
+            current = page;
+            var start = (page - 1) * perPage, end = start + perPage;
+            items.forEach(function (el, i) {
+                var visible = i >= start && i < end;
+                el.classList.remove('service-fade');
+                el.style.display = visible ? '' : 'none';
+                if (visible) {
+                    void el.offsetWidth; // restart the fade animation
+                    el.classList.add('service-fade');
+                }
+            });
+            render();
+            if (scroll) {
+                var top = grid.getBoundingClientRect().top + window.pageYOffset - 140;
+                window.scrollTo({ top: top < 0 ? 0 : top, behavior: 'smooth' });
+            }
+            if (window.AOS && AOS.refresh) { setTimeout(AOS.refresh, 50); }
+        }
+
+        nav.addEventListener('click', function (e) {
+            var a = e.target.closest('a[data-page]');
+            if (!a) return;
+            e.preventDefault();
+            if (a.classList.contains('disabled') || a.classList.contains('active')) return;
+            show(parseInt(a.getAttribute('data-page'), 10), true);
+        });
+
+        show(1, false);
+    }
+
     //===== Services Swiper (home page)
 
     function initServiceSwiper() {
@@ -634,6 +715,7 @@
         offCanvas();
         dynamicBackground();
         initServiceSwiper();
+        initServicesPagination();
     });
 
 })(window.jQuery);

@@ -23,104 +23,177 @@
             <!--======  Start Service Section  ======-->
                 <section class="axis-service_two pt-120 pb-90">
                     <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="800">
+                         <div class="row justify-content-center">
+                            <div class="col-xl-7 col-lg-10">
+                                <!-- Section Title -->
+                                <div class="section-title text-center mb-55">
+                                    <span class="sub-title" data-aos="fade-down" data-aos-duration="1000"><span class="line"></span>OUR SERVICES</span>
+                                    <h2 class="text-anm">Technology Solutions Designed to Accelerate Your Business Growth</h2>
+                                    <p>We combine technology, innovation, and industry expertise to deliver solutions that simplify operations, strengthen security, and create new opportunities.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row justify-content-center" id="servicesGrid" data-per-page="6">
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">IT Consulting Services</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <h4 class="title"><a href="service-details.html">Website Design & Development</a></h4>
+                                        <p>Build modern, responsive, and high-performing websites that strengthen your online presence and turn visitors into customers.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="1000">
+                            
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">IT Consulting & support</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <h4 class="title"><a href="service-details.html">Custom Software Development</a></h4>
+                                        <p>Streamline your business with tailor-made software solutions designed around your workflows, requirements, and long-term goals.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="1200">
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Data Security Solutions</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <h4 class="title"><a href="service-details.html">Mobile Application Development</a></h4>
+                                        <p>Create intuitive Android and iOS applications that connect your business with customers anytime, anywhere.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="1400">
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Secure Data Backup</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <h4 class="title"><a href="service-details.html">E-Commerce Solutions</a></h4>
+                                        <p>Launch and grow your online business with secure, scalable e-commerce platforms, seamless shopping experiences, and efficient store management.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="1600">
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Business process solutions</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <h4 class="title"><a href="service-details.html">UI/UX & Creative Design</a></h4>
+                                        <p>Deliver memorable digital experiences through thoughtful interface design, intuitive navigation, and visually engaging creative solutions.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="1800">
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Disaster Recovery & Backup</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <h4 class="title"><a href="service-details.html">Digital Marketing & SEO</a></h4>
+                                        <p>Improve online visibility, attract qualified audiences, and generate business opportunities through strategic digital marketing and search optimization.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="2000">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.html">Cybersecurity & Compliance</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
-                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
-                                <div class="axis-iconic-box style-two mb-30" data-aos="fade-up" data-aos-duration="2200">
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
                                     <div class="icon">
                                         <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
                                     </div>
                                     <div class="content">
                                         <h4 class="title"><a href="service-details.html">Cloud Computing Solutions</a></h4>
-                                        <p>It is a long established fact that a reader will be distracted the readable content of a page</p>
+                                        <p>Modernize your IT infrastructure with flexible cloud solutions that improve accessibility, scalability, collaboration, and operational efficiency.</p>
                                         <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
+                                    <div class="icon">
+                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
+                                    </div>
+                                    <div class="content">
+                                        <h4 class="title"><a href="service-details.html">Cybersecurity Solutions</a></h4>
+                                        <p>Protect your business systems, sensitive information, and digital assets with proactive security strategies and reliable protection solutions.</p>
+                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
+                                    <div class="icon">
+                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
+                                    </div>
+                                    <div class="content">
+                                        <h4 class="title"><a href="service-details.html">AI & Business Automation</a></h4>
+                                        <p>Simplify repetitive tasks and improve productivity with intelligent automation, AI-powered tools, and smarter business processes.</p>
+                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
+                                    <div class="icon">
+                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
+                                    </div>
+                                    <div class="content">
+                                        <h4 class="title"><a href="service-details.html">ERP & CRM Solutions</a></h4>
+                                        <p>Manage business operations, customer relationships, sales, inventory, and reporting through integrated management systems.</p>
+                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
+                                    <div class="icon">
+                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
+                                    </div>
+                                    <div class="content">
+                                        <h4 class="title"><a href="service-details.html">IT Consulting & Technical Support</a></h4>
+                                        <p>Get expert technology guidance, troubleshooting, and ongoing IT assistance to keep your business running smoothly.</p>
+                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
+                                <div class="axis-iconic-box style-two mb-30">
+                                    <div class="icon">
+                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
+                                    </div>
+                                    <div class="content">
+                                        <h4 class="title"><a href="service-details.html">Network & IT Infrastructure</a></h4>
+                                        <p>Build dependable IT environments with professional network setup, infrastructure planning, system integration, and maintenance.</p>
+                                        <a href="service-details.html" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
                         </div>
+                        <!--=== Services Pagination (6 cards per page) ===-->
+                        <div class="theme-pagination service-pagination text-center mt-30" id="servicesPagination" aria-label="Services pagination"></div>
                     </div>
                 </section>
             <!--======  End Service Section  ======-->
@@ -132,8 +205,8 @@
                             <div class="col-xl-7 col-lg-10">
                                 <!-- Section Title -->
                                 <div class="section-title text-center mb-55">
-                                    <span class="sub-title" data-aos="fade-down" data-aos-duration="1000"><span class="line"></span>Our Features</span>
-                                    <h2 class="text-anm">Powerful Features for Smarter IT Solution</h2>
+                                    <span class="sub-title" data-aos="fade-down" data-aos-duration="1000"><span class="line"></span>OUR FEATURES</span>
+                                    <h2 class="text-anm">Powerful Technology Features That Drive Business Success</h2>
                                 </div>
                             </div>
                         </div>
@@ -144,10 +217,10 @@
                                     <div class="content">
                                         <div class="count-box">
                                             <h3>99%</h3>
-                                            <span>Uptime Guaranty</span>
+                                            <span>Reliable System Availability</span>
                                         </div>
-                                        <h4>Cloud Infrastructure</h4>
-                                        <p>A great team is working behind the creativit and your branding growth</p>
+                                        <h4>Secure Cloud Infrastructure</h4>
+                                        <p>Build on a dependable cloud foundation with scalable infrastructure, enhanced security, and reliable performance.</p>
                                     </div>
                                 </div>
                                 <div class="axis-image mb-5 mb-xl-0" data-aos="fade-up" data-aos-duration="1000">
@@ -161,8 +234,8 @@
                                         <img src="assets/images/innerpage/gallery/feature-img3.png" alt="image">
                                     </div>
                                     <div class="content">
-                                        <h4>Experience You Can Trust outcomes that measurable.</h4>
-                                        <p>A great team is working behind the creativit and your branding growth</p>
+                                        <h4>Technology Built Around Your Business</h4>
+                                        <p>We combine technical expertise with a customer-first approach to deliver practical solutions that create lasting business value.</p>
                                         <div class="axis-avatar-box">
                                             <div class="avatar-list mb-25">
                                                 <ul>
@@ -173,11 +246,11 @@
                                                     <li><img src="assets/images/innerpage/gallery/avatar-img5.jpg" alt="avatar image"></li>
                                                 </ul>
                                             </div>
-                                            <h5>98% Happy Satisfied Clients</h5>
+                                            <h5>Trusted Technology Partnerships</h5>
                                         </div>
                                         <div class="counter-box">
-                                            <h2><span>750</span>k+</h2>
-                                            <p>Growth Adviser for Business</p>
+                                            <h3>Business-Focused Solutions</h3>
+                                            <p>Designed to Grow With You</p>
                                         </div>
                                     </div>
                                 </div>
@@ -188,19 +261,19 @@
                                     <div class="content">
                                         <div class="count-box">
                                             <h3>100+</h3>
-                                            <span>Supported Apps</span>
+                                            <span>Technology Integrations</span>
                                         </div>
-                                        <h4>Seamless Integration</h4>
-                                        <p>Connect all your existing tools, applications, and workflows.</p>
+                                        <h4>Seamless System Integration</h4>
+                                        <p>Connect your business applications, platforms, and tools to simplify workflows and improve operational efficiency.</p>
                                     </div>
                                 </div>
                                 <div class="axis-feature-card style-four mb-30">
                                     <div class="content bg_cover" data-src="assets/images/innerpage/gallery/feature-img2.jpg">
-                                        <h4>Real-Time Analytics</h4>
-                                        <p>Make smarter decisions with instant data insights.</p>
+                                        <h4>Real-Time Business</h4>
+                                        <p>Turn business data into actionable insights with intelligent analytics and data-driven decision-making.</p>
                                         <div class="count-box">
-                                            <h3>1.3M+</h3>
-                                            <p>Active Users</p>
+                                            <h3>Smarter Insights</h3>
+                                            <p>Better Business Decisions</p>
                                         </div>
                                     </div>
                                 </div>
@@ -224,63 +297,48 @@
                             <div class="col-lg-6">
                                 <!-- Fexo Button -->
                                 <div class="axis-button mb-60 text-lg-end" data-aos="fade-up" data-aos-duration="800">
-                                    <a href="projects.html" class="theme-btn style-one">View All Project<i class="far fa-arrow-right"></i></a>
+                                    <a href="projects.php" class="theme-btn style-one">View All Project<i class="far fa-arrow-right"></i></a>
                                 </div>
                             </div>
                         </div>
-                        <!-- Project Slider -->
-                        <div class="project-slider-three" data-aos="fade-up" data-aos-duration="1000">
-                            <!-- Fexo Project Item -->
-                            <div class="axis-project-item style-four">
-                                <div class="project-thumbnail">
-                                    <img src="assets/images/innerpage/project/project-sl1.jpg" alt="project image">
-                                    <div class="hover-content">
-                                        <div class="project-content">
-                                            <div class="project-tags">
-                                                <a href="#">Business,</a>
-                                                <a href="#">Design,</a>
-                                                <a href="#">Development</a>
-                                            </div>
-                                            <h4 class="title"><a href="project-details.html">Cybersecurity Upgrade</a></h4>
-                                            <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                                        </div>
-                                    </div>
+                        <!-- Project Cards (hover to expand) -->
+                        <div class="project-accordion" data-aos="fade-up" data-aos-duration="1000">
+                            <!-- Project Card -->
+                            <article class="pa-item is-default" tabindex="0">
+                                <img src="assets/images/innerpage/project/project-sl1.jpg" alt="Custom Software Development">
+                                <div class="pa-overlay"></div>
+                                <span class="pa-badge">Web Development</span>
+                                <div class="pa-content">
+                                    <span class="pa-tags">Design, Code, Launch</span>
+                                    <h4 class="title"><a href="project-details.php">Custom Software Development</a></h4>
+                                    <p>Fast, scalable web applications built around your workflow, from first design to launch and ongoing support.</p>
+                                    <a href="project-details.php" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
                                 </div>
-                            </div>
-                            <!-- Fexo Project Item -->
-                            <div class="axis-project-item style-four">
-                                <div class="project-thumbnail">
-                                    <img src="assets/images/innerpage/project/project-sl2.jpg" alt="project image">
-                                    <div class="hover-content">
-                                        <div class="project-content">
-                                            <div class="project-tags">
-                                                <a href="#">Business</a>
-                                                <a href="#">Design</a>
-                                                <a href="#">Development</a>
-                                            </div>
-                                            <h4 class="title"><a href="project-details.html">Cybersecurity Upgrade</a></h4>
-                                            <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                                        </div>
-                                    </div>
+                            </article>
+                            <!-- Project Card -->
+                            <article class="pa-item" tabindex="0">
+                                <img src="assets/images/innerpage/project/project-sl2.jpg" alt="Cybersecurity Upgrade">
+                                <div class="pa-overlay"></div>
+                                <span class="pa-badge">Cyber Security</span>
+                                <div class="pa-content">
+                                    <span class="pa-tags">Business, Design, Development</span>
+                                    <h4 class="title"><a href="project-details.php">Cybersecurity Upgrade</a></h4>
+                                    <p>Hardened infrastructure, threat monitoring and compliance upgrades that keep critical business data protected around the clock.</p>
+                                    <a href="project-details.php" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
                                 </div>
-                            </div>
-                            <!-- Fexo Project Item -->
-                            <div class="axis-project-item style-four">
-                                <div class="project-thumbnail">
-                                    <img src="assets/images/innerpage/project/project-sl3.jpg" alt="project image">
-                                    <div class="hover-content">
-                                        <div class="project-content">
-                                            <div class="project-tags">
-                                                <a href="#">Business</a>
-                                                <a href="#">Design</a>
-                                                <a href="#">Development</a>
-                                            </div>
-                                            <h4 class="title"><a href="project-details.html">Cybersecurity Upgrade</a></h4>
-                                            <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
-                                        </div>
-                                    </div>
+                            </article>
+                            <!-- Project Card -->
+                            <article class="pa-item" tabindex="0">
+                                <img src="assets/images/innerpage/project/project-sl3.jpg" alt="Cloud Migration Platform">
+                                <div class="pa-overlay"></div>
+                                <span class="pa-badge">Cloud &amp; IT Consulting</span>
+                                <div class="pa-content">
+                                    <span class="pa-tags">Strategy, Cloud, Support</span>
+                                    <h4 class="title"><a href="project-details.php">Cloud Migration Platform</a></h4>
+                                    <p>A secure move to the cloud with zero downtime, better performance and lower running costs for a growing team.</p>
+                                    <a href="project-details.php" class="pa-btn">View Details<i class="far fa-arrow-right"></i></a>
                                 </div>
-                            </div>
+                            </article>
                         </div>
                     </div>
                 </section>

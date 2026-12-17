@@ -264,7 +264,6 @@
   right: 0;
   width: 100%;
   z-index: 9999;
-  animation: rtHeaderIn 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
   box-shadow: 0 10px 35px rgba(1, 15, 52, 0.12);
 }
 .header-finaxio.rt-sticky .header-navigation .primary-menu {
@@ -762,4 +761,204 @@
   font-weight: 500;
   color: var(--heading-color, #25356f);
   margin-bottom: 25px;
+}
+
+/* ----- Header: smooth, jump-free sticky behaviour ----- */
+.header-finaxio .rt-header-bar {
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+.header-finaxio .header-navigation .primary-menu,
+.header-finaxio .header-navigation .main-menu > ul > li > a {
+  transition: height 0.3s ease, padding 0.3s ease;
+}
+.header-finaxio.rt-sticky .rt-header-bar {
+  backface-visibility: hidden;
+  will-change: box-shadow;
+}
+
+/* ===== Services page: pagination ===== */
+.service-pagination { margin-top: 20px; }
+.service-pagination ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.service-pagination ul li { margin: 0; }
+.service-pagination ul li a {
+  transition: all 0.3s ease;
+}
+.service-pagination ul li a.active {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--white-color);
+  pointer-events: none;
+}
+.service-pagination ul li a.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.service-item.service-fade {
+  animation: serviceFadeUp 0.55s ease both;
+}
+@keyframes serviceFadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+#servicesGrid .service-item .axis-iconic-box {
+  height: calc(100% - 30px);
+}
+
+/* ===== Services page: "Our Project" hover-expand cards ===== */
+.project-accordion {
+  display: flex;
+  gap: 30px;
+  height: 490px;
+}
+.project-accordion .pa-item {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 30px;
+  cursor: pointer;
+  outline: none;
+  background: #010f34;
+  transition: flex-grow 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.project-accordion .pa-item.is-default { flex-grow: 2.1; }
+.project-accordion:hover .pa-item.is-default,
+.project-accordion:focus-within .pa-item.is-default { flex-grow: 1; }
+.project-accordion:hover .pa-item:hover,
+.project-accordion .pa-item:focus-within { flex-grow: 2.1; }
+
+.project-accordion .pa-item > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+.project-accordion .pa-item:hover > img,
+.project-accordion .pa-item:focus-within > img { transform: scale(1.06); }
+
+.project-accordion .pa-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(1, 15, 52, 0.15) 30%, rgba(1, 15, 52, 0.92) 100%);
+  opacity: 0.55;
+  transition: opacity 0.5s ease;
+}
+.project-accordion .pa-item.is-default .pa-overlay,
+.project-accordion .pa-item:hover .pa-overlay,
+.project-accordion .pa-item:focus-within .pa-overlay { opacity: 1; }
+.project-accordion:hover .pa-item.is-default:not(:hover) .pa-overlay { opacity: 0.55; }
+
+.project-accordion .pa-badge {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 2;
+  padding: 8px 18px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.project-accordion .pa-content {
+  position: absolute;
+  left: 40px;
+  bottom: 36px;
+  z-index: 2;
+  width: 500px;
+  max-width: calc(100% - 80px);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(24px);
+  transition: opacity 0.4s ease, transform 0.5s ease, visibility 0.4s;
+}
+.project-accordion .pa-item.is-default .pa-content,
+.project-accordion .pa-item:hover .pa-content,
+.project-accordion .pa-item:focus-within .pa-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+.project-accordion:hover .pa-item.is-default:not(:hover) .pa-content {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(24px);
+  transition-delay: 0s;
+}
+.project-accordion .pa-tags {
+  display: block;
+  margin-bottom: 8px;
+  color: #ff6b6b;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+.project-accordion .pa-content .title {
+  margin: 0 0 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  font-size: 26px;
+  line-height: 1.25;
+}
+.project-accordion .pa-content .title a { color: #fff; }
+.project-accordion .pa-content p {
+  margin: 0 0 18px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.project-accordion .pa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 600;
+  transition: gap 0.3s ease, color 0.3s ease;
+}
+.project-accordion .pa-btn:hover { gap: 16px; color: #ff6b6b; }
+
+/* Tablet / mobile: stacked cards, content always visible (no hover needed) */
+@media (max-width: 991.98px) {
+  .project-accordion {
+    flex-direction: column;
+    height: auto;
+    gap: 24px;
+  }
+  .project-accordion .pa-item,
+  .project-accordion .pa-item.is-default,
+  .project-accordion:hover .pa-item.is-default,
+  .project-accordion:hover .pa-item:hover {
+    flex: none;
+    height: 360px;
+  }
+  .project-accordion .pa-overlay,
+  .project-accordion:hover .pa-item.is-default:not(:hover) .pa-overlay { opacity: 1; }
+  .project-accordion .pa-content,
+  .project-accordion:hover .pa-item.is-default:not(:hover) .pa-content {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    left: 28px;
+    bottom: 26px;
+    width: auto;
+    max-width: calc(100% - 56px);
+  }
+  .project-accordion .pa-content .title { font-size: 22px; }
 }
