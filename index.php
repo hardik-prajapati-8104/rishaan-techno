@@ -444,7 +444,7 @@
                             </div>
                             <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
                                 <div class="project-image">
-                                    <img src="assets/images/home-three/project/project-img3.jpg" alt="project image">
+                                    <img src="assets/images/social-2.avif" alt="project image">
                                 </div>
                             </div>
                         </div>
@@ -464,7 +464,7 @@
                             </div>
                             <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#projectAccordion">
                                 <div class="project-image">
-                                    <img src="assets/images/home-three/project/project-img4.jpg" alt="project image">
+                                    <img src="assets/images/social.avif" alt="project image">
                                 </div>
                             </div>
                         </div>
@@ -477,7 +477,7 @@
 <!--======  End Project Section  ======-->
 
 <!--======  Start Choose Section  ======-->
-    <section class="axis-choose_three bg_cover pb-120" data-src="assets/images/home-three/bg/choose-bg.jpg">
+    <section class="axis-choose_three bg_cover pb-120" data-src="assets/images/college.avif">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-8">
