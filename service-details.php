@@ -1,5 +1,23 @@
 <?php
-	include_once ('elements/header.php')
+	include_once ('include/services-data.php');
+	$all_services = services_all();
+	$slug = isset($_GET['slug']) ? trim((string) $_GET['slug']) : '';
+	$service = $slug !== '' ? service_find($slug) : ($all_services[0] ?? null);
+	if ($service === null) {
+		header('Location: services.php');
+		exit;
+	}
+	$idx = 0;
+	foreach ($all_services as $i => $s) { if ($s['slug'] === $service['slug']) { $idx = $i; break; } }
+	$prev = $idx > 0 ? $all_services[$idx - 1] : null;
+	$next = $idx < count($all_services) - 1 ? $all_services[$idx + 1] : null;
+	$others = [];
+	foreach ($all_services as $s) { if ($s['slug'] !== $service['slug']) { $others[] = $s; } }
+	$others = array_slice($others, ($idx % max(1, count($others) - 2)), 3);
+	if (count($others) < 3) { $others = array_slice(array_values(array_filter($all_services, function ($s) use ($service) { return $s['slug'] !== $service['slug']; })), 0, 3); }
+	$cols = array_chunk($service['highlights'], 2);
+	$page_title = $service['title'] . ' | Rishaan Techno';
+	include_once ('elements/header.php');
 ?>
                 <!--======  Start Page Hero Section  ======-->
                     <section class="page-hero bg_cover p-r z-1" data-src="assets/images/innerpage/bg/page-bg.jpg">
@@ -8,10 +26,11 @@
                                 <div class="col-lg-8">
                                     <!--=== Page Content ===-->
                                     <div class="page-content text-center">
-                                        <h1>Services Single</h1>
+                                        <h1><?php echo svc_e($service['title']); ?></h1>
                                         <ul>
-                                            <li><a href="index.html">Home</a></li>
-                                            <li>Services Single</li>
+                                            <li><a href="index.php">Home</a></li>
+                                            <li><a href="services.php">Services</a></li>
+                                            <li><?php echo svc_e($service['title']); ?></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -27,106 +46,97 @@
                             <div class="service-details-wrapper">
                                 <!--=== Service Main ===-->
                                 <div class="service-item-main mb-60">
-                                    <div class="service-thumbnail mb-30" data-aos="fade-up" data-aos-duration="800">
-                                        <img src="assets/images/innerpage/service/service-single1.jpg" alt="service image">
+                                    <div class="service-thumbnail service-hero-img mb-30" data-aos="fade-up" data-aos-duration="800">
+                                        <?php echo service_img($service['hero'], $service['title'], $idx); ?>
                                     </div>
                                     <div class="service-content" data-aos="fade-up" data-aos-duration="800">
-                                        <h4 class="title">Custom web and mobile app solutions tailored to your unique business needs.</h4>
-                                        <p>Our Remote IT Support services are designed to provide your business with immediate, reliable, and expert technical assistance—no matter where your team is located. We ensure uninterrupted operations by quickly addressing technical issues through secure remote access, minimizing downtime and maximizing productivity.</p>
-                                        <p>From software troubleshooting and system updates to performance optimization and device configuration, our support specialists are available 24/7 to resolve problems efficiently. With robust security protocols and real-time response, we empower your workforce to stay focused on what matters most—without worrying about IT roadblocks.</p>
-                                        <h3>Enhancing efficiency through IT care</h3>
-                                        <p>We provide proactive IT care that goes beyond fixing issues — our approach focuses on optimizing system performance, reducing downtime, and ensuring your technology works seamlessly. With regular monitoring, timely updates, and continuous support, we help your business maintain peak efficiency while minimizing disruptions and risks.</p>
+                                        <h4 class="title"><?php echo svc_e($service['tagline']); ?></h4>
+                                        <?php foreach ($service['overview'] as $para): ?>
+                                        <p><?php echo svc_e($para); ?></p>
+                                        <?php endforeach; ?>
+
+                                        <h3>What&rsquo;s included</h3>
                                         <div class="row">
+                                            <?php foreach ($cols as $col): ?>
                                             <div class="col-lg-4">
                                                 <ul class="check-list style-one mb-30">
-                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon">Enterprise-Grade Security and Compliance</li>
-                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon">Expert Team with Proven Experience</li>
+                                                    <?php foreach ($col as $h): ?>
+                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon"><?php echo svc_e($h); ?></li>
+                                                    <?php endforeach; ?>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4">
-                                                <ul class="check-list style-one mb-30">
-                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon">24/7 Proactive Support and Monitoring</li>
-                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon">Transparent Communication & Dedicated</li>
-                                                </ul>
-                                            </div>
-                                            <div class="col-lg-4">
-                                                <ul class="check-list style-one mb-30">
-                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon">Big Data Consulting</li>
-                                                    <li><img src="assets/images/innerpage/service/icon1.png" alt="icon">Digital Transformation</li>
-                                                </ul>
-                                            </div>
+                                            <?php endforeach; ?>
                                         </div>
-                                        <div class="gallery-slider mb-30">
-                                            <div class="axis-image mb-20">
-                                                <img src="assets/images/innerpage/service/service-single2.jpg" alt="service image">
+
+                                        <div class="service-gallery row mb-30">
+                                            <?php foreach ($service['gallery'] as $g => $img): ?>
+                                            <div class="col-md-4 mb-20">
+                                                <?php echo service_img($img, $service['title'] . ' ' . ($g + 1), $idx + $g + 1); ?>
                                             </div>
-                                            <div class="axis-image mb-20">
-                                                <img src="assets/images/innerpage/service/service-single3.jpg" alt="service image">
-                                            </div>
-                                            <div class="axis-image mb-20">
-                                                <img src="assets/images/innerpage/service/service-single4.jpg" alt="service image">
-                                            </div>
+                                            <?php endforeach; ?>
                                         </div>
-                                        <h3>Empowering digital success</h3>
-                                        <p>At tempus aenean sapien torquent sed diam class efficitur mus morbi eros dictum quam augue ac laor eet ligula libero mi commodo nibh hac fermentum pellentesque vulputate malesuada dictumst fames interdum cursus an te tellus porta ullamcorper accumsan non eu adipiscing integer venenatis sagittis arcu curae finibus ridi culus aliquam velit lobortis senectus vitae sollicitudin sit consectetuer ultricies rutrum parturient pede nisi nascetur habitant netus quisque elementum inceptos nam felis penatibus feugiat or if you would like to report a security violation.</p>
+
+                                        <h3>Our <?php echo svc_e($service['title']); ?> offerings</h3>
+                                        <div class="row mb-40">
+                                            <?php foreach ($service['features'] as $f): ?>
+                                            <div class="col-md-6 mb-30">
+                                                <div class="svc-feature-card">
+                                                    <h5><?php echo svc_e($f['title']); ?></h5>
+                                                    <p><?php echo svc_e($f['text']); ?></p>
+                                                </div>
+                                            </div>
+                                            <?php endforeach; ?>
+                                        </div>
                                     </div>
                                 </div>
-                                <!--=== Process Wrapper ===-->
-                                <div class="counter-wrapper pt-50 mb-60">
+
+                                <!--=== Process ===-->
+                                <div class="mb-60" data-aos="fade-up" data-aos-duration="1000">
+                                    <h3 class="mb-30">How we work</h3>
                                     <div class="row">
-                                        <div class="col-xl-3 col-md-6 col-sm-12 item-border">
-                                            <!-- Fexo Counter Item -->
-                                            <div class="axis-counter-item">
-                                                <div class="content">
-                                                    <h2><span>40</span>k</h2>
-                                                    <p>Client Served Globally</p>
-                                                </div>
+                                        <?php foreach ($service['process'] as $n => $step): ?>
+                                        <div class="col-xl-3 col-md-6 mb-30">
+                                            <div class="svc-step">
+                                                <span class="step-no"><?php echo sprintf('%02d', $n + 1); ?></span>
+                                                <h5><?php echo svc_e($step['title']); ?></h5>
+                                                <p><?php echo svc_e($step['text']); ?></p>
                                             </div>
                                         </div>
-                                        <div class="col-xl-3 col-md-6 col-sm-12 item-border">
-                                            <!-- Fexo Counter Item -->
-                                            <div class="axis-counter-item">
-                                                <div class="content">
-                                                    <h2><span>45</span>k+</h2>
-                                                    <p>Projects Successfully</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-xl-3 col-md-6 col-sm-12 item-border">
-                                            <!-- Fexo Counter Item -->
-                                            <div class="axis-counter-item">
-                                                <div class="content">
-                                                    <h2><span>36</span>k</h2>
-                                                    <p>Indusries category</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-xl-3 col-md-6 col-sm-12 item-border">
-                                            <!-- Fexo Counter Item -->
-                                            <div class="axis-counter-item">
-                                                <div class="content">
-                                                    <h2><span>40</span>k</h2>
-                                                    <p>Year trust experience</p>
-                                                </div>
-                                            </div>
-                                        </div>
+                                        <?php endforeach; ?>
                                     </div>
                                 </div>
-                                <!--=== Intro Wrapper ===-->
-                                <div class="intro-wrapper mb-70" data-aos="fade-up" data-aos-duration="1600">
-                                    <h3 class="mb-20">Kye features</h3>
-                                    <p class="mb-25">Our service guides you through the entire strategic planning process, from initial goal formulation to precise execution. Start with a thorough assessment of your current position and market landscape, then help you define clear, actionable objectives aligned with your vision. Our approach includes developing detailed action plans.
-                                    </p>
-                                    <p class="mb-25">Formulating and implementing business goals. We begin with an in-depth analysis of your business and market to identify opportunities and challenges. From there, we work with you to define clear, actionable.</p>
-                                    <div class="axis-image-box">
-                                        <img src="assets/images/innerpage/service/intro-img1.jpg" alt="intro image">
-                                        <div class="play-button">
-                                            <a href="https://www.youtube.com/watch?v=H7jpB4WnAH8" class="video-popup"><img src="assets/images/innerpage/service/play-btn.png" alt="play button"></a>
+
+                                <!--=== Technologies & Benefits ===-->
+                                <div class="row mb-60" data-aos="fade-up" data-aos-duration="1000">
+                                    <div class="col-lg-6 mb-30">
+                                        <h3 class="mb-25">Technologies we use</h3>
+                                        <div class="svc-tags">
+                                            <?php foreach ($service['technologies'] as $t): ?>
+                                            <span><?php echo svc_e($t); ?></span>
+                                            <?php endforeach; ?>
                                         </div>
                                     </div>
+                                    <div class="col-lg-6 mb-30">
+                                        <h3 class="mb-25">Key benefits</h3>
+                                        <ul class="svc-benefits">
+                                            <?php foreach ($service['benefits'] as $b): ?>
+                                            <li><?php echo svc_e($b); ?></li>
+                                            <?php endforeach; ?>
+                                        </ul>
+                                    </div>
                                 </div>
+
+                                <!--=== CTA ===-->
+                                <div class="svc-cta mb-70" data-aos="fade-up" data-aos-duration="1000">
+                                    <div>
+                                        <h3>Ready to get started with <?php echo svc_e($service['title']); ?>?</h3>
+                                        <p>Tell us about your requirements and our team will get back to you with a tailored plan.</p>
+                                    </div>
+                                    <a href="contact.php" class="theme-btn style-one">Get a Free Consultation<i class="far fa-arrow-right"></i></a>
+                                </div>
+
                                 <!--=== Faq Wrapper ===-->
-                                <div class="faq-wrapper">
+                                <div class="faq-wrapper mb-70">
                                     <div class="row">
                                         <div class="col-xl-6">
                                             <div class="section-title">
@@ -134,67 +144,58 @@
                                                 <h2 class="text-anm">Get Every Single <br> Answer From Here</h2>
                                             </div>
                                             <div class="bizzen-button mt-40 mb-5 mb-xl-0" data-aos="fade-up" data-aos-duration="1200">
-                                                <a href="faqs.html" class="theme-btn style-one">See ALL <i class="far fa-arrow-right"></i></a>
+                                                <a href="faq.php" class="theme-btn style-one">See ALL <i class="far fa-arrow-right"></i></a>
                                             </div>
                                         </div>
                                         <div class="col-xl-6">
                                             <!--====== Accordion  ======-->
                                             <div class="accordion" id="accordionOne" data-aos="fade-up" data-aos-duration="1000">
-                                                <!--====== Accordion Item  ======-->
+                                                <?php foreach ($service['faqs'] as $n => $faq): ?>
                                                 <div class="accordion-card style-two mb-20">
                                                     <div class="accordion-header">
-                                                        <h6 class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false">
-                                                            What my product from the competition?
+                                                        <h6 class="accordion-title<?php echo $n === 0 ? '' : ' collapsed'; ?>" data-bs-toggle="collapse" data-bs-target="#collapse<?php echo $n + 1; ?>" aria-expanded="<?php echo $n === 0 ? 'true' : 'false'; ?>">
+                                                            <?php echo svc_e($faq['q']); ?>
                                                         </h6>
                                                     </div>
-                                                    <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
+                                                    <div id="collapse<?php echo $n + 1; ?>" class="accordion-collapse collapse<?php echo $n === 0 ? ' show' : ''; ?>" data-bs-parent="#accordionOne">
                                                         <div class="accordion-content">
-                                                            <p>There are many variations of passages of Lom Ipsum available, but the majority have suffered alteration in form, by injected humor, or randomized</p>
+                                                            <p><?php echo svc_e($faq['a']); ?></p>
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <!--====== Accordion Item  ======-->
-                                                <div class="accordion-card style-two mb-20">
-                                                    <div class="accordion-header">
-                                                        <h6 class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="true">
-                                                            How much powering do my suppliers have?
-                                                        </h6>
-                                                    </div>
-                                                    <div id="collapse2" class="accordion-collapse collapse show" data-bs-parent="#accordionOne">
-                                                        <div class="accordion-content">
-                                                            <p>There are many variations of passages of Lom Ipsum available, but the majority have suffered alteration in form, by injected humor, or randomized</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <!--====== Accordion Item  ======-->
-                                                <div class="accordion-card style-two mb-20">
-                                                    <div class="accordion-header">
-                                                        <h6 class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false">
-                                                            Does my business have a moat around it?
-                                                        </h6>
-                                                    </div>
-                                                    <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
-                                                        <div class="accordion-content">
-                                                            <p>There are many variations of passages of Lom Ipsum available, but the majority have suffered alteration in form, by injected humor, or randomized</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <!--====== Accordion Item  ======-->
-                                                <div class="accordion-card style-two mb-20">
-                                                    <div class="accordion-header">
-                                                        <h6 class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false">
-                                                            Can a business consultant guarantee results?
-                                                        </h6>
-                                                    </div>
-                                                    <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionOne">
-                                                        <div class="accordion-content">
-                                                            <p>There are many variations of passages of Lom Ipsum available, but the majority have suffered alteration in form, by injected humor, or randomized</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
+                                                <?php endforeach; ?>
                                             </div>
                                         </div>
                                     </div>
+                                </div>
+
+                                <!--=== Previous / Next ===-->
+                                <div class="svc-nav mb-70">
+                                    <?php if ($prev): ?>
+                                    <a href="<?php echo svc_e(service_url($prev)); ?>" class="prev"><small><i class="far fa-arrow-left"></i> Previous Service</small><?php echo svc_e($prev['title']); ?></a>
+                                    <?php endif; ?>
+                                    <?php if ($next): ?>
+                                    <a href="<?php echo svc_e(service_url($next)); ?>" class="next"><small>Next Service <i class="far fa-arrow-right"></i></small><?php echo svc_e($next['title']); ?></a>
+                                    <?php endif; ?>
+                                </div>
+
+                                <!--=== Other Services ===-->
+                                <h3 class="mb-30">Explore other services</h3>
+                                <div class="row">
+                                    <?php foreach ($others as $o => $os): ?>
+                                    <div class="col-xl-4 col-md-6">
+                                        <div class="axis-iconic-box style-two mb-30">
+                                            <a href="<?php echo svc_e(service_url($os)); ?>" class="service-card-img" aria-label="<?php echo svc_e($os['title']); ?>">
+                                                <?php echo service_img($os['image'], $os['title'], $o); ?>
+                                            </a>
+                                            <div class="content">
+                                                <h4 class="title"><a href="<?php echo svc_e(service_url($os)); ?>"><?php echo svc_e($os['title']); ?></a></h4>
+                                                <p><?php echo svc_e($os['short']); ?></p>
+                                                <a href="<?php echo svc_e(service_url($os)); ?>" class="icon-btn" aria-label="View <?php echo svc_e($os['title']); ?>"><i class="far fa-arrow-right"></i></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <?php endforeach; ?>
                                 </div>
                             </div>
                         </div>

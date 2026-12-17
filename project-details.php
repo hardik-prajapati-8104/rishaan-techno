@@ -10,7 +10,7 @@
                         <div class="page-content text-center">
                             <h1>Project Details</h1>
                             <ul>
-                                <li><a href="index.html">Home</a></li>
+                                <li><a href="index.php">Home</a></li>
                                 <li>Project Details</li>
                             </ul>
                         </div>
@@ -136,7 +136,7 @@
                             <img src="assets/images/innerpage/project/prev.jpg" alt="prev">
                         </div>
                         <div class="content">
-                            <h4><a href="project-details.html">Prev</a></h4>
+                            <h4><a href="project-details.php">Prev</a></h4>
                             <p>Analytic Solutions</p>
                         </div>
                     </div>
@@ -145,7 +145,7 @@
                             <img src="assets/images/innerpage/project/next.jpg" alt="prev">
                         </div>
                         <div class="content">
-                            <h4><a href="project-details.html">Next</a></h4>
+                            <h4><a href="project-details.php">Next</a></h4>
                             <p>Software Development</p>
                         </div>
                     </div>

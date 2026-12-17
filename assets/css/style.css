@@ -6677,3 +6677,69 @@ label {
 .blog-post-nav a:hover small { color: var(--white-color); }
 .blog-post-nav .next { text-align: right; }
 .blog-details-wrapper .blog-post-item .post-thumbnail img { width: 100%; border-radius: 30px; }
+
+/* ===== Services: JSON-driven cards & detail page ===== */
+.axis-iconic-box.style-two .service-card-img {
+  display: block;
+  margin: -10px -10px 25px;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #e9edf5;
+}
+.axis-iconic-box.style-two .service-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.axis-iconic-box.style-two:hover .service-card-img img { transform: scale(1.06); }
+.axis-iconic-box.style-two .content h4 { max-width: 100%; }
+
+.service-details-wrapper .service-hero-img { border-radius: 30px; overflow: hidden; }
+.service-details-wrapper .service-hero-img img { width: 100%; max-height: 520px; object-fit: cover; display: block; }
+.service-details-wrapper .service-gallery img { width: 100%; height: 240px; object-fit: cover; border-radius: 24px; display: block; }
+.service-details-wrapper .svc-feature-card,
+.service-details-wrapper .svc-step {
+  height: 100%;
+  padding: 30px;
+  background: #F8F8F8;
+  border-radius: 30px;
+  transition: all 0.3s;
+}
+.service-details-wrapper .svc-feature-card:hover,
+.service-details-wrapper .svc-step:hover { background: var(--primary-black-color); }
+.service-details-wrapper .svc-feature-card:hover h5,
+.service-details-wrapper .svc-step:hover h5 { color: var(--white-color); }
+.service-details-wrapper .svc-feature-card:hover p,
+.service-details-wrapper .svc-step:hover p { color: rgba(255,255,255,0.6); }
+.service-details-wrapper .svc-feature-card h5,
+.service-details-wrapper .svc-step h5 { margin-bottom: 12px; }
+.service-details-wrapper .svc-feature-card p,
+.service-details-wrapper .svc-step p { margin: 0; }
+.service-details-wrapper .svc-step .step-no {
+  display: inline-flex; width: 46px; height: 46px; align-items: center; justify-content: center;
+  border-radius: 50%; background: var(--primary-color); color: var(--white-color); font-weight: 600; margin-bottom: 18px;
+}
+.service-details-wrapper .svc-tags { display: flex; flex-wrap: wrap; gap: 12px; }
+.service-details-wrapper .svc-tags span {
+  padding: 8px 20px; border: 1px solid var(--border-color); border-radius: 30px; font-weight: 500;
+}
+.service-details-wrapper .svc-benefits { list-style: none; padding: 0; margin: 0; }
+.service-details-wrapper .svc-benefits li { position: relative; padding-left: 30px; margin-bottom: 12px; }
+.service-details-wrapper .svc-benefits li::before {
+  content: "\f00c"; font-family: "Font Awesome 5 Pro"; font-weight: 900; position: absolute; left: 0; top: 0; color: var(--primary-color);
+}
+.service-details-wrapper .svc-cta {
+  padding: 50px; border-radius: 30px; background: var(--primary-black-color); color: var(--white-color);
+  display: flex; flex-wrap: wrap; gap: 25px; align-items: center; justify-content: space-between;
+}
+.service-details-wrapper .svc-cta h3 { color: var(--white-color); margin-bottom: 8px; }
+.service-details-wrapper .svc-cta p { color: rgba(255,255,255,0.7); margin: 0; }
+.svc-nav { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.svc-nav a { flex: 1 1 280px; padding: 20px 25px; border: 1px solid var(--border-color); border-radius: 30px; display: block; }
+.svc-nav a small { display: block; color: var(--primary-color); font-weight: 600; margin-bottom: 5px; }
+.svc-nav a:hover { background: var(--primary-color); color: var(--white-color); }
+.svc-nav a:hover small { color: var(--white-color); }
+.svc-nav .next { text-align: right; }

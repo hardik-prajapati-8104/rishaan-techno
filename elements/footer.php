@@ -46,12 +46,12 @@
                                       <h4 class="widget-title">Our Services</h4>
                                       <div class="line-wrap"><span></span><span></span><span></span></div>
                                       <ul class="widget-nav">
-                                          <li><a href="service-details.php">Website Design & Development</a></li>
-                                          <li><a href="service-details.php">Custom Software Development</a></li>
-                                          <li><a href="service-details.php">Mobile App Development</a></li>
-                                          <li><a href="service-details.php">E-Commerce Solutions</a></li>
-                                          <li><a href="service-details.php">AI & Business Automation</a></li>
-                                          <li><a href="service-details.php">Cloud & Cybersecurity Solutions</a></li>
+                                          <li><a href="service-details.php?slug=website-design-development">Website Design & Development</a></li>
+                                          <li><a href="service-details.php?slug=custom-software-development">Custom Software Development</a></li>
+                                          <li><a href="service-details.php?slug=mobile-application-development">Mobile App Development</a></li>
+                                          <li><a href="service-details.php?slug=e-commerce-solutions">E-Commerce Solutions</a></li>
+                                          <li><a href="service-details.php?slug=ai-business-automation">AI & Business Automation</a></li>
+                                          <li><a href="service-details.php?slug=cloud-computing-solutions">Cloud & Cybersecurity Solutions</a></li>
                                       </ul>
                                   </div>
                               </div>

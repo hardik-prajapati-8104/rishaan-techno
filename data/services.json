@@ -1,0 +1,1144 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "slug": "website-design-development",
+      "title": "Website Design & Development",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Build modern, responsive, and high-performing websites that strengthen your online presence and turn visitors into customers.",
+      "tagline": "Fast, secure and conversion-focused websites built around your brand.",
+      "overview": [
+        "Your website is often the first impression a customer has of your business. We design and develop websites that look professional, load quickly and make it easy for visitors to understand your offer and take action.",
+        "Our team combines strategy, design and engineering. We start by understanding your audience and goals, then build a responsive, search-friendly website on a clean, maintainable codebase that your team can manage with confidence."
+      ],
+      "highlights": [
+        "Responsive design for mobile, tablet and desktop",
+        "Speed, accessibility and SEO built in from day one",
+        "Easy-to-use content management",
+        "Secure hosting, SSL and regular backups",
+        "Analytics and conversion tracking setup",
+        "Post-launch support and maintenance"
+      ],
+      "features": [
+        {
+          "title": "Corporate & Business Websites",
+          "text": "Professional multi-page websites that communicate credibility and generate enquiries."
+        },
+        {
+          "title": "CMS & Dynamic Websites",
+          "text": "Admin panels that let your team update pages, blogs and products without developer help."
+        },
+        {
+          "title": "Landing Pages",
+          "text": "Focused, high-converting pages for campaigns, product launches and lead generation."
+        },
+        {
+          "title": "Performance Optimisation",
+          "text": "Image, code and server tuning to achieve fast load times and strong Core Web Vitals."
+        }
+      ],
+      "process": [
+        {
+          "title": "Discovery",
+          "text": "We learn about your business, audience, competitors and goals."
+        },
+        {
+          "title": "Design",
+          "text": "Wireframes and visual designs are reviewed and refined with you."
+        },
+        {
+          "title": "Development",
+          "text": "Clean, tested code is built in short iterations with regular demos."
+        },
+        {
+          "title": "Launch & Support",
+          "text": "We deploy, monitor and continue to improve after go-live."
+        }
+      ],
+      "technologies": [
+        "HTML5 / CSS3",
+        "JavaScript",
+        "PHP / Laravel",
+        "WordPress",
+        "React",
+        "MySQL"
+      ],
+      "benefits": [
+        "A professional brand presence that builds trust",
+        "Higher search visibility and organic traffic",
+        "More enquiries through clear calls to action",
+        "Lower maintenance cost with clean, documented code"
+      ],
+      "faqs": [
+        {
+          "q": "How long does a website project take?",
+          "a": "A typical business website takes four to eight weeks depending on the number of pages and features. We provide a clear timeline after the discovery stage."
+        },
+        {
+          "q": "Will my website work on mobile devices?",
+          "a": "Yes. Every website we build is fully responsive and tested on current phones, tablets and desktop browsers."
+        },
+        {
+          "q": "Can I update the content myself?",
+          "a": "Absolutely. We can build a simple admin panel or use a CMS so your team can edit pages, images and blog posts easily."
+        },
+        {
+          "q": "Do you provide hosting and maintenance?",
+          "a": "We can arrange secure hosting and offer maintenance plans that include updates, backups and technical support."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "custom-software-development",
+      "title": "Custom Software Development",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Streamline your business with tailor-made software solutions designed around your workflows, requirements, and long-term goals.",
+      "tagline": "Software engineered around the way your business actually works.",
+      "overview": [
+        "Packaged software forces you to adapt your processes to the tool. Custom software does the opposite: it is designed around your workflows, your data and your growth plans, so every feature has a purpose.",
+        "We build scalable web and desktop applications with clean architecture, strong security and thorough testing. From internal management systems to customer portals, we deliver software that is reliable today and easy to extend tomorrow."
+      ],
+      "highlights": [
+        "Requirement analysis and solution architecture",
+        "Scalable, modular and secure application design",
+        "Integration with existing ERP, CRM and payment systems",
+        "Automated testing and quality assurance",
+        "Full documentation and knowledge transfer",
+        "Ongoing enhancement and support"
+      ],
+      "features": [
+        {
+          "title": "Business Management Systems",
+          "text": "Centralised applications for operations, billing, inventory, HR and reporting."
+        },
+        {
+          "title": "Customer & Partner Portals",
+          "text": "Secure self-service platforms that improve communication and reduce manual work."
+        },
+        {
+          "title": "API & Integration Development",
+          "text": "Reliable connections between your applications, payment gateways and third-party services."
+        },
+        {
+          "title": "Legacy Modernisation",
+          "text": "Upgrade ageing systems to modern, maintainable technology without disrupting operations."
+        }
+      ],
+      "process": [
+        {
+          "title": "Analyse",
+          "text": "Workshops define goals, users, workflows and success measures."
+        },
+        {
+          "title": "Architect",
+          "text": "We design the system structure, database and security model."
+        },
+        {
+          "title": "Build & Test",
+          "text": "Agile sprints deliver working features with continuous testing."
+        },
+        {
+          "title": "Deploy & Evolve",
+          "text": "Controlled release, training and continuous improvement."
+        }
+      ],
+      "technologies": [
+        "Laravel / PHP",
+        "Node.js",
+        "Python",
+        "React / Vue",
+        "MySQL / PostgreSQL",
+        "REST APIs"
+      ],
+      "benefits": [
+        "Software that fits your processes exactly",
+        "No per-user licence surprises or vendor lock-in",
+        "Scalability as your data and users grow",
+        "Higher productivity through automation"
+      ],
+      "faqs": [
+        {
+          "q": "How is custom software priced?",
+          "a": "Pricing depends on scope and complexity. After discovery we provide a detailed estimate, either fixed-price for defined scope or time-and-materials for evolving projects."
+        },
+        {
+          "q": "Who owns the source code?",
+          "a": "You do. Upon final payment you receive full ownership of the code along with documentation."
+        },
+        {
+          "q": "Can you integrate with our existing systems?",
+          "a": "Yes. We regularly integrate with ERP, CRM, accounting, payment and logistics platforms through APIs."
+        },
+        {
+          "q": "Do you offer support after launch?",
+          "a": "We provide support and maintenance plans covering bug fixes, security updates and new features."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "mobile-application-development",
+      "title": "Mobile Application Development",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Create intuitive Android and iOS applications that connect your business with customers anytime, anywhere.",
+      "tagline": "Native-quality mobile apps that customers enjoy using every day.",
+      "overview": [
+        "Mobile is where your customers spend most of their time. A well-designed app builds loyalty, simplifies transactions and opens a direct channel to your audience.",
+        "We design and build Android and iOS applications focused on usability, speed and security. Whether you need a customer-facing app, an internal field tool or a companion to your web platform, we take it from concept to store release."
+      ],
+      "highlights": [
+        "Android, iOS and cross-platform development",
+        "Intuitive UI/UX design for mobile",
+        "Secure login, payments and data storage",
+        "Push notifications and offline support",
+        "App Store and Google Play publishing",
+        "Analytics, crash reporting and updates"
+      ],
+      "features": [
+        {
+          "title": "Android & iOS Apps",
+          "text": "Platform-optimised apps that follow design guidelines and deliver smooth performance."
+        },
+        {
+          "title": "Cross-Platform Apps",
+          "text": "Faster delivery and lower cost with a single codebase for both platforms."
+        },
+        {
+          "title": "Backend & API Development",
+          "text": "Secure, scalable servers that power your app's data and features."
+        },
+        {
+          "title": "App Maintenance",
+          "text": "OS compatibility updates, performance tuning and new feature releases."
+        }
+      ],
+      "process": [
+        {
+          "title": "Plan",
+          "text": "Define users, features, platforms and the roadmap to launch."
+        },
+        {
+          "title": "Design",
+          "text": "Interactive prototypes validate flows before development begins."
+        },
+        {
+          "title": "Develop",
+          "text": "Build, integrate and test on real devices."
+        },
+        {
+          "title": "Publish & Grow",
+          "text": "Store submission, monitoring and continuous improvement."
+        }
+      ],
+      "technologies": [
+        "Flutter",
+        "React Native",
+        "Kotlin",
+        "Swift",
+        "Firebase",
+        "REST / GraphQL"
+      ],
+      "benefits": [
+        "A direct, always-available channel to customers",
+        "Improved engagement through notifications",
+        "Streamlined operations for field and remote teams",
+        "Stronger brand experience"
+      ],
+      "faqs": [
+        {
+          "q": "Should I build native or cross-platform?",
+          "a": "It depends on performance needs, budget and timeline. We recommend the best approach after understanding your requirements."
+        },
+        {
+          "q": "How long does it take to build an app?",
+          "a": "A focused app typically takes three to five months from design to store release; complex apps take longer."
+        },
+        {
+          "q": "Will you publish the app for me?",
+          "a": "Yes. We prepare store listings and handle the submission process for both Google Play and the App Store."
+        },
+        {
+          "q": "Can the app work offline?",
+          "a": "Yes. Offline capability can be built in for features that need to function without a connection."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "e-commerce-solutions",
+      "title": "E-Commerce Solutions",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Launch and grow your online business with secure, scalable e-commerce platforms, seamless shopping experiences, and efficient store management.",
+      "tagline": "Online stores built to sell, scale and simplify store management.",
+      "overview": [
+        "A successful online store combines attractive design, fast performance and a frictionless checkout. We build e-commerce platforms that help customers find products quickly and complete purchases with confidence.",
+        "From catalogue and inventory management to payment, shipping and analytics integrations, we create stores that are easy to manage and ready to grow with your business."
+      ],
+      "highlights": [
+        "Custom or platform-based store development",
+        "Secure payment gateway integration",
+        "Inventory, order and shipping management",
+        "Discounts, coupons and loyalty features",
+        "Mobile-optimised checkout",
+        "Sales analytics and reporting"
+      ],
+      "features": [
+        {
+          "title": "B2C & B2B Stores",
+          "text": "Feature-rich storefronts for retail customers and wholesale buyers."
+        },
+        {
+          "title": "Marketplace Platforms",
+          "text": "Multi-vendor systems with commissions, seller dashboards and order workflows."
+        },
+        {
+          "title": "Payment & Shipping Integration",
+          "text": "Trusted gateways and logistics partners connected for smooth fulfilment."
+        },
+        {
+          "title": "Store Optimisation",
+          "text": "Speed, SEO and conversion improvements to increase revenue per visitor."
+        }
+      ],
+      "process": [
+        {
+          "title": "Strategy",
+          "text": "Define catalogue, customers, payments and growth targets."
+        },
+        {
+          "title": "Design",
+          "text": "Create a shopping experience that is clear, fast and on-brand."
+        },
+        {
+          "title": "Build",
+          "text": "Develop storefront, admin and integrations with rigorous testing."
+        },
+        {
+          "title": "Launch & Scale",
+          "text": "Go live, monitor performance and optimise continuously."
+        }
+      ],
+      "technologies": [
+        "Laravel",
+        "WooCommerce",
+        "Shopify",
+        "Magento",
+        "Stripe / Razorpay",
+        "MySQL"
+      ],
+      "benefits": [
+        "Sell 24/7 to a wider audience",
+        "Reduced manual work through automated order handling",
+        "Secure payments that build customer trust",
+        "Data-driven decisions with built-in analytics"
+      ],
+      "faqs": [
+        {
+          "q": "Which platform should I choose?",
+          "a": "We assess your product range, budget and growth plans to recommend a custom build or a platform such as WooCommerce or Shopify."
+        },
+        {
+          "q": "Is the checkout secure?",
+          "a": "Yes. We use SSL, PCI-compliant payment gateways and follow security best practices."
+        },
+        {
+          "q": "Can I manage products without technical skills?",
+          "a": "Yes. The admin panel is designed so your team can add products, manage orders and run promotions easily."
+        },
+        {
+          "q": "Can the store integrate with my accounting software?",
+          "a": "We can integrate with popular accounting, ERP and inventory tools to keep data synchronised."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "ui-ux-creative-design",
+      "title": "UI/UX & Creative Design",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Deliver memorable digital experiences through thoughtful interface design, intuitive navigation, and visually engaging creative solutions.",
+      "tagline": "Design that is beautiful to look at and effortless to use.",
+      "overview": [
+        "Great design is more than appearance. It is about understanding users and removing every obstacle between them and their goal. Our designers create interfaces that are clear, consistent and visually distinctive.",
+        "We research your audience, map user journeys and test prototypes before development begins, so decisions are based on evidence rather than assumptions."
+      ],
+      "highlights": [
+        "User research and journey mapping",
+        "Wireframes and interactive prototypes",
+        "Design systems and style guides",
+        "Accessible, mobile-first interfaces",
+        "Brand identity and creative assets",
+        "Usability testing and iteration"
+      ],
+      "features": [
+        {
+          "title": "Website & App UI Design",
+          "text": "Modern interfaces tailored to your brand and your users' needs."
+        },
+        {
+          "title": "UX Research & Audits",
+          "text": "Insights that reveal friction points and conversion opportunities."
+        },
+        {
+          "title": "Design Systems",
+          "text": "Reusable components that keep products consistent and speed up development."
+        },
+        {
+          "title": "Branding & Creative",
+          "text": "Logos, brand guidelines and marketing visuals that tell a consistent story."
+        }
+      ],
+      "process": [
+        {
+          "title": "Research",
+          "text": "Understand users, goals and competitors."
+        },
+        {
+          "title": "Wireframe",
+          "text": "Map structure and flows in low-fidelity layouts."
+        },
+        {
+          "title": "Design",
+          "text": "Create polished visuals and clickable prototypes."
+        },
+        {
+          "title": "Test & Refine",
+          "text": "Validate with real users and hand over developer-ready assets."
+        }
+      ],
+      "technologies": [
+        "Figma",
+        "Adobe XD",
+        "Photoshop",
+        "Illustrator",
+        "Lottie",
+        "Design Tokens"
+      ],
+      "benefits": [
+        "Higher conversion through clear user journeys",
+        "Reduced development rework",
+        "Consistent brand experience across channels",
+        "Increased customer satisfaction"
+      ],
+      "faqs": [
+        {
+          "q": "Do you design before development starts?",
+          "a": "Yes. We recommend finalising design and prototypes first so development is faster and more accurate."
+        },
+        {
+          "q": "Can you redesign an existing website or app?",
+          "a": "Yes. We audit your current product and redesign it to improve usability, appearance and performance."
+        },
+        {
+          "q": "Will I receive the design files?",
+          "a": "Yes. You receive all source files and a style guide upon project completion."
+        },
+        {
+          "q": "Do you create brand identities?",
+          "a": "Yes. We design logos, colour palettes, typography and brand guidelines."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1609921212029-bb5a28e60960?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "digital-marketing-seo",
+      "title": "Digital Marketing & SEO",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Improve online visibility, attract qualified audiences, and generate business opportunities through strategic digital marketing and search optimization.",
+      "tagline": "Data-driven marketing that brings the right customers to your business.",
+      "overview": [
+        "Having a great website is only the first step; customers must be able to find it. Our digital marketing team combines technical SEO, quality content and targeted campaigns to increase visibility and generate qualified leads.",
+        "Every strategy is built on research and measured against clear goals, so you always know what is working and where your budget is delivering returns."
+      ],
+      "highlights": [
+        "Technical SEO audit and optimisation",
+        "Keyword research and content strategy",
+        "Google Ads and social media campaigns",
+        "Local SEO and Google Business Profile",
+        "Email marketing and lead nurturing",
+        "Monthly performance reporting"
+      ],
+      "features": [
+        {
+          "title": "Search Engine Optimisation",
+          "text": "On-page, off-page and technical SEO to improve rankings and organic traffic."
+        },
+        {
+          "title": "Paid Advertising",
+          "text": "Targeted campaigns on Google and social platforms optimised for return on spend."
+        },
+        {
+          "title": "Content & Social Media",
+          "text": "Engaging content that builds authority and audience trust."
+        },
+        {
+          "title": "Analytics & Reporting",
+          "text": "Transparent dashboards linking marketing activity to enquiries and revenue."
+        }
+      ],
+      "process": [
+        {
+          "title": "Audit",
+          "text": "Analyse your website, competitors and current performance."
+        },
+        {
+          "title": "Strategy",
+          "text": "Set goals, channels, keywords and budget."
+        },
+        {
+          "title": "Execute",
+          "text": "Implement optimisations, content and campaigns."
+        },
+        {
+          "title": "Measure",
+          "text": "Track results and refine the plan every month."
+        }
+      ],
+      "technologies": [
+        "Google Analytics",
+        "Search Console",
+        "Google Ads",
+        "Meta Ads",
+        "SEMrush",
+        "Mailchimp"
+      ],
+      "benefits": [
+        "Greater visibility on search engines",
+        "More qualified leads and enquiries",
+        "Better return on marketing spend",
+        "Clear, measurable reporting"
+      ],
+      "faqs": [
+        {
+          "q": "How long does SEO take to show results?",
+          "a": "SEO is a long-term investment. Most businesses see meaningful improvements within three to six months."
+        },
+        {
+          "q": "Do you guarantee first-page rankings?",
+          "a": "No ethical agency can guarantee rankings. We guarantee transparent work, best practices and clear reporting."
+        },
+        {
+          "q": "Can you manage my ad campaigns?",
+          "a": "Yes. We plan, launch, monitor and optimise campaigns on Google and social media platforms."
+        },
+        {
+          "q": "How will I know it is working?",
+          "a": "You receive regular reports covering traffic, rankings, leads and conversions."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "cloud-computing-solutions",
+      "title": "Cloud Computing Solutions",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Modernize your IT infrastructure with flexible cloud solutions that improve accessibility, scalability, collaboration, and operational efficiency.",
+      "tagline": "Secure, scalable cloud infrastructure that grows with your business.",
+      "overview": [
+        "Cloud computing gives businesses the flexibility to scale resources on demand, work from anywhere and reduce the cost of maintaining physical infrastructure. Success, however, depends on careful planning, security and cost control.",
+        "We help you assess workloads, choose the right cloud model and migrate with minimal disruption, then monitor and optimise your environment to keep performance high and costs predictable."
+      ],
+      "highlights": [
+        "Cloud readiness assessment and strategy",
+        "Migration to AWS, Azure or Google Cloud",
+        "Hybrid and multi-cloud architecture",
+        "Backup and disaster recovery",
+        "Cost monitoring and optimisation",
+        "DevOps and CI/CD automation"
+      ],
+      "features": [
+        {
+          "title": "Cloud Migration",
+          "text": "Planned, phased migration of servers, applications and data with minimal downtime."
+        },
+        {
+          "title": "Cloud Hosting & Management",
+          "text": "Reliable hosting with monitoring, patching, scaling and 24/7 support."
+        },
+        {
+          "title": "Backup & Disaster Recovery",
+          "text": "Automated backups and tested recovery plans that protect business continuity."
+        },
+        {
+          "title": "Cloud Security",
+          "text": "Identity, encryption and access controls aligned to industry best practices."
+        }
+      ],
+      "process": [
+        {
+          "title": "Assess",
+          "text": "Review applications, dependencies and business needs."
+        },
+        {
+          "title": "Plan",
+          "text": "Design architecture, security and migration approach."
+        },
+        {
+          "title": "Migrate",
+          "text": "Move workloads in phases with thorough testing."
+        },
+        {
+          "title": "Optimise",
+          "text": "Monitor, right-size and automate for efficiency."
+        }
+      ],
+      "technologies": [
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud",
+        "Docker",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "benefits": [
+        "Scale resources up or down on demand",
+        "Lower infrastructure and maintenance costs",
+        "Improved availability and resilience",
+        "Secure access from anywhere"
+      ],
+      "faqs": [
+        {
+          "q": "Is the cloud secure?",
+          "a": "Yes, when configured correctly. We apply encryption, access control, monitoring and regular reviews to protect your data."
+        },
+        {
+          "q": "Will migration disrupt my business?",
+          "a": "We use phased migrations and thorough testing to keep downtime minimal or zero."
+        },
+        {
+          "q": "Which cloud provider is best?",
+          "a": "It depends on your applications, compliance and budget. We provide an unbiased recommendation."
+        },
+        {
+          "q": "How do you control cloud costs?",
+          "a": "We set budgets and alerts, right-size resources and remove unused services regularly."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "cybersecurity-solutions",
+      "title": "Cybersecurity Solutions",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Protect your business systems, sensitive information, and digital assets with proactive security strategies and reliable protection solutions.",
+      "tagline": "Proactive protection for your systems, data and reputation.",
+      "overview": [
+        "Cyber threats such as ransomware, phishing and data theft affect businesses of every size. A single incident can cause financial loss, downtime and lasting damage to customer trust.",
+        "Our cybersecurity specialists assess your risks, strengthen your defences and monitor your environment so threats are detected and contained quickly. We also train your people, because informed employees are your first line of defence."
+      ],
+      "highlights": [
+        "Vulnerability assessment and penetration testing",
+        "Firewall, endpoint and email security",
+        "24/7 monitoring and incident response",
+        "Data encryption and access control",
+        "Security policies and compliance support",
+        "Employee awareness training"
+      ],
+      "features": [
+        {
+          "title": "Security Audits & Pen Testing",
+          "text": "Identify weaknesses in networks, applications and cloud environments before attackers do."
+        },
+        {
+          "title": "Managed Threat Detection",
+          "text": "Continuous monitoring with rapid alerting and response procedures."
+        },
+        {
+          "title": "Data Protection",
+          "text": "Encryption, backup and access management to safeguard sensitive information."
+        },
+        {
+          "title": "Compliance Support",
+          "text": "Guidance toward ISO 27001, GDPR and other regulatory requirements."
+        }
+      ],
+      "process": [
+        {
+          "title": "Assess",
+          "text": "Map assets and uncover vulnerabilities and risks."
+        },
+        {
+          "title": "Protect",
+          "text": "Implement layered technical and policy controls."
+        },
+        {
+          "title": "Monitor",
+          "text": "Detect suspicious activity around the clock."
+        },
+        {
+          "title": "Respond",
+          "text": "Contain incidents, recover quickly and improve defences."
+        }
+      ],
+      "technologies": [
+        "Firewalls / UTM",
+        "EDR / Antivirus",
+        "SIEM",
+        "VPN / Zero Trust",
+        "MFA",
+        "Vulnerability Scanners"
+      ],
+      "benefits": [
+        "Reduced risk of costly breaches",
+        "Faster detection and response",
+        "Regulatory and customer confidence",
+        "Security awareness across your team"
+      ],
+      "faqs": [
+        {
+          "q": "Is my small business really at risk?",
+          "a": "Yes. Small businesses are frequently targeted because their defences are often weaker. Basic controls greatly reduce risk."
+        },
+        {
+          "q": "What happens if we are attacked?",
+          "a": "We follow a tested response plan to contain the threat, restore systems and investigate the cause."
+        },
+        {
+          "q": "Do you provide employee training?",
+          "a": "Yes. We run practical awareness sessions on phishing, passwords and safe data handling."
+        },
+        {
+          "q": "Can you help with compliance audits?",
+          "a": "Yes. We help prepare policies, evidence and technical controls for standards such as ISO 27001."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "ai-business-automation",
+      "title": "AI & Business Automation",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Simplify repetitive tasks and improve productivity with intelligent automation, AI-powered tools, and smarter business processes.",
+      "tagline": "Intelligent automation that gives your team time back.",
+      "overview": [
+        "Repetitive manual work slows teams down and introduces errors. Automation and artificial intelligence can handle routine tasks, extract insight from data and support faster, better decisions.",
+        "We identify the processes where automation delivers the strongest return, then design and implement solutions ranging from workflow automation and chatbots to predictive analytics and document processing."
+      ],
+      "highlights": [
+        "Process analysis and automation roadmap",
+        "Workflow and RPA implementation",
+        "AI chatbots and virtual assistants",
+        "Document and data extraction",
+        "Predictive analytics and forecasting",
+        "Monitoring and continuous improvement"
+      ],
+      "features": [
+        {
+          "title": "Workflow Automation",
+          "text": "Connect your tools and remove manual hand-offs from approvals, reporting and data entry."
+        },
+        {
+          "title": "AI Chatbots & Assistants",
+          "text": "24/7 customer and employee support that resolves common queries instantly."
+        },
+        {
+          "title": "Document Intelligence",
+          "text": "Automatically capture and validate data from invoices, forms and emails."
+        },
+        {
+          "title": "Predictive Analytics",
+          "text": "Models that forecast demand, detect anomalies and guide planning."
+        }
+      ],
+      "process": [
+        {
+          "title": "Discover",
+          "text": "Identify high-value processes and measurable outcomes."
+        },
+        {
+          "title": "Design",
+          "text": "Define the solution, data and integration approach."
+        },
+        {
+          "title": "Implement",
+          "text": "Build, train and test with your real scenarios."
+        },
+        {
+          "title": "Improve",
+          "text": "Monitor results and refine models and workflows."
+        }
+      ],
+      "technologies": [
+        "Python",
+        "TensorFlow / PyTorch",
+        "OpenAI APIs",
+        "Zapier / n8n",
+        "UiPath",
+        "Power Automate"
+      ],
+      "benefits": [
+        "Significant time savings on routine work",
+        "Fewer errors and greater consistency",
+        "Faster response to customers",
+        "Better decisions from your data"
+      ],
+      "faqs": [
+        {
+          "q": "Will automation replace my employees?",
+          "a": "No. Automation removes repetitive tasks so your team can focus on higher-value work."
+        },
+        {
+          "q": "Do we need a lot of data for AI?",
+          "a": "Not always. Many valuable automations use rules and existing tools. We advise what is realistic for your data."
+        },
+        {
+          "q": "How quickly can we see results?",
+          "a": "Focused automations often deliver measurable results within weeks."
+        },
+        {
+          "q": "Is our data kept secure?",
+          "a": "Yes. We follow strict access control and privacy practices in every implementation."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1555255707-c07966088b7b?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "erp-crm-solutions",
+      "title": "ERP & CRM Solutions",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Manage business operations, customer relationships, sales, inventory, and reporting through integrated management systems.",
+      "tagline": "One connected system for operations, sales, finance and customers.",
+      "overview": [
+        "When departments rely on separate spreadsheets and tools, information becomes fragmented and decisions slow down. ERP and CRM systems bring your processes and data together in one reliable platform.",
+        "We implement and customise ERP and CRM solutions around your organisation, covering sales, purchasing, inventory, accounting, HR and customer management, with dashboards that give leaders real-time visibility."
+      ],
+      "highlights": [
+        "Modules for sales, inventory, accounts and HR",
+        "Lead, pipeline and customer management",
+        "Role-based access and approval workflows",
+        "Custom reports and live dashboards",
+        "Integration with e-commerce and payment tools",
+        "Data migration and user training"
+      ],
+      "features": [
+        {
+          "title": "ERP Implementation",
+          "text": "Integrated modules that streamline finance, procurement, stock and production."
+        },
+        {
+          "title": "CRM Development",
+          "text": "Track leads, automate follow-ups and understand every customer relationship."
+        },
+        {
+          "title": "Customisation & Integration",
+          "text": "Tailor workflows and connect the system to your existing tools."
+        },
+        {
+          "title": "Reporting & Analytics",
+          "text": "Dashboards that turn operational data into clear management insight."
+        }
+      ],
+      "process": [
+        {
+          "title": "Study",
+          "text": "Document current processes and requirements."
+        },
+        {
+          "title": "Configure",
+          "text": "Set up and customise modules and workflows."
+        },
+        {
+          "title": "Migrate & Train",
+          "text": "Transfer data and train users."
+        },
+        {
+          "title": "Go Live & Support",
+          "text": "Launch with hands-on support and ongoing enhancements."
+        }
+      ],
+      "technologies": [
+        "Laravel",
+        "Odoo",
+        "ERPNext",
+        "Zoho",
+        "MySQL",
+        "Power BI"
+      ],
+      "benefits": [
+        "A single source of truth for the business",
+        "Improved efficiency and fewer errors",
+        "Better customer follow-up and retention",
+        "Real-time management reporting"
+      ],
+      "faqs": [
+        {
+          "q": "Should we buy a ready ERP or build a custom one?",
+          "a": "We evaluate your processes and budget; ready platforms suit standard needs, while custom builds suit unique workflows."
+        },
+        {
+          "q": "How long does implementation take?",
+          "a": "Typically two to six months depending on modules, data volume and customisation."
+        },
+        {
+          "q": "Can you migrate our existing data?",
+          "a": "Yes. We clean, map and import data from spreadsheets and legacy systems."
+        },
+        {
+          "q": "Will our staff need training?",
+          "a": "Yes. We provide role-based training and documentation to ensure smooth adoption."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "it-consulting-technical-support",
+      "title": "IT Consulting & Technical Support",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Get expert technology guidance, troubleshooting, and ongoing IT assistance to keep your business running smoothly.",
+      "tagline": "Expert guidance and responsive support for every technology need.",
+      "overview": [
+        "Technology decisions affect cost, security and productivity for years. Our consultants provide independent advice so you invest in the right tools, and our support team keeps your day-to-day operations running smoothly.",
+        "From strategic roadmaps and audits to help desk and remote support, we act as an extension of your team with clear communication and defined response times."
+      ],
+      "highlights": [
+        "IT strategy and technology roadmap",
+        "Infrastructure and security audits",
+        "Help desk and remote support",
+        "Proactive monitoring and maintenance",
+        "Vendor and licence management",
+        "Annual maintenance contracts"
+      ],
+      "features": [
+        {
+          "title": "IT Consulting",
+          "text": "Independent recommendations on systems, vendors, budgets and risks."
+        },
+        {
+          "title": "Help Desk & Remote Support",
+          "text": "Fast resolution of user issues, software problems and device configuration."
+        },
+        {
+          "title": "Managed IT Services",
+          "text": "Predictable monthly support covering monitoring, patching and backups."
+        },
+        {
+          "title": "IT Audits & Documentation",
+          "text": "A clear picture of your assets, risks and improvement priorities."
+        }
+      ],
+      "process": [
+        {
+          "title": "Review",
+          "text": "Understand your environment, users and pain points."
+        },
+        {
+          "title": "Recommend",
+          "text": "Present a prioritised, budget-aware plan."
+        },
+        {
+          "title": "Implement",
+          "text": "Carry out improvements with minimal disruption."
+        },
+        {
+          "title": "Support",
+          "text": "Provide ongoing monitoring and responsive help."
+        }
+      ],
+      "technologies": [
+        "Microsoft 365",
+        "Active Directory",
+        "Remote Desktop Tools",
+        "Monitoring Tools",
+        "Backup Solutions",
+        "ITIL Practices"
+      ],
+      "benefits": [
+        "Fewer interruptions and less downtime",
+        "Predictable IT costs",
+        "Access to experienced specialists",
+        "Technology aligned with business goals"
+      ],
+      "faqs": [
+        {
+          "q": "What are your support hours?",
+          "a": "We offer standard business-hours support and extended or 24/7 options depending on your plan."
+        },
+        {
+          "q": "Can you support remote and hybrid teams?",
+          "a": "Yes. Secure remote access lets us assist employees wherever they work."
+        },
+        {
+          "q": "Do you offer one-time consulting?",
+          "a": "Yes. We offer audits and advisory engagements as well as ongoing support contracts."
+        },
+        {
+          "q": "How fast do you respond to issues?",
+          "a": "Response times are defined in your service agreement and prioritised by severity."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1580894908361-967195033215?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "network-it-infrastructure",
+      "title": "Network & IT Infrastructure",
+      "icon": "assets/images/innerpage/icon/icon3.png",
+      "short": "Build dependable IT environments with professional network setup, infrastructure planning, system integration, and maintenance.",
+      "tagline": "Reliable networks and infrastructure that keep your business connected.",
+      "overview": [
+        "A stable, secure network is the foundation of every modern business. Slow connections, outages and poorly planned infrastructure cost time and money every day.",
+        "We design, install and maintain networks and IT infrastructure for offices, campuses and data rooms, focusing on performance, security and room to grow."
+      ],
+      "highlights": [
+        "Network design and structured cabling",
+        "Wi-Fi planning and installation",
+        "Server and storage setup",
+        "Firewall, VPN and access control",
+        "CCTV and surveillance integration",
+        "Monitoring and preventive maintenance"
+      ],
+      "features": [
+        {
+          "title": "LAN / WAN & Wi-Fi",
+          "text": "High-performance wired and wireless networks designed for coverage and capacity."
+        },
+        {
+          "title": "Server & Storage Solutions",
+          "text": "Reliable servers, virtualisation and storage with backup protection."
+        },
+        {
+          "title": "Secure Remote Access",
+          "text": "VPN and firewall configuration for safe connectivity from any location."
+        },
+        {
+          "title": "Maintenance Contracts",
+          "text": "Scheduled inspections, updates and rapid fault resolution."
+        }
+      ],
+      "process": [
+        {
+          "title": "Survey",
+          "text": "Assess premises, users and performance needs."
+        },
+        {
+          "title": "Design",
+          "text": "Plan topology, equipment and security."
+        },
+        {
+          "title": "Install",
+          "text": "Deploy, configure and test every component."
+        },
+        {
+          "title": "Maintain",
+          "text": "Monitor and service the environment proactively."
+        }
+      ],
+      "technologies": [
+        "Cisco / MikroTik",
+        "Ubiquiti",
+        "Fortinet",
+        "VMware / Hyper-V",
+        "Windows & Linux Server",
+        "Structured Cabling"
+      ],
+      "benefits": [
+        "Faster, more dependable connectivity",
+        "Improved security across the network",
+        "Scalable setup for future growth",
+        "Reduced downtime through proactive care"
+      ],
+      "faqs": [
+        {
+          "q": "Can you set up a network for a new office?",
+          "a": "Yes. We handle planning, cabling, equipment, configuration and testing from start to finish."
+        },
+        {
+          "q": "Do you provide ongoing maintenance?",
+          "a": "Yes. Annual maintenance contracts cover monitoring, updates and priority support."
+        },
+        {
+          "q": "Can you improve our existing Wi-Fi?",
+          "a": "Yes. We run site surveys to identify dead zones and interference, then optimise or redesign coverage."
+        },
+        {
+          "q": "How do you keep the network secure?",
+          "a": "We apply firewalls, segmentation, strong authentication and regular firmware updates."
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+      "hero": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80"
+      ]
+    }
+  ]
+}

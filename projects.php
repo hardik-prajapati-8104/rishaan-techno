@@ -11,7 +11,7 @@
                         <div class="page-content text-center">
                             <h1>Project</h1>
                             <ul>
-                                <li><a href="index.html">Home</a></li>
+                                <li><a href="index.php">Home</a></li>
                                 <li>Project</li>
                             </ul>
                         </div>
@@ -31,8 +31,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">AI-Powered Chatbot</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">AI-Powered Chatbot</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -44,8 +44,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">Cloud Migration</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">Cloud Migration</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -57,8 +57,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">Cybersecurity Upgrade</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">Cybersecurity Upgrade</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -70,8 +70,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">Data Analytics</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">Data Analytics</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -83,8 +83,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">AI-Powered Chatbot</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">AI-Powered Chatbot</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -96,8 +96,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">Data Analytics</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">Data Analytics</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -109,8 +109,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">Data Analytics</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">Data Analytics</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -122,8 +122,8 @@
                             </div>
                             <div class="project-content">
                                 <a href="#" class="tag">AI Cloud</a>
-                                <h4 class="title"><a href="project-details.html">Cybersecurity Upgrade</a></h4>
-                                <a href="project-details.html" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
+                                <h4 class="title"><a href="project-details.php">Cybersecurity Upgrade</a></h4>
+                                <a href="project-details.php" class="read-more style-one">View Details<i class="far fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>

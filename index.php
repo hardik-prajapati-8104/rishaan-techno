@@ -129,9 +129,9 @@
                                     <img src="assets/images/home-three/icon/icon1.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">Website Design & Development</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=website-design-development">Website Design & Development</a></h4>
                                     <p>Build modern, responsive, and high-performing websites that strengthen your online presence and turn visitors into customers.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=website-design-development" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -146,9 +146,9 @@
                                     <img src="assets/images/home-three/icon/icon2.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">Custom Software Development</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=custom-software-development">Custom Software Development</a></h4>
                                     <p>Streamline your business with tailor-made software solutions designed around your workflows, requirements, and long-term goals.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=custom-software-development" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -163,9 +163,9 @@
                                     <img src="assets/images/home-three/icon/icon3.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">Mobile Application Development</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=mobile-application-development">Mobile Application Development</a></h4>
                                     <p>Create intuitive Android and iOS applications that connect your business with customers anytime, anywhere.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=mobile-application-development" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -180,9 +180,9 @@
                                     <img src="assets/images/home-three/icon/icon4.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">E-Commerce Solutions</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=e-commerce-solutions">E-Commerce Solutions</a></h4>
                                     <p>Launch and grow your online business with secure, scalable e-commerce platforms, seamless shopping experiences, and efficient store management.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=e-commerce-solutions" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -197,9 +197,9 @@
                                     <img src="assets/images/home-three/icon/icon1.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">UI/UX & Creative Design</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=ui-ux-creative-design">UI/UX & Creative Design</a></h4>
                                     <p>Deliver memorable digital experiences through thoughtful interface design, intuitive navigation, and visually engaging creative solutions.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=ui-ux-creative-design" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -214,9 +214,9 @@
                                     <img src="assets/images/home-three/icon/icon2.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">Digital Marketing & SEO</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=digital-marketing-seo">Digital Marketing & SEO</a></h4>
                                     <p>Improve online visibility, attract qualified audiences, and generate business opportunities through strategic digital marketing and search optimization.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=digital-marketing-seo" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -231,9 +231,9 @@
                                     <img src="assets/images/home-three/icon/icon3.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">Cloud Computing Solutions</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=cloud-computing-solutions">Cloud Computing Solutions</a></h4>
                                     <p>Modernize your IT infrastructure with flexible cloud solutions that improve accessibility, scalability, collaboration, and operational efficiency.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=cloud-computing-solutions" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -248,9 +248,9 @@
                                     <img src="assets/images/home-three/icon/icon4.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">Cybersecurity Solutions</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=cybersecurity-solutions">Cybersecurity Solutions</a></h4>
                                     <p>Protect your business systems, sensitive information, and digital assets with proactive security strategies and reliable protection solutions.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=cybersecurity-solutions" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>
@@ -265,9 +265,9 @@
                                     <img src="assets/images/home-three/icon/icon4.png" alt="icon">
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="service-details.php">AI & Business Automation</a></h4>
+                                    <h4 class="title"><a href="service-details.php?slug=ai-business-automation">AI & Business Automation</a></h4>
                                     <p>Simplify repetitive tasks and improve productivity with intelligent automation, AI-powered tools, and smarter business processes.</p>
-                                    <a href="service-details.php" class="read-more style-two">
+                                    <a href="service-details.php?slug=ai-business-automation" class="read-more style-two">
                                         <div class="icon"><i class="fas fa-arrow-right"></i></div>View Details
                                     </a>
                                 </div>

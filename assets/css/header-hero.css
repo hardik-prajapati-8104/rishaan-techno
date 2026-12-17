@@ -70,7 +70,7 @@
   transition: color 0.3s;
 }
 .header-finaxio .rt-top-info li a i {
-  color: var(--primary-color);
+  /* color: var(--primary-color); */
   margin-right: 10px;
   font-size: 14px;
 }

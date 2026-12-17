@@ -1,4 +1,7 @@
 <?php
+	include_once ('include/services-data.php');
+	$services = services_all();
+	$page_title = 'Our IT Services | Rishaan Techno';
 	include_once ('elements/header.php')
 ?>
             <!--======  Start Page Hero Section  ======-->
@@ -34,162 +37,23 @@
                             </div>
                         </div>
                         <div class="row justify-content-center" id="servicesGrid" data-per-page="6">
-
+                            <?php foreach ($services as $i => $svc): ?>
                             <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
                                 <div class="axis-iconic-box style-two mb-30">
+                                    <a href="<?php echo svc_e(service_url($svc)); ?>" class="service-card-img" aria-label="<?php echo svc_e($svc['title']); ?>">
+                                        <?php echo service_img($svc['image'], $svc['title'], $i); ?>
+                                    </a>
                                     <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
+                                        <img src="<?php echo svc_e($svc['icon']); ?>" alt="icon">
                                     </div>
                                     <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Website Design & Development</a></h4>
-                                        <p>Build modern, responsive, and high-performing websites that strengthen your online presence and turn visitors into customers.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
+                                        <h4 class="title"><a href="<?php echo svc_e(service_url($svc)); ?>"><?php echo svc_e($svc['title']); ?></a></h4>
+                                        <p><?php echo svc_e($svc['short']); ?></p>
+                                        <a href="<?php echo svc_e(service_url($svc)); ?>" class="icon-btn" aria-label="View <?php echo svc_e($svc['title']); ?>"><i class="far fa-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
-                            
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Custom Software Development</a></h4>
-                                        <p>Streamline your business with tailor-made software solutions designed around your workflows, requirements, and long-term goals.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Mobile Application Development</a></h4>
-                                        <p>Create intuitive Android and iOS applications that connect your business with customers anytime, anywhere.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">E-Commerce Solutions</a></h4>
-                                        <p>Launch and grow your online business with secure, scalable e-commerce platforms, seamless shopping experiences, and efficient store management.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">UI/UX & Creative Design</a></h4>
-                                        <p>Deliver memorable digital experiences through thoughtful interface design, intuitive navigation, and visually engaging creative solutions.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Digital Marketing & SEO</a></h4>
-                                        <p>Improve online visibility, attract qualified audiences, and generate business opportunities through strategic digital marketing and search optimization.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Cloud Computing Solutions</a></h4>
-                                        <p>Modernize your IT infrastructure with flexible cloud solutions that improve accessibility, scalability, collaboration, and operational efficiency.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Cybersecurity Solutions</a></h4>
-                                        <p>Protect your business systems, sensitive information, and digital assets with proactive security strategies and reliable protection solutions.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">AI & Business Automation</a></h4>
-                                        <p>Simplify repetitive tasks and improve productivity with intelligent automation, AI-powered tools, and smarter business processes.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">ERP & CRM Solutions</a></h4>
-                                        <p>Manage business operations, customer relationships, sales, inventory, and reporting through integrated management systems.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">IT Consulting & Technical Support</a></h4>
-                                        <p>Get expert technology guidance, troubleshooting, and ongoing IT assistance to keep your business running smoothly.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 service-item">
-                                <div class="axis-iconic-box style-two mb-30">
-                                    <div class="icon">
-                                        <img src="assets/images/innerpage/icon/icon3.png" alt="icon">
-                                    </div>
-                                    <div class="content">
-                                        <h4 class="title"><a href="service-details.php">Network & IT Infrastructure</a></h4>
-                                        <p>Build dependable IT environments with professional network setup, infrastructure planning, system integration, and maintenance.</p>
-                                        <a href="service-details.php" class="icon-btn"><i class="far fa-arrow-right"></i></a>
-                                    </div>
-                                </div>
-                            </div>
+                            <?php endforeach; ?>
 
                         </div>
                         <!--=== Services Pagination (6 cards per page) ===-->
