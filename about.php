@@ -421,7 +421,7 @@
                                                         </div>
                                                         <div class="content">
                                                             <h5>Our Office</h5>
-                                                            <p>1321 Gateway Atlantic City, Florida, 54012</p>
+                                                            <p><a href="https://maps.app.goo.gl/svTPh26U3jPhoDvE6">Office No. 409 , Churchill Tower 1- Commercial, Business Bay, Dubai, United Arab Emirates</a></p>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -455,15 +455,15 @@
                                                     <!-- Rishaan Techno Info Box -->
                                                     <div class="axis-info-box style-three mb-40" data-aos="fade-up" data-aos-duration="1600">
                                                         <div class="icon">
-                                                            <i class="far fa-map-marker-alt"></i>
+                                                            <i class="fas fa-share-alt"></i>
                                                         </div>
                                                         <div class="content">
                                                             <h5>Social</h5>
                                                             <div class="social-box">
-                                                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                                                <a href="javascript:void(0);"><i class="fab fa-facebook-f"></i></a>
+                                                                <a href="javascript:void(0);"><i class="fab fa-twitter"></i></a>
+                                                                <a href="javascript:void(0);"><i class="fab fa-instagram"></i></a>
+                                                                <a href="javascript:void(0);"><i class="fab fa-linkedin-in"></i></a>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -471,8 +471,7 @@
                                             </div>
                                             <!--=== Map Box ===-->
                                             <div class="map-box mt-5 mt-xl-0" data-aos="fade-up" data-aos-duration="1800">
-                                                <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d96777.16150026117!2d-74.00840582560909!3d40.71171357405996!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1706508986625!5m2!1sen!2sbd" loading="lazy">
-                                                </iframe>
+                                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.6611478137434!2d55.26079087608164!3d25.18091703235853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69ce658fbc5b%3A0x62ca80127bf7e0f6!2sChurchill%20Executive%20Towers!5e0!3m2!1sen!2sin!4v1797573269163!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                                             </div>
                                         </div>
                                     </div>

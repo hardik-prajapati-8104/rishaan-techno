@@ -14,10 +14,10 @@
                                       </div>
                                       <p>Rishaan Techno delivers innovative technology solutions that help businesses simplify operations, strengthen digital capabilities, and achieve sustainable growth. We combine creativity, technical expertise, and reliable support to turn business ideas into meaningful digital experiences.</p>
                                       <div class="social-box">
-                                          <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                          <a href="#"><i class="fab fa-twitter"></i></a>
-                                          <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                                          <a href="#"><i class="fab fa-youtube"></i></a>
+                                          <a href="javascript:void(0)"><i class="fab fa-facebook-f"></i></a>
+                                          <a href="javascript:void(0)"><i class="fab fa-twitter"></i></a>
+                                          <a href="javascript:void(0)"><i class="fab fa-linkedin-in"></i></a>
+                                          <a href="javascript:void(0)"><i class="fab fa-youtube"></i></a>
                                       </div>
                                   </div>
                               </div>
@@ -67,7 +67,7 @@
                                               <i class="far fa-map-marker-alt"></i>
                                           </div>
                                           <div class="info">
-                                              <p>9550 Bolsa Ave #126, USA</p>
+                                              <p><a href="https://maps.app.goo.gl/svTPh26U3jPhoDvE6">Office No. 409 , Churchill Tower 1- Commercial, Business Bay, Dubai, United Arab Emirates</a></p>
                                           </div>
                                       </div>
                                       <div class="axis-info-box style-two mb-20">
@@ -83,7 +83,7 @@
                                               <i class="far fa-phone-alt"></i>
                                           </div>
                                           <div class="info">
-                                              <p><a href="tel:(+256)214203215">(+256) 214 203 215</a></p>
+                                              <p><a href="tel:+971 0000000000">+971 0000000000</a></p>
                                           </div>
                                       </div>
                                   </div>

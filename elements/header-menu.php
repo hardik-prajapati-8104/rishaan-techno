@@ -18,7 +18,7 @@
                     <div class="rt-topbar-inner">
                         <ul class="rt-top-info">
                             <li><a href="mailto:info@rishaantechno.com"><i class="far fa-envelope"></i>info@rishaantechno.com</a></li>
-                            <li><a href="tel:+480123678900"><i class="far fa-phone"></i>(+480) 123 678 900</a></li>
+                            <li><a href="tel:+971 0000000000"><i class="far fa-phone"></i>+971 0000000000</a></li>
                         </ul>
                         <div class="rt-top-right">
                             <div class="rt-feed">
@@ -30,10 +30,10 @@
                                 </span>
                             </div>
                             <ul class="rt-top-social">
-                                <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
-                                <li><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
-                                <li><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
-                                <li><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+                                <li><a href="javascript:void(0);" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="javascript:void(0);" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="javascript:void(0);" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="javascript:void(0);" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
                             </ul>
                         </div>
                     </div>

@@ -1,24 +1,24 @@
 <?php
-    include_once('elements/header.php')
+include_once('elements/header.php')
 ?>
 
 <!--======  Start Page Hero Section  ======-->
-    <section class="page-hero bg_cover p-r z-1" data-src="assets/images/innerpage/bg/page-bg.jpg">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <!--=== Page Content ===-->
-                    <div class="page-content text-center">
-                        <h1>Contact Us</h1>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li>Contact Us</li>
-                        </ul>
-                    </div>
+<section class="page-hero bg_cover p-r z-1" data-src="assets/images/innerpage/bg/page-bg.jpg">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!--=== Page Content ===-->
+                <div class="page-content text-center">
+                    <h1>Contact Us</h1>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li>Contact Us</li>
+                    </ul>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 <!--======  End Page Hero Section  ======-->
 
 <section class="axis-contact_three pt-120 pb-120">
@@ -33,18 +33,18 @@
                         <div class="col-md-6">
                             <div class="axis-info-box style-one mb-30" data-aos="fade-up" data-aos-duration="1000">
                                 <div class="icon">
-                                    <i class="far fa-map-marker-alt"></i>
+                                    <i class="fa fa-map-marker-alt"></i>
                                 </div>
                                 <div class="content">
                                     <h5>Our Office</h5>
-                                    <p>374 William S Canning Blvd, Fall River MA 2721, USA</p>
+                                    <p><a href="https://maps.app.goo.gl/svTPh26U3jPhoDvE6">Office No. 409 , Churchill Tower 1- Commercial, Business Bay, Dubai, United Arab Emirates</a></p>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="axis-info-box style-one mb-30" data-aos="fade-up" data-aos-duration="1200">
                                 <div class="icon">
-                                    <i class="far fa-map-marker-alt"></i>
+                                    <i class="fa fa-phone-alt"></i>
                                 </div>
                                 <div class="content">
                                     <h5>Contact Number</h5>
@@ -56,7 +56,7 @@
                         <div class="col-md-6">
                             <div class="axis-info-box style-one mb-30" data-aos="fade-up" data-aos-duration="1400">
                                 <div class="icon">
-                                    <i class="far fa-map-marker-alt"></i>
+                                    <i class="fa fa-envelope"></i>
                                 </div>
                                 <div class="content">
                                     <h5>Email Address</h5>
@@ -68,10 +68,10 @@
                         <div class="col-md-6">
                             <div class="axis-info-box style-one mb-30" data-aos="fade-up" data-aos-duration="1600">
                                 <div class="icon">
-                                    <i class="far fa-map-marker-alt"></i>
+                                    <i class="fa fa-clock"></i>
                                 </div>
                                 <div class="content">
-                                    <h5>Our Address</h5>
+                                    <h5>Business Hours</h5>
                                     <p>Mon - Sat: 9:00 - 18:00</p>
                                     <p>Sunday: Closed</p>
                                 </div>
@@ -117,7 +117,7 @@
                 <!-- Contact Wrapper -->
                 <div class="axis-contact-wrapper" data-aos="fade-up" data-aos-duration="1800">
                     <h4>Send Us message</h4>
-                    <form action="send-contact.php"  method="POST">
+                    <form action="send-contact.php" method="POST">
                         <div class="row">
                             <div class="col-lg-12">
                                 <div class="form-group">
@@ -167,10 +167,10 @@
                             <div class="col-lg-12">
                                 <div class="form-group">
                                     <textarea name="message"
-                                placeholder="Tell Us About Your Project*"
-                                rows="5"
-                                class="form_control"
-                                required></textarea>
+                                        placeholder="Tell Us About Your Project*"
+                                        rows="5"
+                                        class="form_control"
+                                        required></textarea>
                                 </div>
                             </div>
                             <div class="col-lg-12">
@@ -192,11 +192,10 @@
 <section class="contact-map-sec" data-aos="fade-up" data-aos-duration="1000">
     <!--=== Map Box ===-->
     <div class="map-box mt-5 mt-xl-0" data-aos="fade-up" data-aos-duration="1200">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d96777.16150026117!2d-74.00840582560909!3d40.71171357405996!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1706508986625!5m2!1sen!2sbd" loading="lazy">
-        </iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.6611478137434!2d55.26079087608164!3d25.18091703235853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69ce658fbc5b%3A0x62ca80127bf7e0f6!2sChurchill%20Executive%20Towers!5e0!3m2!1sen!2sin!4v1797573269163!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
 </section>
 
 <?php
-	include_once ('elements/footer.php')
+include_once('elements/footer.php')
 ?>
