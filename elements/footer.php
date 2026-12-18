@@ -83,7 +83,7 @@
                                               <i class="far fa-phone-alt"></i>
                                           </div>
                                           <div class="info">
-                                              <p><a href="tel:+971 0000000000">+971 0000000000</a></p>
+                                              <p><a href="tel:+971547884786">+971 547884786</a></p>
                                           </div>
                                       </div>
                                   </div>

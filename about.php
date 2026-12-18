@@ -94,7 +94,7 @@
                                             </div>
                                             <div class="content">
                                                 <span>Let's Discuss Your Project</span>
-                                                <h6><a href="tel:(+480)123678900">(+480) 123 678 900</a></h6>
+                                                <h6><a href="tel:+971547884786">+971 547884786</a></h6>
                                             </div>
                                         </div>
                                     </div>
@@ -433,7 +433,7 @@
                                                         </div>
                                                         <div class="content">
                                                             <h5>Phone</h5>
-                                                            <p><a href="tel:+971 0000000000">+971 0000000000</a></p>
+                                                            <p><a href="tel:+971547884786">+971 547884786</a></p>
                                                             <!-- <p><a href="tel:(+256)214203215">(+256) 214 203 216</a></p> -->
                                                         </div>
                                                     </div>

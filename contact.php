@@ -48,7 +48,7 @@ include_once('elements/header.php')
                                 </div>
                                 <div class="content">
                                     <h5>Contact Number</h5>
-                                    <p><a href="tel:++971">+971 0000000000</a></p>
+                                    <p><a href="tel:+971547884786">+971 547884786</a></p>
                                     <!-- <p><a href="tel:+(132)-1732-2978">+(163)-5565-0697</a></p> -->
                                 </div>
                             </div>

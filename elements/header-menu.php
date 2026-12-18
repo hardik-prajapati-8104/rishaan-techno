@@ -18,7 +18,7 @@
                     <div class="rt-topbar-inner">
                         <ul class="rt-top-info">
                             <li><a href="mailto:info@rishaantechno.com"><i class="far fa-envelope"></i>info@rishaantechno.com</a></li>
-                            <li><a href="tel:+971 0000000000"><i class="far fa-phone"></i>+971 0000000000</a></li>
+                            <li><a href="tel:+971547884786"><i class="far fa-phone"></i>+971 547884786</a></li>
                         </ul>
                         <div class="rt-top-right">
                             <div class="rt-feed">
