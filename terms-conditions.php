@@ -42,7 +42,7 @@
                                 <h3>Changes and Governing Law</h3>
                                 <p>We may update these Terms at any time by posting the revised version on this page. These Terms are governed by the laws applicable to our place of business.</p>
                                 <h3>Contact Us</h3>
-                                <p>If you have any questions about this page, please contact us at <a href="mailto:hello@rishaantechno.com">hello@rishaantechno.com</a> or call <a href="tel:(+256)214203215">(+256) 214 203 215</a>.</p>
+                                <p>If you have any questions about this page, please contact us at <a href="mailto:hello@rishaantechno.com">hello@rishaantechno.com</a> or call <a href="tel:+971547884786">+971 547884786</a>.</p>
                             </div>
                         </div>
                     </div>

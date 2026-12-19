@@ -38,7 +38,7 @@
                                 <h3>Changes to This Policy</h3>
                                 <p>We may update this Cookie Policy from time to time. The latest version will always be available on this page.</p>
                                 <h3>Contact Us</h3>
-                                <p>If you have any questions about this page, please contact us at <a href="mailto:hello@rishaantechno.com">hello@rishaantechno.com</a> or call <a href="tel:(+256)214203215">(+256) 214 203 215</a>.</p>
+                                <p>If you have any questions about this page, please contact us at <a href="mailto:hello@rishaantechno.com">hello@rishaantechno.com</a> or call <a href="tel:+971547884786">+971 547884786</a>.</p>
                             </div>
                         </div>
                     </div>
